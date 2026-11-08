@@ -1,0 +1,294 @@
+/**
+ * Search Pipeline Types — Hybrid BM25 + Vector Search
+ */
+
+import type { ThinRecord, UnifiedFormat, DataSource } from "../types.js";
+import type { RerankWindowRow } from "./rerank-window.js";
+import type { NameVariant } from "./place-aliases.js";
+
+// =============================================================================
+// Search Filters
+// =============================================================================
+
+export interface SearchFilters {
+  sources?: DataSource[];
+  format?: UnifiedFormat;
+  yearFrom?: number;
+  yearTo?: number;
+  lat?: number;
+  lon?: number;
+  radiusKm?: number;
+  // Phase C new filters
+  subtype?: string[];
+  viewableOnline?: boolean;
+  state?: string[];
+  hasImage?: boolean;
+  licenceCategory?: string[];
+  institution?: string[];
+  /** #398 P2 — Trove newspaper title ids (`publication_id`, D1); exact, and a row with no title id fails it (D3). */
+  publication?: string[];
+  /** Funnel Phase 2 (D3, D6): with `state`, also keep rows whose state IS NULL ("no place recorded"). */
+  includeUnplaced?: boolean;
+  /** Funnel Phase 2: with a year bound, also keep rows whose year IS NULL ("undated"). */
+  includeUndated?: boolean;
+}
+
+export type SearchMode = "hybrid" | "vector" | "keyword";
+
+/** Result ordering. `relevance` (default) is the ranked pipeline order; the year sorts
+ * re-order the finalised candidate list with null/unknown years always last. */
+export type SearchSort = "relevance" | "year_asc" | "year_desc";
+
+// =============================================================================
+// Retriever Results
+// =============================================================================
+
+/** A single result from a retriever (FTS5 or vector), ranked by position */
+export interface RankedResult {
+  id: string;
+  rank: number; // 1-based position in result list
+  retriever: string; // "fts5" | "vector" | "vector:reformulation-N"
+  /**
+   * The retriever's own score, kept for the per-search log line only (search-eval-loop
+   * Phase 1): cosine for the vector legs, bm25 (negative, lower = better) for the strict
+   * FTS leg, unset on the relaxed FTS leg (its rows carry a synthetic 0). `fuseRRF` never
+   * reads it — fusion is rank-only.
+   */
+  score?: number;
+}
+
+/** A result set from one retriever */
+export interface RankedList {
+  retriever: string;
+  results: RankedResult[];
+  weight?: number; // Optional weight for weighted RRF (default: 1.0)
+}
+
+// =============================================================================
+// Fused / Scored Results
+// =============================================================================
+
+/** A result after RRF fusion, with composite score */
+export interface FusedResult {
+  id: string;
+  score: number; // RRF composite score (higher = better)
+  retrievers: string[]; // Which retrievers found this result
+  ranks: Record<string, number>; // Per-retriever rank positions
+}
+
+/** A result after metadata boosts */
+export interface BoostedResult extends FusedResult {
+  boostedScore: number;
+  boosts: BoostDetail[];
+}
+
+export interface BoostDetail {
+  signal: string; // "title_match" | "year_proximity" | "geo_proximity" | "format_match" | "access_open"
+  factor: number; // Multiplicative boost factor
+}
+
+// =============================================================================
+// FTS5 Results
+// =============================================================================
+
+export interface FTSResult {
+  id: string;
+  bm25Rank: number; // BM25 rank score (negative, lower = better)
+}
+
+// =============================================================================
+// Search Response
+// =============================================================================
+
+export interface SearchTiming {
+  parseMs?: number;
+  embedMs: number;
+  vectorSearchMs: number;
+  ftsSearchMs: number;
+  fusionMs: number;
+  boostMs: number;
+  rerankMs: number;
+  dbLookupMs: number;
+  dedupMs?: number;
+  synthesisMs?: number;
+  facetMs?: number;
+  totalMs: number;
+}
+
+export interface SearchExplain {
+  mode: SearchMode;
+  reranked: boolean;
+  candidatesPerRetriever: number;
+  vectorCandidates: number;
+  ftsCandidates: number;
+  /** Rows from the bounded n−1 relaxed pass (#290); 0 when it did not run. */
+  ftsRelaxedCandidates: number;
+  /** Distinct rows from the place-alias FTS legs (`fts5-alias-N`, search-qa Phase 9); absent when none ran. */
+  ftsAliasCandidates?: number;
+  /** Present when a hard filter narrowed the vector leg's Qdrant source filter (#287 B). */
+  vectorSources?:
+    | { narrowedFrom: "institution"; sources: string[] }
+    /** #353 A — the confined draw fired; `survivors` = its ids that passed the post-filter. */
+    | { confined: { sources: string[]; survivors: number } };
+  fusedCandidates: number;
+  postFilteredCandidates: number;
+  /** search-qa Phase 3 — fused ids dropped for having no SQLite row (orphan vectors). */
+  orphanIdsDropped?: number;
+  /** search-qa Phase 3 — rerank-window ids never scored for empty `embedding_text` (sunk). */
+  emptyTextSunk?: number;
+  /** search-qa Phase 3 — per-record stage trace for each `explainId` (`src/search/explain-trace.ts`). */
+  trace?: Record<string, import("./explain-trace.js").ExplainTraceEntry>;
+  /**
+   * The ids that survived the hard post-filter, in fused order (search-eval-loop Phase 1b) —
+   * lets a probe assert "record X is in the post-filter pool" independent of rerank and page
+   * size. ≤ ~600 ids.
+   */
+  postFilteredIds?: string[];
+  /** A hard filter made the strict FTS leg look past its first 1,000 ranked rows (#287 A). */
+  ftsDeepened?: boolean;
+  /** …and its 2 s deepening budget ran out first — the lexical pool is partial. */
+  ftsBudgetExhausted?: boolean;
+  /** …or it hit the 20k ranked-row cap still wanting survivors — also a partial pool. */
+  ftsScanCapped?: boolean;
+  rerankCandidates: number;
+  finalCount: number;
+  /** voyage-rerank-adoption Phase 2 — the reranker that served (absent = none / fusion order). */
+  rerankProvider?: "voyage" | "deepinfra";
+  /** True when an earlier reranker in the chain failed. */
+  rerankFellBack?: boolean;
+  rerankSkipped?: boolean;
+  rerankSkipReason?: string;
+  /**
+   * Per-source record counts at each pipeline stage (#54 source-diversity diagnostic).
+   * Reveals WHERE a single source saturates the candidate pool: each retriever's top-N,
+   * the fused union, the post-filter survivors, and the returned page. Present only when
+   * explain=true. Used by benchmarks/diversity.ts.
+   */
+  sourceDistribution?: {
+    vector: Record<string, number>;
+    fts: Record<string, number>;
+    fused: Record<string, number>;
+    postFiltered: Record<string, number>;
+    finalPage: Record<string, number>;
+  };
+  topResults: Array<{
+    id: string;
+    rrfScore: number;
+    boostedScore: number;
+    rerankScore?: number;
+    retrievers: string[];
+    boosts: BoostDetail[];
+  }>;
+  /**
+   * The FULL cross-encoder rerank-input window: one row per reranker-input candidate
+   * (source + rerankScore + input/final/fused ranks). Present only when explain=true;
+   * search-eval reads it.
+   */
+  rerankWindow?: RerankWindowRow[];
+}
+
+export interface Attribution {
+  source: string;
+  license: string;
+  attribution: string;
+  url: string;
+}
+
+export interface ParsedQueryInfo {
+  /** The text the FTS5 leg matched on (#288 — numeric date token removed). */
+  lexicalQuery: string;
+  yearFrom?: number;
+  yearTo?: number;
+  formatIntent?: string;
+  sourceHints: string[];
+  /** Places named in the query, each with its aliases and their status (search-qa Phase 9). */
+  nameVariants: NameVariant[];
+  reformulations: string[];
+}
+
+export interface HybridSearchResult {
+  records: ThinRecord[];
+  /**
+   * Kept for compatibility (pagination + MCP consumers). It has ALWAYS been the size of the
+   * post-filtered candidate pool (or the entity-group count when `group=true`) — see #260.
+   */
+  totalResults: number;
+  /**
+   * The post-filtered candidate pool: `CANDIDATE_COUNT` (200) × up to four retrieval legs,
+   * typically 200–600 after overlap. NOT how many corpus records match — the engine never
+   * counts the corpus (#260 / #63 D6). Render as "N retrieved matches", never "N results".
+   */
+  candidateCount: number;
+  /** Names what the counts measure; the only kind the engine produces today. */
+  countKind: "candidate_pool";
+  _attribution: Attribution[];
+  timing: SearchTiming;
+  _warnings?: string[];
+  _explain?: SearchExplain;
+  _parsed?: ParsedQueryInfo;
+  grouped?: GroupedResult[];
+  groupCount?: number;
+  synthesis?: string;
+  facets?: SearchFacets;
+  pagination?: PaginationInfo;
+  /** institution-identity P3 — set when `body` was given: the expansion this search filtered on, and its generation. */
+  body?: { body_key: string; display_name: string; keys: string[]; generation: number; members_hash: string };
+}
+
+// =============================================================================
+// Cross-Source Deduplication (Phase 5)
+// =============================================================================
+
+export interface RecordVariant {
+  id: string;
+  source: string;
+  url: string;
+  /** A GHAP variant's layer (`rich_metadata.collection`), else null: the portal's D14 page veil reads it (cultural-content-notes Phase 3 ruling 1). */
+  collection: string | null;
+}
+
+export interface GroupedResult {
+  primary: ThinRecord;
+  variants: RecordVariant[];
+}
+
+// =============================================================================
+// Facets (Phase 7)
+// =============================================================================
+
+export interface SearchFacets {
+  source: FacetBucket[];
+  decade: FacetBucket[];
+  format: FacetBucket[];
+  institution: FacetBucket[];
+  // Phase C new facets
+  state: FacetBucket[];
+  subtype: FacetBucket[];
+  viewableOnline: FacetBucket[];
+  hasImage: FacetBucket[];
+  licenceCategory: FacetBucket[];
+  /** #398 P3 (D5) — Trove newspaper titles among the pool's article rows, top 15, labelled. */
+  publication: FacetBucket[];
+}
+
+export interface FacetBucket {
+  value: string;
+  count: number;
+  /** #398 P3 — a display name when `value` is an id (publication: the Trove title). */
+  label?: string;
+}
+
+// =============================================================================
+// Pagination (Phase 7)
+// =============================================================================
+
+export interface PaginationInfo {
+  cursor?: string;
+  prevCursor?: string;
+  page: number;
+  pageSize: number;
+  totalResults: number;
+  totalPages: number;
+  hasNext: boolean;
+  hasPrev: boolean;
+}

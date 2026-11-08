@@ -1,0 +1,402 @@
+[
+  {
+    "id": "q001",
+    "query": "Melbourne photograph 1880s",
+    "bucket": "place_year",
+    "expected_signals": ["Victoria", "1880", "photograph"],
+    "expected_sources": ["trove", "nma", "museums-victoria", "prov"],
+    "notes": "Should surface digitised photographic holdings"
+  },
+  {
+    "id": "q002",
+    "query": "Eureka Stockade Ballarat gold miners",
+    "bucket": "person_event",
+    "expected_signals": ["Victoria", "1854", "Ballarat", "stockade"],
+    "expected_sources": ["trove", "nma", "museums-victoria", "vhd", "prov"],
+    "notes": "Major historical event, multi-source"
+  },
+  {
+    "id": "q003",
+    "query": "Federation celebrations 1901",
+    "bucket": "person_event",
+    "expected_signals": ["1901", "federation", "commonwealth"],
+    "expected_sources": ["trove", "nma", "pm-transcripts"],
+    "notes": "National event across all states"
+  },
+  {
+    "id": "q004",
+    "query": "Ned Kelly bushranger trial",
+    "bucket": "person_event",
+    "expected_signals": ["Victoria", "Kelly", "1880"],
+    "expected_sources": ["trove", "prov", "nma", "museums-victoria"],
+    "notes": "Named person + event"
+  },
+  {
+    "id": "q005",
+    "query": "colonial railway construction Victoria",
+    "bucket": "exploratory",
+    "expected_signals": ["Victoria", "railway", "1860"],
+    "expected_sources": ["prov", "trove", "vhd"],
+    "notes": "Infrastructure topic, PROV series + newspapers"
+  },
+  {
+    "id": "q006",
+    "query": "shipwreck Bass Strait",
+    "bucket": "format_seeking",
+    "expected_signals": ["shipwreck", "Victoria"],
+    "expected_sources": ["vhd"],
+    "notes": "Should surface VHD shipwreck records"
+  },
+  {
+    "id": "q007",
+    "query": "Aboriginal missions Victoria 1800s",
+    "bucket": "exploratory",
+    "expected_signals": ["Victoria", "Aboriginal", "mission"],
+    "expected_sources": ["prov", "trove", "nma"],
+    "notes": "Culturally sensitive topic"
+  },
+  {
+    "id": "q008",
+    "query": "Melbourne Cup horse racing",
+    "bucket": "exploratory",
+    "expected_signals": ["Melbourne", "cup", "racing"],
+    "expected_sources": ["trove", "nma", "museums-victoria"],
+    "notes": "Major annual event"
+  },
+  {
+    "id": "q009",
+    "query": "gold rush Bendigo 1850s",
+    "bucket": "place_year",
+    "expected_signals": ["Victoria", "Bendigo", "1850", "gold"],
+    "expected_sources": ["trove", "prov", "nma", "museums-victoria"],
+    "notes": "Specific place + decade"
+  },
+  {
+    "id": "q010",
+    "query": "Great War soldiers departed Australia",
+    "bucket": "exploratory",
+    "expected_signals": ["1914", "soldiers", "war"],
+    "expected_sources": ["trove", "nma"],
+    "notes": "WWI departure"
+  },
+  {
+    "id": "q011",
+    "query": "Burke and Wills expedition",
+    "bucket": "person_event",
+    "expected_signals": ["Burke", "Wills", "1860", "exploration"],
+    "expected_sources": ["trove", "nma", "museums-victoria"],
+    "notes": "Named persons + historical event"
+  },
+  {
+    "id": "q012",
+    "query": "koala habitat conservation",
+    "bucket": "exploratory",
+    "expected_signals": ["koala", "Phascolarctos"],
+    "expected_sources": ["ala", "museums-victoria"],
+    "notes": "Should surface ALA species records"
+  },
+  {
+    "id": "q013",
+    "query": "heritage building Victorian terrace",
+    "bucket": "format_seeking",
+    "expected_signals": ["Victorian", "terrace", "heritage"],
+    "expected_sources": ["vhd"],
+    "notes": "Should surface VHD heritage places"
+  },
+  {
+    "id": "q014",
+    "query": "aerial photograph Sydney Harbour 1940s",
+    "bucket": "format_seeking",
+    "expected_signals": ["Sydney", "1940", "aerial"],
+    "expected_sources": ["ga-hap", "trove"],
+    "notes": "GA HAP aerial photos"
+  },
+  {
+    "id": "q015",
+    "query": "Wurundjeri country Melbourne settlement",
+    "bucket": "exploratory",
+    "expected_signals": ["Wurundjeri", "Melbourne"],
+    "expected_sources": ["ghap", "trove", "nma"],
+    "notes": "Aboriginal place name, semantic retrieval"
+  },
+  {
+    "id": "q016",
+    "query": "VPRS 1189",
+    "bucket": "known_item",
+    "expected_signals": ["VPRS", "1189"],
+    "expected_sources": ["prov"],
+    "notes": "Exact PROV series reference — keyword search critical"
+  },
+  {
+    "id": "q017",
+    "query": "The Argus newspaper",
+    "bucket": "known_item",
+    "expected_signals": ["Argus"],
+    "expected_sources": ["trove"],
+    "notes": "Specific newspaper title"
+  },
+  {
+    "id": "q018",
+    "query": "Flinders Street Station",
+    "bucket": "known_item",
+    "expected_signals": ["Flinders", "Station", "Melbourne"],
+    "expected_sources": ["vhd", "nma", "trove"],
+    "notes": "Named landmark, cross-source"
+  },
+  {
+    "id": "q019",
+    "query": "Royal Exhibition Building",
+    "bucket": "known_item",
+    "expected_signals": ["Exhibition", "Building", "Melbourne"],
+    "expected_sources": ["vhd", "nma", "trove"],
+    "notes": "UNESCO World Heritage site"
+  },
+  {
+    "id": "q020",
+    "query": "platypus Ornithorhynchus anatinus",
+    "bucket": "known_item",
+    "expected_signals": ["platypus", "Ornithorhynchus"],
+    "expected_sources": ["ala", "museums-victoria"],
+    "notes": "Scientific name — tests exact term matching"
+  },
+  {
+    "id": "q021",
+    "query": "Phar Lap racehorse",
+    "bucket": "known_item",
+    "expected_signals": ["Phar Lap"],
+    "expected_sources": ["nma", "museums-victoria", "trove"],
+    "notes": "Famous named item across collections"
+  },
+  {
+    "id": "q022",
+    "query": "HMAS Sydney wreck",
+    "bucket": "known_item",
+    "expected_signals": ["HMAS", "Sydney"],
+    "expected_sources": ["trove", "nma", "vhd"],
+    "notes": "Named ship"
+  },
+  {
+    "id": "q023",
+    "query": "Ben Chifley speech",
+    "bucket": "known_item",
+    "expected_signals": ["Chifley"],
+    "expected_sources": ["pm-transcripts", "trove"],
+    "notes": "PM transcript — keyword match critical"
+  },
+  {
+    "id": "q024",
+    "query": "Captain Cook landing Botany Bay",
+    "bucket": "known_item",
+    "expected_signals": ["Cook", "Botany"],
+    "expected_sources": ["trove", "nma"],
+    "notes": "Named person + place"
+  },
+  {
+    "id": "q025",
+    "query": "Mad Max film",
+    "bucket": "known_item",
+    "expected_signals": ["Mad Max"],
+    "expected_sources": ["acmi"],
+    "notes": "ACMI film — specific source targeting"
+  },
+  {
+    "id": "q026",
+    "query": "convict transportation Tasmania",
+    "bucket": "exploratory",
+    "expected_signals": ["convict", "Tasmania"],
+    "expected_sources": ["trove", "nma"],
+    "notes": "Broad historical topic"
+  },
+  {
+    "id": "q027",
+    "query": "women's suffrage Australia vote",
+    "bucket": "exploratory",
+    "expected_signals": ["suffrage", "women", "vote"],
+    "expected_sources": ["trove", "nma", "pm-transcripts"],
+    "notes": "Social history topic"
+  },
+  {
+    "id": "q028",
+    "query": "immigration postwar displaced persons",
+    "bucket": "exploratory",
+    "expected_signals": ["immigration", "displaced"],
+    "expected_sources": ["trove", "nma", "prov"],
+    "notes": "Post-WWII migration history"
+  },
+  {
+    "id": "q029",
+    "query": "bushfire Black Saturday Victoria",
+    "bucket": "exploratory",
+    "expected_signals": ["bushfire", "Victoria"],
+    "expected_sources": ["trove", "prov"],
+    "notes": "Natural disaster event"
+  },
+  {
+    "id": "q030",
+    "query": "whaling industry Tasmania",
+    "bucket": "exploratory",
+    "expected_signals": ["whaling", "Tasmania"],
+    "expected_sources": ["trove", "nma", "museums-victoria"],
+    "notes": "Maritime industry topic"
+  },
+  {
+    "id": "q031",
+    "query": "Aboriginal rock art Victoria",
+    "bucket": "exploratory",
+    "expected_signals": ["Aboriginal", "rock art"],
+    "expected_sources": ["vhd", "nma", "museums-victoria"],
+    "notes": "Cultural heritage topic"
+  },
+  {
+    "id": "q032",
+    "query": "Spanish influenza 1919 Australia",
+    "bucket": "exploratory",
+    "expected_signals": ["influenza", "1919"],
+    "expected_sources": ["trove"],
+    "notes": "Pandemic history"
+  },
+  {
+    "id": "q033",
+    "query": "Geelong 1920s",
+    "bucket": "place_year",
+    "expected_signals": ["Geelong", "1920"],
+    "expected_sources": ["trove", "vhd", "ghap"],
+    "notes": "Place + decade, regional city"
+  },
+  {
+    "id": "q034",
+    "query": "Sydney Harbour 1950",
+    "bucket": "place_year",
+    "expected_signals": ["Sydney", "1950"],
+    "expected_sources": ["trove", "ga-hap"],
+    "notes": "Place + specific year"
+  },
+  {
+    "id": "q035",
+    "query": "Ballarat 1860s goldfields",
+    "bucket": "place_year",
+    "expected_signals": ["Ballarat", "1860", "gold"],
+    "expected_sources": ["trove", "prov", "ghap"],
+    "notes": "Gold rush era regional"
+  },
+  {
+    "id": "q036",
+    "query": "Port Melbourne 1890",
+    "bucket": "place_year",
+    "expected_signals": ["Port Melbourne", "1890"],
+    "expected_sources": ["trove", "vhd", "ghap"],
+    "notes": "Suburb + year"
+  },
+  {
+    "id": "q037",
+    "query": "Darwin 1942 bombing",
+    "bucket": "place_year",
+    "expected_signals": ["Darwin", "1942", "bombing"],
+    "expected_sources": ["trove", "nma"],
+    "notes": "WWII event + place"
+  },
+  {
+    "id": "q038",
+    "query": "Hobart 1830s colonial",
+    "bucket": "place_year",
+    "expected_signals": ["Hobart", "1830"],
+    "expected_sources": ["trove"],
+    "notes": "Early colonial era"
+  },
+  {
+    "id": "q039",
+    "query": "Adelaide 1870 parklands",
+    "bucket": "place_year",
+    "expected_signals": ["Adelaide", "1870"],
+    "expected_sources": ["trove", "ghap"],
+    "notes": "SA capital + specific year"
+  },
+  {
+    "id": "q040",
+    "query": "Brisbane floods 1974",
+    "bucket": "place_year",
+    "expected_signals": ["Brisbane", "1974", "flood"],
+    "expected_sources": ["trove"],
+    "notes": "Natural disaster + year"
+  },
+  {
+    "id": "q041",
+    "query": "aerial photos Mornington Peninsula",
+    "bucket": "format_seeking",
+    "expected_signals": ["aerial", "Mornington"],
+    "expected_sources": ["ga-hap"],
+    "notes": "Format + place — GA HAP targeting"
+  },
+  {
+    "id": "q042",
+    "query": "transcripts Curtin wartime",
+    "bucket": "format_seeking",
+    "expected_signals": ["Curtin", "wartime"],
+    "expected_sources": ["pm-transcripts", "trove"],
+    "notes": "PM transcripts + topic"
+  },
+  {
+    "id": "q043",
+    "query": "digitised photographs colonial Melbourne",
+    "bucket": "format_seeking",
+    "expected_signals": ["photograph", "colonial", "Melbourne"],
+    "expected_sources": ["trove", "nma", "museums-victoria", "prov"],
+    "notes": "Format + era + place"
+  },
+  {
+    "id": "q044",
+    "query": "heritage listed churches",
+    "bucket": "format_seeking",
+    "expected_signals": ["heritage", "church"],
+    "expected_sources": ["vhd"],
+    "notes": "Heritage place type"
+  },
+  {
+    "id": "q045",
+    "query": "museum objects boomerang",
+    "bucket": "format_seeking",
+    "expected_signals": ["boomerang"],
+    "expected_sources": ["nma", "museums-victoria"],
+    "notes": "Object type search"
+  },
+  {
+    "id": "q046",
+    "query": "documentary film Gallipoli",
+    "bucket": "format_seeking",
+    "expected_signals": ["Gallipoli", "film"],
+    "expected_sources": ["acmi", "trove"],
+    "notes": "ACMI + format hint"
+  },
+  {
+    "id": "q047",
+    "query": "botanical illustration eucalyptus",
+    "bucket": "format_seeking",
+    "expected_signals": ["eucalyptus", "botanical"],
+    "expected_sources": ["ala", "museums-victoria", "nma"],
+    "notes": "Scientific illustration"
+  },
+  {
+    "id": "q048",
+    "query": "newspaper advertisements Melbourne 1890",
+    "bucket": "format_seeking",
+    "expected_signals": ["advertisement", "Melbourne", "1890"],
+    "expected_sources": ["trove"],
+    "notes": "Specific content type within Trove"
+  },
+  {
+    "id": "q049",
+    "query": "historical placenames Victoria renamed",
+    "bucket": "format_seeking",
+    "expected_signals": ["placename", "Victoria"],
+    "expected_sources": ["ghap"],
+    "notes": "GHAP gazetteer targeting"
+  },
+  {
+    "id": "q050",
+    "query": "Squizzy Taylor gangster Melbourne",
+    "bucket": "person_event",
+    "expected_signals": ["Squizzy", "Taylor", "Melbourne"],
+    "expected_sources": ["trove", "prov"],
+    "notes": "Named person — underworld figure"
+  }
+]

@@ -1,0 +1,29 @@
+name: Ranking feedback
+description: A search result ranked higher or lower than you expected
+labels: ["ranking-feedback"]
+body:
+  - type: input
+    id: query
+    attributes:
+      label: What did you search for?
+      description: The exact words, and any filters you set.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect near the top?
+    validations:
+      required: true
+  - type: textarea
+    id: got
+    attributes:
+      label: What did you get instead?
+      description: A link to the result, or its title and the institution that holds it.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Anything else?
+      description: Optional. For example what the "Why this result?" page said.

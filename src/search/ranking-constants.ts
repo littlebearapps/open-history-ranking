@@ -1,0 +1,42 @@
+/**
+ * Every value that sets the order of search results, in one import-free file (ranking-transparency P1).
+ *
+ * `docs/about/how-search-ranks.md` and the portal's `/how-ranking-works` table are pinned to these values under test
+ * (`ranking-constants.test.ts`, `src/public/config.test.ts`). Changing one fails CI until the doc's fingerprint,
+ * its `Last changed:` date (= `RANKING_LAST_CHANGED` in `src/public/config.ts`) and a changelog line move with it.
+ */
+
+// Metadata boosts (boost.ts) — multiplicative, applied after fusion; tuned conservatively to avoid swamping RRF.
+export const TITLE_EXACT_BOOST = 1.5;
+// #782/#784: an exact title on a long search names one record, so it must beat a meaning-match #1 (weight 2) in fusion.
+export const TITLE_EXACT_LONG_BOOST = 3.0;
+export const TITLE_EXACT_LONG_MIN_WORDS = 4; // query words of 3+ characters
+export const TITLE_SUBSTRING_BOOST = 1.2;
+export const YEAR_MAX_BOOST = 1.3; // at an exact year match
+export const GEO_MAX_BOOST = 1.25; // at the exact location
+export const FORMAT_MATCH_BOOST = 1.15;
+export const ACCESS_OPEN_BOOST = 1.05;
+export const YEAR_SIGMA = 10; // Gaussian decay outside the year range, in years
+export const GEO_DEFAULT_RADIUS_KM = 50;
+
+// Fusion (fusion.ts) and the legs it fuses.
+export const RRF_K = 60;
+export const FTS_BM25_RANK = "bm25(8.0, 3.0, 1.0)"; // title, description, subjects column weights
+export const FTS_RELAXED_WEIGHT = 0.5;
+export const VECTOR_PRIMARY_WEIGHT = 2.0;
+export const VECTOR_VARIANT_WEIGHT = 1.0;
+export const PROV_SERIES_SEEK_WEIGHT = 4.0;
+export const CATALOGUE_REF_SEEK_WEIGHT = 4.0;
+// #398 P2: a newspaper-title filter's rows in index order — #1 scores under a word match's 200th (0.2/61 < 1/260).
+export const PUBLICATION_SEEK_WEIGHT = 0.2;
+
+// Pool sizes (engine.ts).
+export const CANDIDATE_COUNT = 200;
+export const RERANK_WINDOW = 80; // the RERANK_COUNT env default
+
+/** The 20 values by name — what the doc table, the portal mirror and the fingerprint read. */
+export const RANKING_CONSTANTS = {
+  TITLE_EXACT_BOOST, TITLE_EXACT_LONG_BOOST, TITLE_EXACT_LONG_MIN_WORDS, TITLE_SUBSTRING_BOOST, YEAR_MAX_BOOST, GEO_MAX_BOOST, FORMAT_MATCH_BOOST, ACCESS_OPEN_BOOST,
+  YEAR_SIGMA, GEO_DEFAULT_RADIUS_KM, RRF_K, FTS_BM25_RANK, FTS_RELAXED_WEIGHT, VECTOR_PRIMARY_WEIGHT,
+  VECTOR_VARIANT_WEIGHT, PROV_SERIES_SEEK_WEIGHT, CATALOGUE_REF_SEEK_WEIGHT, PUBLICATION_SEEK_WEIGHT, CANDIDATE_COUNT, RERANK_WINDOW,
+} as const;

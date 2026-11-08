@@ -1,0 +1,15 @@
+name: Bug
+description: The build or the tests fail in this repository
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: The command you ran and its output.
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Node version and operating system

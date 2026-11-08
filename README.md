@@ -1,0 +1,46 @@
+# Open History ranking
+
+This is how [Open History](https://openhistory.au) ranks search results. Open History searches the catalogue
+records of Australian archives, libraries and museums, and links each result back to the institution that holds it.
+
+The repository holds:
+
+- **`src/search/`**: the ranking core: how results from keyword and meaning-based search are merged, the boosts
+  that move a result up or down, grouping of near-duplicates, sorting and paging;
+- **`src/search/ranking-constants.ts`**: every number that tunes the ranking, in one file;
+- **`reference-data/place-aliases/`**: the place-name aliases used to widen a search (for example a historical
+  name for a town);
+- **`benchmarks/queries.json`**: the 50 queries the weekly ranking check uses;
+- the tests for all of the above.
+
+The plain-language explanation is on the "How search ranks results" page, and the weekly exposure report shows how
+often each source appears near the top of results. Both will be linked from openhistory.au when search opens.
+
+## A one-way export
+
+This is a copy of selected files from Open History's private repository, published by a script. The database,
+the search service and the indexing code are not here, so this repository doesn't run a search engine. It builds and
+its tests run:
+
+```sh
+npm ci
+npm run typecheck
+npm test
+```
+
+Each sync is one commit, `Sync from private @<commit>`. History before the first sync isn't published.
+
+## Licences
+
+- Code: [AGPL-3.0-or-later](LICENSES/AGPL-3.0-or-later.txt).
+- Documentation, the place-alias data and the eval queries: [CC BY 4.0](LICENSES/CC-BY-4.0.txt). The Indigenous
+  place names in that data are the exception: they keep their custodians' terms, as set out in
+  [`reference-data/place-aliases/README.md`](reference-data/place-aliases/README.md#indigenous-place-names).
+- Record metadata shown in Open History stays under each institution's own licence; none of it is in this repository.
+
+`REUSE.toml` records which licence covers which file.
+
+## Feedback
+
+Issues are welcome, especially "this result ranked oddly" reports: use the **Ranking feedback** issue form. Pull
+requests aren't accepted, because this repository is overwritten by each sync. See [CONTRIBUTING.md](CONTRIBUTING.md).
