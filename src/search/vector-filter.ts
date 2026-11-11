@@ -13,6 +13,7 @@
  */
 import type { PostFilterRecord } from "./filter-split.js";
 import type { SearchFilters } from "./types.js";
+import { envVar } from "../lib/env.js";
 
 /** Bump when the payload's shape changes; the coverage audit keys on it (D5 `fp_v`). */
 export const FILTER_PAYLOAD_VERSION = 1;
@@ -94,7 +95,7 @@ export function toQdrantFilter(hard: SearchFilters): QdrantFilter | undefined {
   return must.length ? { must } : undefined;
 }
 
-/** `SL_VECTOR_PUSHDOWN=true` turns the main-leg pushdown on (D6, default OFF). Read per call. */
+/** `OH_VECTOR_PUSHDOWN=true` turns the main-leg pushdown on (D6, default OFF). Read per call. */
 export function vectorPushdownEnabled(env: NodeJS.ProcessEnv = process.env): boolean {
-  return env["SL_VECTOR_PUSHDOWN"] === "true";
+  return envVar("VECTOR_PUSHDOWN", env) === "true";
 }

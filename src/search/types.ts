@@ -230,6 +230,8 @@ export interface HybridSearchResult {
   groupCount?: number;
   synthesis?: string;
   facets?: SearchFacets;
+  /** source-provenance P3 — registry names (masked under D3) for the raw `institution` filter keys; absent when unset. */
+  institution_names?: Record<string, string>;
   pagination?: PaginationInfo;
   /** institution-identity P3 — set when `body` was given: the expansion this search filtered on, and its generation. */
   body?: { body_key: string; display_name: string; keys: string[]; generation: number; members_hash: string };

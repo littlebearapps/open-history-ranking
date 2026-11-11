@@ -86,6 +86,8 @@ export interface ThinRecord {
   display_title?: string;
   /** #396 — PROV items/images: "VPRS 948 · <series title>" (src/search/display.ts). */
   series_label?: string;
+  /** source-provenance P3 — the registry name by record identity (masked under D3); absent when nothing resolves. */
+  institution_display?: string;
 }
 
 /** Record for ingestion (input to smartUpsert) */
