@@ -35,7 +35,8 @@ export interface RichMetadata {
   record_type?: string | null;
   category?: string | null;
   catalogue_id?: string | null;
-  flags?: Record<string, string | number | boolean | null>;
+  /** `undefined` is omitted from the JSON (no hash change); a list of refs is PROV P5's agencies / persons. */
+  flags?: Record<string, string | number | boolean | null | undefined | ReadonlyArray<Record<string, string | null | undefined>>>;
   identifiers?: Record<string, string> | null;
   state?: string | null;
   year_end?: number | null;
@@ -88,6 +89,16 @@ export interface ThinRecord {
   series_label?: string;
   /** source-provenance P3 — the registry name by record identity (masked under D3); absent when nothing resolves. */
   institution_display?: string;
+  /** source-provenance P5 — PROV agencies from the record's flags, linked through the registry's VA rows. */
+  agency_links?: AgencyLink[];
+}
+
+/** source-provenance P5 item 4 — one PROV agency on a record; `records_url` is null when the VA has no registry row. */
+export interface AgencyLink {
+  role: "creating" | "responsible" | "item";
+  id: string;
+  display_name: string;
+  records_url: string | null;
 }
 
 /** Record for ingestion (input to smartUpsert) */
