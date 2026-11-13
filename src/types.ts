@@ -128,6 +128,11 @@ export interface ThinIngestRecord {
   normalisation_flags?: string | null;
   /** Text to embed for semantic search. Persisted to search_records_text sidecar table. */
   embeddingText: string;
+  /**
+   * partner-quality P3 (migration 065): 1 = the source's description field carries text, 0 = not; unset/NULL = n/a
+   * (Trove; GHAP, which failed the P3 review). Set by each transform via `src/lib/description-presence.ts`; not a content-hash input (S11).
+   */
+  has_description?: 0 | 1 | null;
 }
 
 // =============================================================================
