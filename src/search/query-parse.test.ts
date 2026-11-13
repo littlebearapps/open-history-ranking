@@ -12,7 +12,7 @@
  * not the FTS input.
  */
 import { describe, it, expect } from "vitest";
-import { parseQuery } from "./query-parse.js";
+import { parseQuery, queryClass, coversTitle } from "./query-parse.js";
 
 describe("parseQuery().lexicalQuery (#288)", () => {
   it.each([
@@ -186,5 +186,28 @@ describe("open-ended year ranges (#610)", () => {
   it("a modifier before an out-of-range number is not a date", () => {
     const p = parseQuery("before 1200 items");
     expect([p.yearFrom, p.yearTo]).toEqual([undefined, undefined]);
+  });
+});
+
+describe("queryClass — search-eval 2b-1 (#989, D18)", () => {
+  it("one class per shape: an id, a whole-query quote, an NMA registration, a plain description", () => {
+    expect(queryClass("VPRS 1189")).toBe("id");
+    expect(queryClass('"wool store"')).toBe("quoted");
+    expect(queryClass("R12345")).toBe("id");
+    expect(queryClass("gold rush ballarat")).toBe("descriptive");
+  });
+
+  it("an id anywhere (series / catalogue ref) beats a quote; a partial quote inside a longer query is `quoted`", () => {
+    expect(queryClass('photos of VPRS 515 "Pentridge"')).toBe("id");
+    expect(queryClass("Flinders Street VHR H0951")).toBe("id");
+    expect(queryClass('geelong "wool store" fire 1890')).toBe("quoted");
+    expect(queryClass('an "unbalanced quote')).toBe("descriptive");
+    expect(parseQuery('geelong "wool store"').queryClass).toBe("quoted");
+  });
+
+  it("known-item cover: the FTS top-1 title holds every query word of > 2 chars; one missing word does not", () => {
+    expect(coversTitle("Flinders Street Station", "Flinders Street Station, Melbourne, 1927")).toBe(true);
+    expect(coversTitle("Flinders Street Railway Station", "Flinders Street Station, Melbourne, 1927")).toBe(false);
+    expect(coversTitle("of a to", "Of a to")).toBe(false); // no word of > 2 chars → never known-item
   });
 });

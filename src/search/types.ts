@@ -118,9 +118,16 @@ export interface SearchTiming {
   cacheAgeMs?: number;
 }
 
+/** search-eval 2b-1 (#989, D18): `queryClass()` in query-parse.ts, plus the engine's FTS title-cover test. */
+export type QueryClass = "id" | "quoted" | "known-item" | "descriptive";
+
 export interface SearchExplain {
   mode: SearchMode;
   reranked: boolean;
+  /** search-eval 2b-1 — the query's class, after the engine's known-item test. */
+  queryClass?: QueryClass;
+  /** search-eval 2b-1 — every fused list in fusion order: its ranked ids and weight, so fusion replays offline. */
+  legs?: Array<{ retriever: string; weight: number; ids: string[] }>;
   candidatesPerRetriever: number;
   vectorCandidates: number;
   ftsCandidates: number;

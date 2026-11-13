@@ -14,6 +14,7 @@
 import { createLogger } from "../logger.js";
 import { detectFormatIntent, detectSourceHints } from "./names.js";
 import { findNameVariants, swapTerm, ALIAS_MAX_PLACES, type NameVariant } from "./place-aliases.js";
+import type { QueryClass } from "./types.js";
 
 const log = createLogger("search:parse");
 
@@ -56,6 +57,8 @@ export interface ParsedQuery {
    * named in the query, in the stored `catalogue_ref` form, with the one source it can belong to.
    */
   catalogueRef?: { source: "nma" | "vhd"; ref: string };
+  /** search-eval 2b-1 (#989): `queryClass()`; the engine may lift `descriptive` to `known-item` after its FTS leg. */
+  queryClass: QueryClass;
 }
 
 // =============================================================================
@@ -260,6 +263,8 @@ function extractDates(
 // Query Cleaning
 // =============================================================================
 
+const WHOLE_QUOTE = /^"[^"]{3,}"$/;
+
 /** Patterns indicating a known-item/catalogue lookup — not exploratory. */
 const LEXICAL_EXACT_PATTERNS = [
   /^VPRS\s*\d+/i,              // PROV series: "VPRS 1189"
@@ -267,11 +272,28 @@ const LEXICAL_EXACT_PATTERNS = [
   /^VHR\s*H\s*\d{1,4}\b/i,      // VHR number, the form extractCatalogueRef reads: "VHR H0951", "vhr h951" (#600)
   /^R\d{4,}/i,                  // NMA registration: "R12345"
   /^\d{4}\.(0\d{3}(\.\d{1,5})*|\d{4}(\.\d{1,5})+)(\.[A-Za-z]\d?)?$/, // NMA object identifier "1988.0094.0018" (#388; lettered part #539), not "1850.1860"
-  /^"[^"]{3,}"$/,              // Quoted exact phrase
+  WHOLE_QUOTE,                 // Quoted exact phrase
 ];
 
 function isLexicalExactQuery(query: string): boolean {
   return LEXICAL_EXACT_PATTERNS.some((p) => p.test(query.trim()));
+}
+
+/**
+ * search-eval 2b-1 (#989, D18): `id` (an identifier pattern other than the whole-query quote, or a series / catalogue
+ * ref anywhere) · `quoted` (any balanced `"…"` phrase, #292) · else `descriptive`. `known-item` is the engine's call.
+ */
+export function queryClass(query: string): Exclude<QueryClass, "known-item"> {
+  const q = query.trim();
+  if (LEXICAL_EXACT_PATTERNS.some((p) => p !== WHOLE_QUOTE && p.test(q)) || extractProvSeries(query) || extractCatalogueRef(query)) return "id";
+  return quoteSpans(query).length > 0 ? "quoted" : "descriptive";
+}
+
+/** D18 F4: `title` holds every query word of > 2 chars (applyBoosts' split); a query with no such word never covers. */
+export function coversTitle(query: string, title: string): boolean {
+  const words = query.toLowerCase().split(/\s+/).filter((w) => w.length > 2);
+  const t = title.toLowerCase();
+  return words.length > 0 && words.every((w) => t.includes(w));
 }
 
 /** #380 — the series number in `VPRS 1189`, anywhere in the query, as `VPRS1189`. */
@@ -369,6 +391,7 @@ export function parseQuery(query: string): ParsedQuery {
     isLexicalExact: isLexicalExactQuery(query),
     provSeries: extractProvSeries(query),
     catalogueRef: extractCatalogueRef(query),
+    queryClass: queryClass(query),
   };
 
   if (nameVariants.length > 0 || dates.yearFrom !== undefined || formatIntent) {

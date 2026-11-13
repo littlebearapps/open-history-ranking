@@ -23,6 +23,9 @@ export const GEO_DEFAULT_RADIUS_KM = 50;
 export const RRF_K = 60;
 export const FTS_BM25_RANK = "bm25(8.0, 3.0, 1.0)"; // title, description, subjects column weights
 export const FTS_RELAXED_WEIGHT = 0.5;
+// Thin-record keyword pilot (#994 D9): the fts5-keywords leg, off unless OH_KEYWORD_LEG is set. UNMEASURED — P2 runs
+// 0.5 and 1.0 as arms; it joins RANKING_CONSTANTS (and the doc table) only when the leg is flipped on in prod.
+export const KEYWORD_LEG_WEIGHT = 0.5;
 export const VECTOR_PRIMARY_WEIGHT = 2.0;
 export const VECTOR_VARIANT_WEIGHT = 1.0;
 export const PROV_SERIES_SEEK_WEIGHT = 4.0;
