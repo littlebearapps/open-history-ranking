@@ -54,9 +54,9 @@ export const ALIAS_MAX_PLACES = 2;
  * (Newtown NSW/Geelong, Fitzroy Crossing/River, Stuart Highway, Palmerston NT, Yuille). They still appear as
  * variants of an unambiguous name (Darwin → Palmerston).
  */
-const AMBIGUOUS_NAMES = new Set(["fitzroy", "newtown", "stuart", "palmerston", "yuille"]);
+export const AMBIGUOUS_NAMES = new Set(["fitzroy", "newtown", "stuart", "palmerston", "yuille"]);
 /** Phrases blanked before matching, so a name inside them never triggers ("charles darwin" is not Darwin). */
-const BLOCKING_PHRASES = [/\bcharles\s+darwin\b/gi];
+export const BLOCKING_PHRASES = [/\bcharles\s+darwin\b/gi];
 
 const DEFAULT_PATH = new URL("../../reference-data/place-aliases/place-aliases.jsonl", import.meta.url);
 

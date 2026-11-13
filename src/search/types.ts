@@ -113,6 +113,9 @@ export interface SearchTiming {
   synthesisMs?: number;
   facetMs?: number;
   totalMs: number;
+  /** #985 — served from the result cache (or a coalesced in-flight search); every stage field is then 0. */
+  cacheHit?: boolean;
+  cacheAgeMs?: number;
 }
 
 export interface SearchExplain {
@@ -193,6 +196,28 @@ export interface Attribution {
   attribution: string;
   url: string;
 }
+
+/**
+ * A place resolved from the query text by the gazetteer (#987, D3/D10). The bbox is the seam for a later retrieval
+ * leg or hub page; P2 surfaces it as `_parsed.geoPlace`.
+ */
+export type GeoPlaceResult =
+  | {
+      status: "resolved";
+      place: {
+        /** ABS code with its structure prefix, e.g. `UCL202005`. */
+        id: string;
+        name: string;
+        state: string;
+        kind: "ucl" | "sal";
+        /** [latMin, lonMin, latMax, lonMax], GDA2020 (≈ WGS84). */
+        bbox: [number, number, number, number];
+        lat: number;
+        lon: number;
+        radiusKm: number;
+      };
+    }
+  | { status: "ambiguous" | "multiple" | "none"; candidates?: number };
 
 export interface ParsedQueryInfo {
   /** The text the FTS5 leg matched on (#288 — numeric date token removed). */
