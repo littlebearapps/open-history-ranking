@@ -64,6 +64,8 @@ export interface ThinRecord {
   unified_subtype: string | null;
   viewable_online: number | null;
   state: string | null;
+  /** place-filters P2 (migration 066): NULL = recorded or no state; 'inferred' = filled by an inference rule (src/lib/state-source.ts). */
+  state_source?: string | null;
   has_image: number | null;
   decade: number | null;
   licence_category: string | null;

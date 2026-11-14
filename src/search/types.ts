@@ -248,7 +248,7 @@ export interface HybridSearchResult {
   /**
    * The post-filtered candidate pool: `CANDIDATE_COUNT` (200) × up to four retrieval legs,
    * typically 200–600 after overlap. NOT how many corpus records match — the engine never
-   * counts the corpus (#260 / #63 D6). Render as "N retrieved matches", never "N results".
+   * counts the corpus (#260 / #63 D6). The portal renders "N results" plus a visible "closest records, not every match" line (portal-account D7).
    */
   candidateCount: number;
   /** Names what the counts measure; the only kind the engine produces today. */
