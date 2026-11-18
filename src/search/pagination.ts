@@ -36,6 +36,8 @@ export function computeQueryHash(params: {
   // cursor reuse once filter forms drive pagination.
   sort?: string;
   pageSize?: number;
+  /** #1141 — present only as `false` (rerank off), so the default hash is unchanged. */
+  rerank?: false;
   /** #353 policy tokens (`vx:v1:N<n>`, `vp:v1`), present only when the flag is ON — see
    *  `searchPolicyHashFields` (`vector-exact.ts`). Absent ⇒ today's hash, byte for byte. */
   vectorExact?: string;
@@ -69,11 +71,12 @@ export function decodeCursor(cursorString: string): PaginationCursor | null {
   try {
     const json = Buffer.from(cursorString, "base64url").toString("utf-8");
     const parsed = JSON.parse(json) as Record<string, unknown>;
-    if (typeof parsed.offset !== "number" || typeof parsed.queryHash !== "string") {
+    const offset = parsed.offset;
+    if (!Number.isSafeInteger(offset) || (offset as number) < 0 || typeof parsed.queryHash !== "string") {
       return null;
     }
     const seed = Number.isSafeInteger(parsed.seed) ? (parsed.seed as number) : undefined;
-    return { offset: parsed.offset, queryHash: parsed.queryHash, ...(seed !== undefined ? { seed } : {}) };
+    return { offset: offset as number, queryHash: parsed.queryHash, ...(seed !== undefined ? { seed } : {}) };
   } catch {
     // logging-exempt: malformed pagination cursor from client → null → caller returns 400.
     return null;
