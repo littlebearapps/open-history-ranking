@@ -135,11 +135,23 @@ export interface ThinIngestRecord {
    * (Trove; GHAP, which failed the P3 review). Set by each transform via `src/lib/description-presence.ts`; not a content-hash input (S11).
    */
   has_description?: 0 | 1 | null;
+  /**
+   * source-provenance P4 (migration 070): a Trove WORK's holders beyond `holding[0]`, set by `transformTroveWork` only
+   * (`[]` when single-held; absent on every other record). NOT a content-hash input and never inside `rich_metadata`:
+   * smartUpsert writes it to `trove_work_holdings` on INSERT, UPDATE and TOUCH alike.
+   */
+  extraHoldings?: { firstNuc: string | null; holders: TroveExtraHolder[] };
 }
 
 // =============================================================================
 // Smart Sync Types
 // =============================================================================
+
+/** One extra holder of a Trove work: a NUC, or a name-only holder (Internet Archive) with `nuc` null. */
+export interface TroveExtraHolder {
+  nuc: string | null;
+  name: string | null;
+}
 
 export interface SmartSyncStats {
   source: string;
@@ -155,6 +167,10 @@ export interface SmartSyncStats {
   embedSkipped?: number;
   /** Sched-work P2 — of those, the ones whose filter payload changed (a `setFilterPayloads`, no embed). */
   payloadOnly?: number;
+  /** source-provenance P4 — Trove works seen with ≥ 1 extra holder, the extra holders written, and works whose first holder has no NUC but a later one does. */
+  multiHeld?: number;
+  extraHolders?: number;
+  firstHolderNoNuc?: number;
 }
 
 // =============================================================================
