@@ -257,6 +257,9 @@ export interface HybridSearchResult {
   timing: SearchTiming;
   _warnings?: string[];
   _explain?: SearchExplain;
+  /** online-ranking-learning P2 (#995) — present only on an interleaved list (`OH_INTERLEAVE`, organic portal): the
+   *  comparison id and the team (arm) that supplied each card on this page, in card order. */
+  _interleave?: { comparison: string; teams: Array<"a" | "b"> };
   _parsed?: ParsedQueryInfo;
   grouped?: GroupedResult[];
   groupCount?: number;

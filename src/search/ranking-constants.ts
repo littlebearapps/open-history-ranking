@@ -43,3 +43,11 @@ export const RANKING_CONSTANTS = {
   YEAR_SIGMA, GEO_DEFAULT_RADIUS_KM, RRF_K, FTS_BM25_RANK, FTS_RELAXED_WEIGHT, VECTOR_PRIMARY_WEIGHT,
   VECTOR_VARIANT_WEIGHT, PROV_SERIES_SEEK_WEIGHT, CATALOGUE_REF_SEEK_WEIGHT, PUBLICATION_SEEK_WEIGHT, CANDIDATE_COUNT, RERANK_WINDOW,
 } as const;
+
+/**
+ * online-ranking-learning P2 (#995, D3): live interleaving comparisons, by id. Arm A is the served order; arm B
+ * reorders only the same reranked window (a rerank/fusion blend or a post-rerank override), so a comparison costs no
+ * extra vector query, embed or rerank. `OH_INTERLEAVE=<id>` turns one on; empty until P3 registers the first.
+ */
+export type InterleaveArm = (window: ReadonlyArray<{ id: string; boostedScore: number; rerankScore?: number }>) => string[];
+export const INTERLEAVE_COMPARISONS: Record<string, InterleaveArm> = {};

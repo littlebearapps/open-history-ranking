@@ -11,6 +11,8 @@ import type { PaginationInfo } from "./types.js";
 export interface PaginationCursor {
   offset: number;
   queryHash: string;
+  /** online-ranking-learning P2 (D4) — the interleave seed, only on an interleaved list (absent ⇒ today's cursor). */
+  seed?: number;
 }
 
 /**
@@ -70,7 +72,8 @@ export function decodeCursor(cursorString: string): PaginationCursor | null {
     if (typeof parsed.offset !== "number" || typeof parsed.queryHash !== "string") {
       return null;
     }
-    return { offset: parsed.offset, queryHash: parsed.queryHash };
+    const seed = Number.isSafeInteger(parsed.seed) ? (parsed.seed as number) : undefined;
+    return { offset: parsed.offset, queryHash: parsed.queryHash, ...(seed !== undefined ? { seed } : {}) };
   } catch {
     // logging-exempt: malformed pagination cursor from client → null → caller returns 400.
     return null;
@@ -82,6 +85,7 @@ export function buildPaginationInfo(
   pageSize: number,
   totalResults: number,
   queryHash: string,
+  seed?: number,
 ): PaginationInfo {
   const totalPages = Math.ceil(totalResults / pageSize);
   const page = Math.floor(offset / pageSize) + 1;
@@ -89,8 +93,8 @@ export function buildPaginationInfo(
   const hasPrev = offset > 0;
 
   return {
-    cursor: hasNext ? encodeCursor({ offset: offset + pageSize, queryHash }) : undefined,
-    prevCursor: hasPrev ? encodeCursor({ offset: Math.max(0, offset - pageSize), queryHash }) : undefined,
+    cursor: hasNext ? encodeCursor({ offset: offset + pageSize, queryHash, seed }) : undefined,
+    prevCursor: hasPrev ? encodeCursor({ offset: Math.max(0, offset - pageSize), queryHash, seed }) : undefined,
     page,
     pageSize,
     totalResults,
