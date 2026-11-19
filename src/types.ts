@@ -264,6 +264,8 @@ export interface SourceStatus {
   // Migration 056 (scheduled-work efficiency P1). Start of the last COMPLETED modified-since cycle
   // (trove only); NULL until a stamped cycle completes, and again after a full-scan completion.
   delta_watermark_at: string | null;
+  // Migration 073 (#1143). JSON of the deletion-reaper fire still owed for the latest full scan; NULL = none.
+  reaper_owed?: string | null;
 }
 
 // =============================================================================
