@@ -53,7 +53,8 @@ export function applyBoosts(
     if (title) {
       const titleLower = title.toLowerCase();
       if (titleLower === queryLower) {
-        const factor = queryWords.length >= TITLE_EXACT_LONG_MIN_WORDS ? TITLE_EXACT_LONG_BOOST : TITLE_EXACT_BOOST;
+        // #784: a file/catalogue number ("76/2114", "Pt.0001") names one record however few words the title has
+        const factor = queryWords.length >= TITLE_EXACT_LONG_MIN_WORDS || /\d[./]\d/.test(queryLower) ? TITLE_EXACT_LONG_BOOST : TITLE_EXACT_BOOST;
         totalBoost *= factor;
         boosts.push({ signal: "title_exact", factor });
       } else {

@@ -10,7 +10,7 @@
 export const TITLE_EXACT_BOOST = 1.5;
 // #782/#784: an exact title on a long search names one record, so it must beat a meaning-match #1 (weight 2) in fusion.
 export const TITLE_EXACT_LONG_BOOST = 3.0;
-export const TITLE_EXACT_LONG_MIN_WORDS = 4; // query words of 3+ characters
+export const TITLE_EXACT_LONG_MIN_WORDS = 4; // query words of 3+ characters (a file number like 76/2114 also counts as long, #784)
 export const TITLE_SUBSTRING_BOOST = 1.2;
 export const YEAR_MAX_BOOST = 1.3; // at an exact year match
 export const GEO_MAX_BOOST = 1.25; // at the exact location
