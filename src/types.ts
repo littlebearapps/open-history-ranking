@@ -266,6 +266,8 @@ export interface SourceStatus {
   delta_watermark_at: string | null;
   // Migration 073 (#1143). JSON of the deletion-reaper fire still owed for the latest full scan; NULL = none.
   reaper_owed?: string | null;
+  // Migration 075 (#1188). Errors the latest run added (its ctx.errors); NULL = none recorded since 075.
+  last_run_errors?: number | null;
 }
 
 // =============================================================================

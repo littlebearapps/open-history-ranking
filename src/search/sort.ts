@@ -16,8 +16,8 @@
  *  - `relevance` is a no-op (the pipeline order stands).
  *  - records with a null/unknown year always sort last, in both directions.
  *  - within an equal year, the input order (post-rerank relevance) is preserved via a
- *    captured ordinal — so pagination stays stable, because the candidate array is
- *    rebuilt identically for every request of the same query.
+ *    captured ordinal, so the sort is deterministic for a given input. Pages stay stable
+ *    because later pages slice page 1's pinned list (#1179), not because the input repeats.
  */
 import type { SearchSort } from "./types.js";
 

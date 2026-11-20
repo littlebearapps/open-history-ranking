@@ -160,3 +160,38 @@ export function parsePublicationIds(raw: unknown): { ids: string[] | undefined }
   if (ids.length > MAX_PUBLICATION_IDS) return { error: `at most ${MAX_PUBLICATION_IDS} publication ids` };
   return { ids: ids.length ? ids : undefined };
 }
+
+type NumberSpec = { int?: boolean; min?: number; max?: number; clampMax?: boolean };
+/** #1192 — the numeric search params and their bounds; `limit`/`pageSize` keep their existing max of 100. */
+const SEARCH_NUMBERS = {
+  limit: { int: true, min: 1, max: 100, clampMax: true }, // above 100 is capped, as before #1192
+  pageSize: { int: true, min: 1, max: 100, clampMax: true },
+  yearFrom: { int: true },
+  yearTo: { int: true },
+  lat: { min: -90, max: 90 },
+  lon: { min: -180, max: 180 },
+  radiusKm: { min: 0 },
+} satisfies Record<string, NumberSpec>;
+type SearchNumbers = Partial<Record<keyof typeof SEARCH_NUMBERS, number>>;
+
+/**
+ * #1192 — the trust boundary for the numeric search params, from GET (strings) or POST (numbers): a non-finite,
+ * fractional-where-integer or out-of-range value is a 400 naming the parameter, never a NaN bound to SQLite as NULL.
+ */
+export function parseSearchNumbers(get: (name: string) => unknown): { values: SearchNumbers } | { error: string } {
+  const values: SearchNumbers = {};
+  for (const [name, spec] of Object.entries(SEARCH_NUMBERS) as [keyof SearchNumbers, NumberSpec][]) {
+    const raw = get(name);
+    if (raw === undefined || raw === null || (typeof raw === "string" && raw.trim() === "")) continue;
+    const n = typeof raw === "number" ? raw : typeof raw === "string" ? Number(raw) : NaN;
+    if (!Number.isFinite(n) || (spec.int && !Number.isInteger(n))) {
+      return { error: `${name} must be ${spec.int ? "an integer" : "a finite number"}` };
+    }
+    if (spec.clampMax && spec.max !== undefined && n > spec.max) { values[name] = spec.max; continue; }
+    if ((spec.min !== undefined && n < spec.min) || (spec.max !== undefined && n > spec.max)) {
+      return { error: `${name} must be ${spec.max === undefined ? `at least ${spec.min}` : `between ${spec.min} and ${spec.max}`}` };
+    }
+    values[name] = n;
+  }
+  return { values };
+}

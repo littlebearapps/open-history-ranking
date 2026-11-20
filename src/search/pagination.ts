@@ -13,7 +13,11 @@ export interface PaginationCursor {
   queryHash: string;
   /** online-ranking-learning P2 (D4) — the interleave seed, only on an interleaved list (absent ⇒ today's cursor). */
   seed?: number;
+  /** #1179 — the id of the pinned ordered list this traversal pages over (`pinned-list.ts`; absent on a pre-#1179 cursor). */
+  list?: string;
 }
+
+const LIST_RE = /^[0-9a-f]{12}$/;
 
 /**
  * Compute a query hash from canonical search parameters.
@@ -76,7 +80,9 @@ export function decodeCursor(cursorString: string): PaginationCursor | null {
       return null;
     }
     const seed = Number.isSafeInteger(parsed.seed) ? (parsed.seed as number) : undefined;
-    return { offset: offset as number, queryHash: parsed.queryHash, ...(seed !== undefined ? { seed } : {}) };
+    const list = parsed.list;
+    if (list !== undefined && (typeof list !== "string" || !LIST_RE.test(list))) return null;
+    return { offset: offset as number, queryHash: parsed.queryHash, ...(seed !== undefined ? { seed } : {}), ...(list !== undefined ? { list } : {}) };
   } catch {
     // logging-exempt: malformed pagination cursor from client → null → caller returns 400.
     return null;
@@ -89,6 +95,7 @@ export function buildPaginationInfo(
   totalResults: number,
   queryHash: string,
   seed?: number,
+  list?: string,
 ): PaginationInfo {
   const totalPages = Math.ceil(totalResults / pageSize);
   const page = Math.floor(offset / pageSize) + 1;
@@ -96,8 +103,8 @@ export function buildPaginationInfo(
   const hasPrev = offset > 0;
 
   return {
-    cursor: hasNext ? encodeCursor({ offset: offset + pageSize, queryHash, seed }) : undefined,
-    prevCursor: hasPrev ? encodeCursor({ offset: Math.max(0, offset - pageSize), queryHash, seed }) : undefined,
+    cursor: hasNext ? encodeCursor({ offset: offset + pageSize, queryHash, seed, list }) : undefined,
+    prevCursor: hasPrev ? encodeCursor({ offset: Math.max(0, offset - pageSize), queryHash, seed, list }) : undefined,
     page,
     pageSize,
     totalResults,

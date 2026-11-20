@@ -238,6 +238,8 @@ export interface ParsedQueryInfo {
   reformulations: string[];
 }
 
+export interface SearchExecution { reranked: boolean; degraded: boolean; warnings: string[] }
+
 export interface HybridSearchResult {
   records: ThinRecord[];
   /**
@@ -256,6 +258,9 @@ export interface HybridSearchResult {
   _attribution: Attribution[];
   timing: SearchTiming;
   _warnings?: string[];
+  /** #1181 — what ranked this page: a reranker reordered it; a leg/provider failure weakened it; every warning. Optional
+   *  only so an entry written before #1181 still reads (consumers treat absent as false / none). */
+  execution?: SearchExecution;
   _explain?: SearchExplain;
   /** online-ranking-learning P2 (#995) — present only on an interleaved list (`OH_INTERLEAVE`, organic portal): the
    *  comparison id and the team (arm) that supplied each card on this page, in card order. */

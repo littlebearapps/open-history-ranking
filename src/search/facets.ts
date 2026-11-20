@@ -97,11 +97,12 @@ export function computeFacets(records: ThinRecord[]): SearchFacets {
       subtypeMap.set(record.unified_subtype, (subtypeMap.get(record.unified_subtype) ?? 0) + 1);
     }
 
-    const viewableKey = record.viewable_online === 1 ? "Yes" : "No";
-    viewableMap.set(viewableKey, (viewableMap.get(viewableKey) ?? 0) + 1);
+    // #1192 — NULL (unknown) is in neither bucket, matching the `=true` / `=false` hard filters (filter-split.ts).
+    const viewableKey = record.viewable_online === 1 ? "Yes" : record.viewable_online === 0 ? "No" : null;
+    if (viewableKey) viewableMap.set(viewableKey, (viewableMap.get(viewableKey) ?? 0) + 1);
 
-    const imageKey = record.has_image === 1 ? "Yes" : "No";
-    imageMap.set(imageKey, (imageMap.get(imageKey) ?? 0) + 1);
+    const imageKey = record.has_image === 1 ? "Yes" : record.has_image === 0 ? "No" : null;
+    if (imageKey) imageMap.set(imageKey, (imageMap.get(imageKey) ?? 0) + 1);
 
     if (record.licence_category) {
       licenceMap.set(record.licence_category, (licenceMap.get(record.licence_category) ?? 0) + 1);
