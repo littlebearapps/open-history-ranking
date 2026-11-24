@@ -34,8 +34,8 @@ describe("groupByEntity — a variant carries its GHAP layer", () => {
     expect(groups).toHaveLength(1);
     expect(groups[0]!.primary.id).toBe("ghap-place-td15b1");
     expect(groups[0]!.variants).toEqual([
-      { id: "ghap-place-td0ce0", source: "ghap", url: "https://example.org/ghap-place-td0ce0", collection: "Colonial Frontier Massacres" },
-      { id: "ghap-place-te1606", source: "ghap", url: "https://example.org/ghap-place-te1606", collection: "Gomeroi Resistance" },
+      { id: "ghap-place-td0ce0", source: "ghap", url: "https://example.org/ghap-place-td0ce0", collection: "Colonial Frontier Massacres", title, year: 1838 },
+      { id: "ghap-place-te1606", source: "ghap", url: "https://example.org/ghap-place-te1606", collection: "Gomeroi Resistance", title, year: 1838 },
     ]);
   });
 

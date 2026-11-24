@@ -120,6 +120,8 @@ export function groupByEntity(records: ThinRecord[]): GroupedResult[] {
         source: entry.record.source,
         url: entry.record.url,
         collection: ghapCollection(entry.record),
+        title: parseTinyMetadataTitle(entry.record.tiny_metadata) ?? null,
+        year: entry.record.year,
       }));
 
       results.push({

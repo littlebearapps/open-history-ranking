@@ -243,7 +243,14 @@ export interface ParsedQueryInfo {
   reformulations: string[];
 }
 
-export interface SearchExecution { reranked: boolean; degraded: boolean; warnings: string[] }
+export interface SearchExecution {
+  reranked: boolean;
+  degraded: boolean;
+  warnings: string[];
+  /** portal-uiux P8 — strict + relaxed FTS candidates; `complete` is false when the count can't be trusted (FTS timeout,
+   *  an all-stop-word query, no FTS leg). Optional: a pinned list or cache entry from before P8 lacks it. */
+  lexical?: { candidates: number; complete: boolean };
+}
 
 export interface HybridSearchResult {
   records: ThinRecord[];
@@ -292,6 +299,9 @@ export interface RecordVariant {
   url: string;
   /** A GHAP variant's layer (`rich_metadata.collection`), else null: the portal's D14 page veil reads it (cultural-content-notes Phase 3 ruling 1). */
   collection: string | null;
+  /** #1293 U10 — the variant's own title (the tiny_metadata one it was grouped on) and year, so a list can name it. */
+  title: string | null;
+  year: number | null;
 }
 
 export interface GroupedResult {
