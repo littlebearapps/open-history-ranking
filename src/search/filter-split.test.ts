@@ -21,6 +21,7 @@ import type { SearchFilters } from "./types.js";
 
 function rec(over: Partial<PostFilterRecord> = {}): PostFilterRecord {
   return {
+    id: "slv-1",
     year: 1885,
     lat: -37.8136,
     lon: 144.9631,

@@ -88,3 +88,29 @@ export function buildPublicationLeg(opts: {
     weight: PUBLICATION_SEEK_WEIGHT,
   };
 }
+
+/**
+ * source-provenance P10 item 7 — a `creator` filter's own list, the P9 § 5 / publication pattern: the creator's records
+ * (already resolved off the covering `(name_norm, record_id)` index), scoped to `sources` by their id prefix, so a rare
+ * creator under a common query is never lexically empty. Index order, so the publication leg's low weight: it fills
+ * the pool and the reranker orders it.
+ * shortcut: soft-deleted members take slots until the post-filter drops them; upgrade to a live-only seek if a creator
+ * with more than CANDIDATE_COUNT records shows a thin pool.
+ */
+export function buildCreatorLeg(opts: {
+  ids: readonly string[] | undefined;
+  mode: string;
+  sources: readonly string[] | undefined;
+  limit: number;
+  sourceOf: (id: string) => string | null;
+}): RankedList | null {
+  const { mode, sources, limit, sourceOf } = opts;
+  if (!opts.ids?.length || (mode !== "hybrid" && mode !== "keyword")) return null;
+  const ids = opts.ids.filter((id) => !sources?.length || sources.includes(sourceOf(id) ?? "")).slice(0, limit);
+  if (ids.length === 0) return null;
+  return {
+    retriever: "creator-seek",
+    results: ids.map((id, i) => ({ id, rank: i + 1, retriever: "creator-seek" })),
+    weight: PUBLICATION_SEEK_WEIGHT,
+  };
+}

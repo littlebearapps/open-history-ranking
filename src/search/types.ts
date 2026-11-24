@@ -27,6 +27,11 @@ export interface SearchFilters {
   institution?: string[];
   /** #398 P2 — Trove newspaper title ids (`publication_id`, D1); exact, and a row with no title id fails it (D3). */
   publication?: string[];
+  /**
+   * source-provenance P10 — one creator (`record_creators.name_norm`), explicit only. `ids` is its member set, resolved
+   * once by `executeSearch`: the post-filter's twin of the FTS WHERE's `record_creators` subquery.
+   */
+  creator?: { name_norm: string; ids: ReadonlySet<string> };
   /** Funnel Phase 2 (D3, D6): with `state`, also keep rows whose state IS NULL ("no place recorded"). */
   includeUnplaced?: boolean;
   /** Funnel Phase 2: with a year bound, also keep rows whose year IS NULL ("undated"). */
