@@ -349,23 +349,45 @@ export interface SubtypeTitleRemap {
   inScope: (nuc: string) => boolean;
   pattern: RegExp;
   target: string;
+  /** `[lo, hi)` range of the partial `idx_search_records_trove_nuc` index holding the scope (the backfill's read). */
+  nucRange: readonly [string, string];
 }
 
-export const SUBTYPE_TITLE_REMAPS: Readonly<Record<string, SubtypeTitleRemap>> = {
-  trove: {
-    from: ["photograph", "object", "work"],
-    inScope: (nuc) => nuc === "NMUS" || nuc.startsWith("NMUS:"),
-    pattern: /\bposters?\b/i,
-    target: "poster",
-  },
+const TROVE_PHOTO_FROM = ["photograph", "object", "work"] as const;
+
+/**
+ * #1360 — Libraries Tasmania (`TSL`) archival records reach Trove typed "Photograph". Measured over
+ * the 190,897-row `TSL` cohort (2026-11-27): each pattern is anchored to one catalogue shape whose
+ * sampled precision was ≥ 97 %. Free-form `Plan - …` titles (~78 % drawings, the rest survey maps)
+ * and `letter` titles are deliberately not remapped.
+ */
+const tsl = (pattern: RegExp, target: string): SubtypeTitleRemap =>
+  ({ from: TROVE_PHOTO_FROM, inScope: (nuc) => nuc === "TSL", pattern, target, nucRange: ["TSL", "TSL:"] });
+
+/** Per source, in order; the first in-scope rule whose pattern matches wins. */
+export const SUBTYPE_TITLE_REMAPS: Readonly<Record<string, readonly SubtypeTitleRemap[]>> = {
+  trove: [
+    {
+      from: TROVE_PHOTO_FROM,
+      inScope: (nuc) => nuc === "NMUS" || nuc.startsWith("NMUS:"),
+      pattern: /\bposters?\b/i,
+      target: "poster",
+      nucRange: ["NMUS", "NMUT"],
+    },
+    tsl(/\[records\]\s*$/i, "document"), // `<agency | person> TA… / NG… [Records]` record-set entries
+    tsl(/^\s*maps?\b/i, "map"), // `Map - <county> N - …` survey maps
+    tsl(/^\s*deeds?\b/i, "document"), // `Deed Memorials Book …`, `Deeds of land grants`
+    tsl(/^\s*plan (\d|no barcode)/i, "drawing"), // numbered TGR / engineering plans (`PLAN 2020823 …`)
+  ],
 };
 
 function titleRemap(input: ResolveSubtypeInput, normalised: string): string | undefined {
-  const rule = SUBTYPE_TITLE_REMAPS[input.source];
-  if (rule === undefined || !input.title || !rule.from.includes(normalised)) return undefined;
+  const rules = SUBTYPE_TITLE_REMAPS[input.source];
+  const title = input.title;
+  if (rules === undefined || !title) return undefined;
   const nuc = readSignal(input.richMetadata, ["flags", "nuc"]);
-  if (typeof nuc !== "string" || !rule.inScope(nuc.trim())) return undefined;
-  return rule.pattern.test(input.title) ? rule.target : undefined;
+  if (typeof nuc !== "string") return undefined;
+  return rules.find((r) => r.from.includes(normalised) && r.inScope(nuc.trim()) && r.pattern.test(title))?.target;
 }
 
 /**
