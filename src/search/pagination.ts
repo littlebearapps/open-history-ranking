@@ -57,6 +57,8 @@ export function computeQueryHash(params: {
   publication?: string[];
   /** source-provenance P10 — a creator's name_norm; absent ⇒ today's hash. */
   creator?: string;
+  /** source-provenance P9 — a PROV agency VA id; absent ⇒ today's hash. */
+  provAgency?: string;
   /** institution-identity P3 — the body_key and its members_hash, set only for a body search (else absent ⇒ today's hash). */
   body?: string;
   bodyMembers?: string;

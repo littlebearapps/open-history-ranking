@@ -32,6 +32,12 @@ export interface SearchFilters {
    * once by `executeSearch`: the post-filter's twin of the FTS WHERE's `record_creators` subquery.
    */
   creator?: { name_norm: string; ids: ReadonlySet<string> };
+  /**
+   * source-provenance P9 — one PROV agency (VA id), explicit only: its own rows or any record in its series. Resolved
+   * once by `executeSearch` (`ProvAgencyFilter`, src/db.ts): `series` and `direct()` are the post-filter's twin of the
+   * FTS WHERE's two subqueries on `va`. Structural here, so the exported search types never import the DB layer.
+   */
+  provAgency?: { va: string; series: ReadonlySet<string>; direct(id: string): boolean };
   /** Funnel Phase 2 (D3, D6): with `state`, also keep rows whose state IS NULL ("no place recorded"). */
   includeUnplaced?: boolean;
   /** Funnel Phase 2: with a year bound, also keep rows whose year IS NULL ("undated"). */

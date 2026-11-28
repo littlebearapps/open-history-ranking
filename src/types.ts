@@ -75,6 +75,8 @@ export interface ThinRecord {
   last_verified_at: number | null;
   /** #398 — a Trove article's newspaper title id (migration 053); NULL on every other row. */
   trove_publication_id?: string | null;
+  /** #380 — a PROV item's/image's series ("VPRS24", migration 048); NULL on every other row. */
+  prov_series?: string | null;
   /** Soft-delete (migration 028): set by a reaper / scope removal; search drops the row (#546). */
   deleted_at?: string | null;
   created_at: string;

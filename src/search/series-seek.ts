@@ -118,3 +118,27 @@ export function buildCreatorLeg(opts: {
     weight: PUBLICATION_SEEK_WEIGHT,
   };
 }
+
+/**
+ * source-provenance P9 § 5 — a `prov_agency` filter's own list: the agency's rows (series first, then items) off its
+ * primary key, then its series' rows (items and images) off `idx_search_records_prov_series`, so a rare agency under a
+ * common query is never lexically empty. Index order, so the publication leg's low weight.
+ */
+export function buildProvAgencyLeg<A>(opts: {
+  agency: A | undefined;
+  mode: string;
+  sources: readonly string[] | undefined;
+  limit: number;
+  seek: (agency: A, limit: number) => string[];
+}): RankedList | null {
+  const { agency, mode, sources, limit, seek } = opts;
+  if (agency === undefined || (mode !== "hybrid" && mode !== "keyword")) return null;
+  if (sources?.length && !sources.includes("prov")) return null;
+  const ids = seek(agency, limit);
+  if (ids.length === 0) return null;
+  return {
+    retriever: "prov-agency-seek",
+    results: ids.map((id, i) => ({ id, rank: i + 1, retriever: "prov-agency-seek" })),
+    weight: PUBLICATION_SEEK_WEIGHT,
+  };
+}

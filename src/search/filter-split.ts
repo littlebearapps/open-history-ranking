@@ -66,7 +66,7 @@ function inferredFormat(intent: string | undefined): UnifiedFormat | undefined {
 export type PostFilterRecord = Pick<
   ThinRecord,
   | "id" | "year" | "lat" | "lon" | "unified_format" | "unified_subtype" | "viewable_online"
-  | "state" | "has_image" | "licence_category" | "institution" | "trove_publication_id" | "deleted_at"
+  | "state" | "has_image" | "licence_category" | "institution" | "trove_publication_id" | "prov_series" | "deleted_at"
 >;
 
 /**
@@ -114,6 +114,9 @@ export function firstFailingFilter(record: PostFilterRecord, hard: SearchFilters
   if (hard.institution?.length && (!record.institution || !institutionSet(hard.institution).has(record.institution))) return "institution";
   if (hard.publication?.length && (!record.trove_publication_id || !hard.publication.includes(record.trove_publication_id))) return "publication";
   if (hard.creator && !hard.creator.ids.has(record.id)) return "creator";
+  // source-provenance P9 — in one of the agency's series (no DB read), else named by the agency itself.
+  const pa = hard.provAgency;
+  if (pa && !(record.prov_series && pa.series.has(record.prov_series)) && !pa.direct(record.id)) return "provAgency";
 
   return null;
 }
