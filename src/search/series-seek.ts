@@ -24,12 +24,16 @@ export function buildProvSeriesLeg(opts: {
   sources: readonly string[] | undefined;
   limit: number;
   seek: (series: string, limit: number) => string[];
+  /** prov-unit-seek D6: a named unit's rows (`catalogue_ref` `VPRS937.12…`) lead the leg, then the series as before. */
+  provUnit?: string;
+  unitSeek?: (ref: string, limit: number) => string[];
 }): RankedList | null {
-  const { provSeries, mode, sources, limit, seek } = opts;
+  const { provSeries, mode, sources, limit, seek, provUnit, unitSeek } = opts;
   if (!provSeries) return null;
   if (mode !== "hybrid" && mode !== "keyword") return null;
   if (sources && sources.length > 0 && !sources.includes("prov")) return null;
-  const ids = seek(provSeries, limit);
+  const unitIds = provUnit && unitSeek ? unitSeek(`${provSeries}.${provUnit}`, limit - 1) : []; // limit − 1: a ≥ limit-item unit never pushes out the series record
+  const ids = unitIds.length === 0 ? seek(provSeries, limit) : [...new Set([...unitIds, ...seek(provSeries, limit)])].slice(0, limit);
   if (ids.length === 0) return null;
   return {
     retriever: "prov-series",

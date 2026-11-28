@@ -53,6 +53,11 @@ export interface ParsedQuery {
    */
   provSeries?: string;
   /**
+   * prov-unit-seek D5: the unit of `provSeries` (`VPRS 937 unit 12` → `12`; `VPRS 937/P0/12` → `12.P0`), zeros stripped,
+   * so `${provSeries}.${provUnit}` is the stored `catalogue_ref` prefix. `VPRS 937/P0, 12` (a record ID) never sets it.
+   */
+  provUnit?: string;
+  /**
    * #388: an NMA object identifier (`1988.0094.0018`) or a VHD VHR number (`VHR H0951` → `H0951`)
    * named in the query, in the stored `catalogue_ref` form, with the one source it can belong to.
    */
@@ -302,6 +307,15 @@ export function extractProvSeries(query: string): string | undefined {
   return m ? `VPRS${m[1]}` : undefined;
 }
 
+/** prov-unit-seek D5 — `VPRS <n>[/P<c>][,] unit <u>` or `VPRS <n>/P<c>/<u>`, for the series `extractProvSeries` reads. */
+export function extractProvUnit(query: string): string | undefined {
+  const m =
+    /\bVPRS\s*0*(\d{1,6})\s*\/\s*P\s*0*(\d{1,4})\s*\/\s*0*(\d{1,6})\b/i.exec(query) ??
+    /\bVPRS\s*0*(\d{1,6})(?:\s*\/\s*P\s*0*(\d{1,4}))?\s*,?\s*unit\s+0*(\d{1,6})\b/i.exec(query);
+  if (!m || `VPRS${m[1]}` !== extractProvSeries(query)) return undefined;
+  return m[2] === undefined ? m[3] : `${m[3]}.P${m[2]}`;
+}
+
 /**
  * #388 — a catalogue identifier anywhere in the query: `VHR H0951` / `VHR H951` → vhd `H0951`;
  * a dotted NMA identifier `1988.0094.0018` (≥ two 4-digit groups, optionally a lettered part `.A`) → nma. A bare `H0951` is not
@@ -390,6 +404,7 @@ export function parseQuery(query: string): ParsedQuery {
     reformulations,
     isLexicalExact: isLexicalExactQuery(query),
     provSeries: extractProvSeries(query),
+    provUnit: extractProvUnit(query),
     catalogueRef: extractCatalogueRef(query),
     queryClass: queryClass(query),
   };

@@ -211,3 +211,33 @@ describe("queryClass — search-eval 2b-1 (#989, D18)", () => {
     expect(coversTitle("of a to", "Of a to")).toBe(false); // no word of > 2 chars → never known-item
   });
 });
+
+/**
+ * prov-unit-seek P1 (#1360, D5) — `VPRS <n>[/P<c>][,] unit <u>` and `VPRS <n>/P<c>/<u>` name a unit, in the stored
+ * zero-stripped form (`12`, or `12.P0` with a consignment). `VPRS <n>/P<c>, <x>` is PROV's post-2021 record-ID citation,
+ * not a unit, so it never sets one.
+ */
+describe("parseQuery().provUnit (prov-unit-seek D5)", () => {
+  it("reads the unit forms, zeros stripped, without a year filter", () => {
+    const cases: Array<[string, string]> = [
+      ["VPRS 937 unit 12", "12"],
+      ["vprs 937, unit 12", "12"],
+      ["VPRS 937/P0 unit 12", "12.P0"],
+      ["VPRS 937/P0000/12", "12.P0"],
+      ["VPRS 0937 unit 012", "12"],
+      ["VPRS 14517/P0001/13/168", "13.P1"],
+    ];
+    for (const [q, unit] of cases) {
+      const p = parseQuery(q);
+      expect(p.provUnit, q).toBe(unit);
+      expect(p.provSeries, q).toBe(q.includes("14517") ? "VPRS14517" : "VPRS937");
+      expect([p.yearFrom, p.yearTo], q).toEqual([undefined, undefined]);
+    }
+  });
+
+  it("is absent for the record-ID citation, a bare series, a bare unit, and a unit of another series", () => {
+    for (const q of ["VPRS 937/P0, 12", "VPRS 937", "unit 12", "VPRS 24 records, VPRS 937 unit 12"]) {
+      expect(parseQuery(q).provUnit, q).toBeUndefined();
+    }
+  });
+});

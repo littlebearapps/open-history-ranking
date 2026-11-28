@@ -136,6 +136,11 @@ export interface ThinIngestRecord {
    */
   has_description?: 0 | 1 | null;
   /**
+   * prov-unit-seek D3: a seek key the transform sets directly (PROV items' `VPRS<s>.<u>.P<c>` unit key); unset = derive
+   * from `rich_metadata` (NMA, VHD). Not a content-hash input (S11) and never inside `rich_metadata`: TOUCH COALESCE-fills it.
+   */
+  catalogue_ref?: string | null;
+  /**
    * source-provenance P4 (migration 070): a Trove WORK's holders beyond `holding[0]`, set by `transformTroveWork` only
    * (`[]` when single-held; absent on every other record). NOT a content-hash input and never inside `rich_metadata`:
    * smartUpsert writes it to `trove_work_holdings` on INSERT, UPDATE and TOUCH alike.
