@@ -293,6 +293,20 @@ export interface HybridSearchResult {
   pagination?: PaginationInfo;
   /** institution-identity P3 — set when `body` was given: the expansion this search filtered on, and its generation. */
   body?: { body_key: string; display_name: string; keys: string[]; generation: number; members_hash: string };
+  _served: SearchServed;
+}
+
+/** portal-reports P5 — how this response was produced, from values the pipeline already holds: a report snapshot's
+ *  evidence, never sent to MCP (R02). A cache hit carries the block of the search that filled the entry. */
+export interface SearchServed {
+  /** The booted engine's short git sha, as `/health` reports it ("unknown" without git). */
+  engineSha: string;
+  /** `RANKING_SHA` — the fingerprint `docs/about/how-search-ranks.md` pins. */
+  rankingSha: string;
+  /** `skipped` = the adaptive skip, named by `reason`; `fellBack` = a provider failed (the next one served, or none did). */
+  rerank: { provider: string | null; fellBack: boolean; skipped: boolean; reason?: string };
+  /** Parser inferences (boosts, not filters); `placeExpanded` = the matched places; `reformulations` = query vectors embedded. */
+  parsed: { years?: { from?: number; to?: number }; format?: string; placeExpanded?: string[]; reformulations: number };
 }
 
 // =============================================================================

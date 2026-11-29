@@ -1,10 +1,11 @@
 /**
- * Every value that sets the order of search results, in one import-free file (ranking-transparency P1).
+ * Every value that sets the order of search results, in one file importing only node:crypto (ranking-transparency P1).
  *
  * `docs/about/how-search-ranks.md` and the portal's `/how-ranking-works` table are pinned to these values under test
  * (`ranking-constants.test.ts`, `src/public/config.test.ts`). Changing one fails CI until the doc's fingerprint,
  * its `Last changed:` date (= `RANKING_LAST_CHANGED` in `src/public/config.ts`) and a changelog line move with it.
  */
+import { createHash } from "node:crypto";
 
 // Metadata boosts (boost.ts) — multiplicative, applied after fusion; tuned conservatively to avoid swamping RRF.
 export const TITLE_EXACT_BOOST = 1.5;
@@ -43,6 +44,9 @@ export const RANKING_CONSTANTS = {
   YEAR_SIGMA, GEO_DEFAULT_RADIUS_KM, RRF_K, FTS_BM25_RANK, FTS_RELAXED_WEIGHT, VECTOR_PRIMARY_WEIGHT,
   VECTOR_VARIANT_WEIGHT, PROV_SERIES_SEEK_WEIGHT, CATALOGUE_REF_SEEK_WEIGHT, PUBLICATION_SEEK_WEIGHT, CANDIDATE_COUNT, RERANK_WINDOW,
 } as const;
+
+/** The fingerprint `docs/about/how-search-ranks.md` pins, and every search's `_served.rankingSha` (portal-reports P5). */
+export const RANKING_SHA = createHash("sha256").update(JSON.stringify(RANKING_CONSTANTS)).digest("hex").slice(0, 12);
 
 /**
  * online-ranking-learning P2 (#995, D3): live interleaving comparisons, by id. Arm A is the served order; arm B
