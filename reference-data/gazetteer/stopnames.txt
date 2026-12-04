@@ -1,0 +1,20 @@
+# Names that never trigger a place match (#987, D3). One lowercase name or phrase per line, then `# why`.
+# A phrase masks its whole span, so the place name inside it can't match either ("bass strait" shields Bass).
+# Seeds: the D3 hand list, then each false geocode on benchmarks/gazetteer/tune/negatives.json. Never tune on accept/.
+# Editing this file changes gazetteerGeneration() (D7).
+
+# D3 hand seeds: towns that are also common words
+orange # also the fruit and colour (Orange NSW)
+hay # also the crop (Hay NSW)
+young # also the adjective and a surname (Young NSW)
+bright # also the adjective (Bright VIC)
+hope # also the noun
+
+# tune/ negatives (P1, 2026-11-13)
+kelly # Ned Kelly; Kelly SA
+burke and wills # the expedition; Wills QLD
+bass strait # a strait, not Bass VIC
+mallee # the region; Mallee NSW
+goldfields # "the goldfields"; Goldfields QLD
+homestead # common noun; Homestead QLD
+caroline # Caroline Chisholm; Caroline SA

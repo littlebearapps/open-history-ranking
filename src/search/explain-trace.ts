@@ -12,6 +12,9 @@
  */
 import type { BoostDetail, FusedResult, RankedList } from "./types.js";
 
+/** place-tier.ts's `TierInfo`, structurally (this file is in the public export; place-tier.ts joins it in slice C). */
+type TierInfo = { tier: "in" | "mostly" | "nearby" | "wider" | null; distanceKm?: number };
+
 export const MAX_EXPLAIN_IDS = 5;
 
 /** The earliest stage that lost the record, in pipeline order. */
@@ -40,6 +43,9 @@ export interface ExplainTraceEntry {
   cosine?: number;
   /** ranking-transparency P2 (D5): the metadata boosts this record received; read by the portal's `/why`. */
   boosts?: BoostDetail[];
+  /** entity-hubs P2b — on a picked-place search only: the record's tier (null = none) and, for `nearby`, km past the edge. */
+  placeTier?: TierInfo["tier"];
+  distanceKm?: number;
   lostAt: ExplainLossStage;
 }
 
@@ -62,6 +68,8 @@ export interface ExplainTraceInput {
   cosineOf?: (id: string) => number | undefined;
   /** The boosts a fused record received (undefined for an id never boosted). */
   boostsOf?: (id: string) => BoostDetail[] | undefined;
+  /** entity-hubs P2b — the record's place tier; set only when `place` is (undefined for an id with no record). */
+  placeTierOf?: (id: string) => TierInfo | undefined;
 }
 
 export function buildExplainTrace(i: ExplainTraceInput): Record<string, ExplainTraceEntry> {
@@ -115,6 +123,11 @@ export function buildExplainTrace(i: ExplainTraceInput): Record<string, ExplainT
     if (absorbed) entry.dedupAbsorbedInto = absorbed;
     const boosts = i.boostsOf?.(id);
     if (boosts) entry.boosts = boosts;
+    const tier = i.placeTierOf?.(id);
+    if (tier) {
+      entry.placeTier = tier.tier;
+      if (tier.distanceKm !== undefined) entry.distanceKm = Math.round(tier.distanceKm * 10) / 10;
+    }
     if (fusedEntry === undefined) {
       const cos = i.cosineOf?.(id);
       if (cos !== undefined) entry.cosine = cos;

@@ -1,0 +1,83 @@
+# One-word places that resolve with no state cue (#987, D11 Gate 0 A, 2026-11-13): every ABS UCL in a
+# SOSR_NAME_2021 band of 20,000 or more, minus the named exclusions (commented out below). Any other bare one-word
+# place needs a state word, state= or the alias register. One UCL id per line; text after # is ignored.
+# Source: ASGS_2021_SUA_UCL_SOS_SOSR_GPKG_GDA2020.gpkg (sha256 in gazetteer.jsonl header), read-only:
+#   SELECT UCL_CODE_2021, UCL_NAME_2021, STATE_CODE_2021, SOSR_NAME_2021 FROM UCL_2021_AUST_GDA2020
+#   WHERE SOSR_NAME_2021 IN ('20,000 to 49,999', '50,000 to 99,999', '100,000 to 249,999', '250,000 to 999,999', '1 million or more')
+# 75 rows. Gladstone and Maryborough stay listed: a same-named place in another state keeps them ambiguous (D3).
+
+UCL101001  # Sydney (NSW), 1 million or more
+UCL102001  # Canberra - Queanbeyan (Queanbeyan Part) (NSW), 250,000 to 999,999
+UCL102002  # Central Coast (NSW), 250,000 to 999,999
+UCL102003  # Gold Coast - Tweed Heads (Tweed Heads Part) (NSW), 250,000 to 999,999
+UCL102004  # Newcastle (NSW), 250,000 to 999,999
+UCL102005  # Wollongong (NSW), 250,000 to 999,999
+UCL111001  # Albury - Wodonga (Albury Part) (NSW), 50,000 to 99,999
+UCL111002  # Coffs Harbour (NSW), 50,000 to 99,999
+UCL111003  # Maitland (NSW) (NSW), 50,000 to 99,999
+UCL112001  # Armidale (NSW), 20,000 to 49,999
+UCL112002  # Bathurst (NSW), 20,000 to 49,999
+UCL112003  # Blue Mountains (NSW), 20,000 to 49,999
+UCL112004  # Bowral - Mittagong (NSW), 20,000 to 49,999
+UCL112005  # Cessnock (NSW), 20,000 to 49,999
+UCL112006  # Dubbo (NSW), 20,000 to 49,999
+UCL112007  # Echuca - Moama (Moama Part) (NSW), 20,000 to 49,999
+UCL112008  # Forster - Tuncurry (NSW), 20,000 to 49,999
+UCL112009  # Goulburn (NSW), 20,000 to 49,999
+# UCL112010  # Griffith (NSW), 20,000 to 49,999 — excluded (D11): also a surname (Samuel Griffith, the Griffith Review)
+UCL112011  # Kurri Kurri (NSW), 20,000 to 49,999
+UCL112012  # Lismore (NSW) (NSW), 20,000 to 49,999
+UCL112013  # Mildura - Buronga (Buronga Part) (NSW), 20,000 to 49,999
+UCL112014  # Morisset - Cooranbong (NSW), 20,000 to 49,999
+UCL112015  # Nowra - Bomaderry (NSW), 20,000 to 49,999
+# UCL112016  # Orange (NSW), 20,000 to 49,999 — excluded (D11): also the fruit and colour
+UCL112017  # Port Macquarie (NSW), 20,000 to 49,999
+UCL112018  # Tamworth (NSW), 20,000 to 49,999
+UCL112019  # Wagga Wagga (NSW), 20,000 to 49,999
+UCL201001  # Melbourne (VIC), 1 million or more
+UCL203001  # Ballarat (VIC), 100,000 to 249,999
+UCL203002  # Bendigo (VIC), 100,000 to 249,999
+UCL203003  # Geelong (VIC), 100,000 to 249,999
+UCL211001  # Albury - Wodonga (Wodonga Part) (VIC), 50,000 to 99,999
+UCL211002  # Melton (VIC), 50,000 to 99,999
+UCL212001  # Bacchus Marsh (VIC), 20,000 to 49,999
+UCL212002  # Echuca - Moama (Echuca Part) (VIC), 20,000 to 49,999
+UCL212003  # Mildura - Buronga (Mildura Part) (VIC), 20,000 to 49,999
+UCL212004  # Ocean Grove - Barwon Heads (VIC), 20,000 to 49,999
+UCL212005  # Shepparton - Mooroopna (VIC), 20,000 to 49,999
+UCL212006  # Sunbury (VIC), 20,000 to 49,999
+UCL212007  # Torquay - Jan Juc (VIC), 20,000 to 49,999
+UCL212008  # Traralgon (VIC), 20,000 to 49,999
+UCL212009  # Warrnambool (VIC), 20,000 to 49,999
+UCL301001  # Brisbane (QLD), 1 million or more
+UCL302001  # Gold Coast - Tweed Heads (Gold Coast Part) (QLD), 250,000 to 999,999
+UCL302002  # Sunshine Coast (QLD), 250,000 to 999,999
+UCL303001  # Cairns (QLD), 100,000 to 249,999
+UCL303002  # Toowoomba (QLD), 100,000 to 249,999
+UCL303003  # Townsville (QLD), 100,000 to 249,999
+UCL311001  # Bundaberg (QLD), 50,000 to 99,999
+UCL311002  # Hervey Bay (QLD), 50,000 to 99,999
+UCL311003  # Mackay (QLD), 50,000 to 99,999
+UCL311004  # Rockhampton (QLD), 50,000 to 99,999
+UCL312001  # Bongaree - Woorim (QLD), 20,000 to 49,999
+UCL312002  # Gladstone (Qld) (QLD), 20,000 to 49,999
+UCL312003  # Maryborough (Qld) (QLD), 20,000 to 49,999
+UCL312004  # Nambour (QLD), 20,000 to 49,999
+UCL401001  # Adelaide (SA), 1 million or more
+UCL412001  # Gawler (SA) (SA), 20,000 to 49,999
+UCL412002  # Mount Barker (SA) (SA), 20,000 to 49,999
+UCL412003  # Mount Gambier (SA), 20,000 to 49,999
+UCL412004  # Whyalla (SA), 20,000 to 49,999
+UCL501001  # Perth (WA) (WA), 1 million or more
+UCL511001  # Bunbury (WA), 50,000 to 99,999
+UCL512001  # Albany (WA), 20,000 to 49,999
+UCL512002  # Busselton (WA), 20,000 to 49,999
+UCL512003  # Geraldton (WA), 20,000 to 49,999
+UCL512004  # Kalgoorlie - Boulder (WA), 20,000 to 49,999
+UCL603001  # Hobart (TAS), 100,000 to 249,999
+UCL611001  # Launceston (TAS), 50,000 to 99,999
+UCL612001  # Burnie - Somerset (TAS), 20,000 to 49,999
+UCL612002  # Devonport (TAS), 20,000 to 49,999
+UCL703001  # Darwin (NT), 100,000 to 249,999
+UCL712001  # Alice Springs (NT), 20,000 to 49,999
+UCL802001  # Canberra - Queanbeyan (Canberra Part) (ACT), 250,000 to 999,999

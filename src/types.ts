@@ -95,6 +95,10 @@ export interface ThinRecord {
   institution_display?: string;
   /** source-provenance P5 — PROV agencies from the record's flags, linked through the registry's VA rows. */
   agency_links?: AgencyLink[];
+  /** entity-hubs P2b — set only on a picked-place search (`place=`): the record's tier (null = none), and for `nearby`
+   *  the km past the place's edge. */
+  placeTier?: "in" | "mostly" | "nearby" | "wider" | null;
+  distanceKm?: number;
 }
 
 /** source-provenance P5 item 4 — one PROV agency on a record; `records_url` is null when the VA has no registry row. */

@@ -123,10 +123,13 @@ function groupTerms(e: PlaceAliasEntry): string[] {
   return [...new Set([e.canonical, ...e.names.flatMap((n) => [n.name, ...n.spellings])].map((t) => t.toLowerCase()))];
 }
 
-/** Whole-word, case-insensitive, whitespace-tolerant matcher for a name. */
+/** #1486: a name right after one of these is part of a longer place ("North Melbourne", "Mount Bendigo"). Not "st": "Collins St Melbourne" is a street. */
+const COMPOUND_PREFIX = String.raw`(?<!\b(?:north|south|east|west|port|mount|mt)\.?\s+)`;
+
+/** Whole-word, case-insensitive, whitespace-tolerant matcher for a name, never inside a compound place name. */
 function termRegex(term: string, flags = "i"): RegExp {
   const body = term.split(/\s+/).map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("\\s+");
-  return new RegExp(`\\b${body}\\b`, flags);
+  return new RegExp(`${COMPOUND_PREFIX}\\b${body}\\b`, flags);
 }
 
 /** `text` with the whole-word `term` replaced by `alias` (first occurrence). */

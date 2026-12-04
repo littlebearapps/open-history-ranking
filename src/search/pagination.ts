@@ -65,6 +65,16 @@ export function computeQueryHash(params: {
   /** Funnel Phase 2 — pass `true` or undefined (never false) so an unqualified search keeps its hash. */
   includeUnplaced?: boolean;
   includeUndated?: boolean;
+  /** entity-hubs P2b (Codex C4) — set only with `place`: the pick, its qualifiers and every generation that can reorder
+   *  the list (backbone, link build, title file, ranking). Absent ⇒ today's hash. */
+  place?: string;
+  ring?: string;
+  placeRole?: string;
+  includeUnlinked?: boolean;
+  placeBackbone?: string;
+  placeBuild?: number;
+  titlePlaces?: string;
+  placeRanking?: string;
 }): string {
   // The array replacer sorts the keys AND whitelists them at every depth: a nested object value would hash as {}.
   const canonical = JSON.stringify(params, Object.keys(params).sort());

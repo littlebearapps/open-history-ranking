@@ -38,11 +38,30 @@ export const PUBLICATION_SEEK_WEIGHT = 0.2;
 export const CANDIDATE_COUNT = 200;
 export const RERANK_WINDOW = 80; // the RERANK_COUNT env default
 
-/** The 20 values by name — what the doc table, the portal mirror and the fingerprint read. */
+// Picked-place search (entity hubs P2b, #991; place-tier.ts reads these as its PlaceParams). The rule is ruled (D18);
+// these numbers are not: D31's blind-judged eval sets each one and Nathan rules it on its own.
+// D31 (ruled (a), 2026-12-04): floor fraction, fusion floor, decay K and leg weight are set by the blind-judged tune +
+// held-out accept (#991). shortcut: the ring sizes, overlap cut-offs, floor min and walk cap are unswept starting points
+// (they need re-captures, not the offline sweep); measure them when P1d text links land.
+export const PLACE_FLOOR_FRACTION = 0.8; // on-topic = rerank score ≥ max(MIN, FRACTION · best); tuned 12-04 (#991 D31 (a)): Voyage and Qwen both best at 0.8, so they share it
+export const PLACE_FLOOR_MIN = 0; // none until the tune set's score distribution sets one
+export const PLACE_FUSION_FLOOR_FRACTION = 0.5; // the same floor on the fused score when nothing reranked
+export const PLACE_AREA_RING_K = 1; // the area ring reaches clamp(K · r_P, MIN_KM, MAX_KM) past P's edge
+export const PLACE_AREA_RING_MIN_KM = 5; // the metro anchor
+export const PLACE_AREA_RING_MAX_KM = 20; // the rural anchor
+export const PLACE_DECAY_K = 1; // nearby decay: gauss(d_edge; scale K · r_P, decay 0.5)
+export const PLACE_OVERLAP_HI = 0.5; // container overlap 2·O/(Q+D) ≥ HI is "mostly"
+export const PLACE_OVERLAP_LO = 0.05; // [LO, HI) is "wider"; below LO, no tier
+export const PLACE_LEG_WEIGHT = 1; // the place leg's fusion weight: a plain ranked list's
+export const PLACE_LEG_N_LEAD = 5000; // the place leg's link-walk cap (VECTOR_EXACT_N_LEAD's)
+
+/** The 31 values by name — what the doc table, the portal mirror and the fingerprint read. */
 export const RANKING_CONSTANTS = {
   TITLE_EXACT_BOOST, TITLE_EXACT_LONG_BOOST, TITLE_EXACT_LONG_MIN_WORDS, TITLE_SUBSTRING_BOOST, YEAR_MAX_BOOST, GEO_MAX_BOOST, FORMAT_MATCH_BOOST, ACCESS_OPEN_BOOST,
   YEAR_SIGMA, GEO_DEFAULT_RADIUS_KM, RRF_K, FTS_BM25_RANK, FTS_RELAXED_WEIGHT, VECTOR_PRIMARY_WEIGHT,
   VECTOR_VARIANT_WEIGHT, PROV_SERIES_SEEK_WEIGHT, CATALOGUE_REF_SEEK_WEIGHT, PUBLICATION_SEEK_WEIGHT, CANDIDATE_COUNT, RERANK_WINDOW,
+  PLACE_FLOOR_FRACTION, PLACE_FLOOR_MIN, PLACE_FUSION_FLOOR_FRACTION, PLACE_AREA_RING_K, PLACE_AREA_RING_MIN_KM, PLACE_AREA_RING_MAX_KM,
+  PLACE_DECAY_K, PLACE_OVERLAP_HI, PLACE_OVERLAP_LO, PLACE_LEG_WEIGHT, PLACE_LEG_N_LEAD,
 } as const;
 
 /** The fingerprint `docs/about/how-search-ranks.md` pins, and every search's `_served.rankingSha` (portal-reports P5). */

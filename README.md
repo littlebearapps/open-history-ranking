@@ -10,6 +10,8 @@ The repository holds:
 - **`src/search/ranking-constants.ts`**: every number that tunes the ranking, in one file;
 - **`reference-data/place-aliases/`**: the place-name aliases used to widen a search (for example a historical
   name for a town);
+- **`reference-data/places/`**, **`reference-data/gazetteer/`** and **`reference-data/trove-titles/`**: the
+  places a search can be limited to, the towns search recognises, and where each Trove newspaper was published;
 - **`benchmarks/queries.json`**: the 50 queries the weekly ranking check uses;
 - the tests for all of the above.
 
@@ -35,7 +37,11 @@ Each sync is one commit, `Sync from private @<commit>`. History before the first
 - Code: [AGPL-3.0-or-later](LICENSES/AGPL-3.0-or-later.txt).
 - Documentation, the place-alias data and the eval queries: [CC BY 4.0](LICENSES/CC-BY-4.0.txt). The Indigenous
   place names in that data are the exception: they keep their custodians' terms, as set out in
-  [`reference-data/place-aliases/README.md`](reference-data/place-aliases/README.md#indigenous-place-names).
+  [`reference-data/place-aliases/README.md`](reference-data/place-aliases/README.md#indigenous-place-names). The
+  same holds for the VICNAMES rows flagged `aboriginal_origin` in `reference-data/places/`.
+- Third-party reference data keeps its own licence and credit, listed in each folder's README and in `REUSE.toml`:
+  ABS data (CC BY 4.0), VICNAMES from DataVic (CC BY 4.0), Wikidata (CC0) and the GLAM Workbench newspaper
+  locations ([MIT](LICENSES/MIT.txt)).
 - Record metadata shown in Open History stays under each institution's own licence; none of it is in this repository.
 
 `REUSE.toml` records which licence covers which file.

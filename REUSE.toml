@@ -13,3 +13,38 @@ path = ["README.md", "CONTRIBUTING.md", "SECURITY.md", "REUSE.toml", "reference-
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2024-2026 Nathan Schram, trading as Little Bear Apps"
 SPDX-License-Identifier = "CC-BY-4.0"
+
+# Third-party reference data (entity hubs P2b, #991). Later tables win over the reference-data/** one above.
+[[annotations]]
+path = ["reference-data/gazetteer/**", "reference-data/places/backbone-2026.jsonl", "reference-data/places/containment-2026.jsonl", "reference-data/places/poa-2026.jsonl", "reference-data/places/remap-sal-2021-2026.jsonl"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = ["Commonwealth of Australia (Australian Bureau of Statistics)", "2024-2026 Nathan Schram, trading as Little Bear Apps"]
+SPDX-License-Identifier = "CC-BY-4.0"
+SPDX-FileComment = "Based on Australian Bureau of Statistics data, ASGS Editions 3 (2021) and 4 (2026), CC BY 4.0."
+
+[[annotations]]
+path = ["reference-data/places/src/vicnames-historical.csv"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "State of Victoria"
+SPDX-License-Identifier = "CC-BY-4.0"
+SPDX-FileComment = "Register of Geographic Place Names (VICNAMES), State of Victoria, via DataVic, CC BY 4.0. Rows with aboriginal_origin keep their custodians' terms."
+
+[[annotations]]
+path = ["reference-data/places/aliases.jsonl"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = ["State of Victoria", "Wikidata contributors", "2024-2026 Nathan Schram, trading as Little Bear Apps"]
+SPDX-License-Identifier = "CC-BY-4.0"
+SPDX-FileComment = "VICNAMES (State of Victoria, via DataVic, CC BY 4.0) and Wikidata (CC0) names. Rows with aboriginal_origin keep their custodians' terms."
+
+[[annotations]]
+path = ["reference-data/places/src/wikidata-asgs.csv"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "Wikidata contributors"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = ["reference-data/trove-titles/src/trove-newspaper-titles-locations-2026-11-23.csv", "reference-data/trove-titles/src/LICENSE-glam-workbench.txt"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2019 Tim Sherratt"
+SPDX-License-Identifier = "MIT"
+SPDX-FileComment = "GLAM Workbench trove-newspapers title locations, https://github.com/GLAM-Workbench/trove-newspapers"

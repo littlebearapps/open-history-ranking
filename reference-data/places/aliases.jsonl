@@ -1,0 +1,951 @@
+{"alias":"Abrolhos Islands","id":"sal-2026-50657","from":null,"to":null,"src":"wikidata:Q640228"}
+{"alias":"Adaminaby","id":"sal-2026-13092","from":null,"to":null,"src":"wikidata:Q53715416"}
+{"alias":"Adelaide CBD","id":"sal-2026-40002","from":null,"to":null,"src":"wikidata:Q4681820"}
+{"alias":"Adelaide city centre","id":"sal-2026-40002","from":null,"to":null,"src":"wikidata:Q4681820"}
+{"alias":"Albany city centre","id":"sal-2026-50006","from":null,"to":null,"src":"wikidata:Q113160840"}
+{"alias":"Albany port","id":"ucl-2021-512001","from":null,"to":null,"src":"wikidata:Q704257"}
+{"alias":"Alekarenge","id":"sal-2026-70004","from":null,"to":null,"src":"wikidata:Q68321125"}
+{"alias":"Alekarenge","id":"ucl-2021-722002","from":null,"to":null,"src":"wikidata:Q68321125"}
+{"alias":"Alfred Town","id":"sal-2026-10032","from":null,"to":null,"src":"wikidata:Q964341"}
+{"alias":"Alice Springs central business district","id":"sal-2026-70005","from":null,"to":null,"src":"wikidata:Q57472197"}
+{"alias":"Alice Springs town centre","id":"sal-2026-70005","from":null,"to":null,"src":"wikidata:Q57472197"}
+{"alias":"Alinjarra","id":"sal-2026-50008","from":null,"to":null,"src":"wikidata:Q4719109"}
+{"alias":"Alpirakina","id":"sal-2026-70300","from":null,"to":null,"src":"wikidata:Q30394813"}
+{"alias":"Alpirakina","id":"ucl-2021-722040","from":null,"to":null,"src":"wikidata:Q30394813"}
+{"alias":"Alyanguila","id":"sal-2026-70007","from":null,"to":null,"src":"wikidata:Q15051292"}
+{"alias":"Alyanguila","id":"ucl-2021-721001","from":null,"to":null,"src":"wikidata:Q15051292"}
+{"alias":"Ambleside","id":"sal-2026-40545","from":1918,"to":1935,"src":"wikidata:Q547709"}
+{"alias":"Ambleside","id":"ucl-2021-415013","from":1918,"to":1935,"src":"wikidata:Q547709"}
+{"alias":"Amengkwerne","id":"sal-2026-70008","from":null,"to":null,"src":"wikidata:Q30038498"}
+{"alias":"Amengkwerne","id":"ucl-2021-722004","from":null,"to":null,"src":"wikidata:Q30038498"}
+{"alias":"Amphitheatre","id":"sal-2026-20041","from":null,"to":null,"src":"vicnames:100147"}
+{"alias":"Anapala","id":"sal-2026-41220","from":null,"to":null,"src":"wikidata:Q18070"}
+{"alias":"Anapala","id":"ucl-2021-421033","from":null,"to":null,"src":"wikidata:Q18070"}
+{"alias":"Anglican Forrest River Mission for Aborigines","id":"sal-2026-51182","from":null,"to":null,"src":"wikidata:Q7095336"}
+{"alias":"Apatula","id":"sal-2026-70098","from":null,"to":null,"src":"wikidata:Q17908"}
+{"alias":"Apatula","id":"ucl-2021-722006","from":null,"to":null,"src":"wikidata:Q17908"}
+{"alias":"Aramara North","id":"sal-2026-32169","from":null,"to":null,"src":"wikidata:Q47011600"}
+{"alias":"Arltarlpilta","id":"sal-2026-70020","from":null,"to":null,"src":"wikidata:Q40995360"}
+{"alias":"Arltarlpilta","id":"ucl-2021-722008","from":null,"to":null,"src":"wikidata:Q40995360"}
+{"alias":"Baden Powell","id":"sal-2026-20951","from":null,"to":null,"src":"vicnames:30605"}
+{"alias":"Badjebup","id":"sal-2026-50045","from":null,"to":null,"src":"wikidata:Q4840818"}
+{"alias":"Baillieston","id":"sal-2026-20103","from":null,"to":null,"src":"wikidata:Q30585031"}
+{"alias":"Ballaarat","id":"ucl-2021-203001","from":null,"to":null,"src":"vicnames:324","aboriginal_origin":true}
+{"alias":"Ballaarat West","id":"sal-2026-20112","from":null,"to":null,"src":"wikidata:Q4851458"}
+{"alias":"Ballangeich North","id":"sal-2026-20110","from":null,"to":null,"src":"vicnames:320"}
+{"alias":"Balmoral","id":"sal-2026-10168","from":null,"to":null,"src":"wikidata:Q4852371"}
+{"alias":"Balmoral","id":"ucl-2021-122011","from":null,"to":null,"src":"wikidata:Q4852371"}
+{"alias":"Bamyili","id":"sal-2026-70023","from":null,"to":null,"src":"wikidata:Q17914"}
+{"alias":"Bamyili","id":"ucl-2021-722009","from":null,"to":null,"src":"wikidata:Q17914"}
+{"alias":"Banks Island","id":"sal-2026-31871","from":null,"to":null,"src":"wikidata:Q371666"}
+{"alias":"Banyam","id":"sal-2026-13014","from":null,"to":null,"src":"wikidata:Q21905548"}
+{"alias":"Banyam Baigham","id":"sal-2026-13014","from":null,"to":null,"src":"wikidata:Q21905548"}
+{"alias":"Bardi","id":"ucl-2021-522003","from":null,"to":null,"src":"wikidata:Q4788335"}
+{"alias":"Baroondah Station","id":"sal-2026-30171","from":null,"to":null,"src":"wikidata:Q38082278"}
+{"alias":"Barranduda","id":"sal-2026-20137","from":null,"to":null,"src":"wikidata:Q30435266"}
+{"alias":"Barranduda","id":"ucl-2021-215008","from":null,"to":null,"src":"wikidata:Q30435266"}
+{"alias":"Barwidgee Settlement","id":"sal-2026-22205","from":null,"to":null,"src":"vicnames:17103"}
+{"alias":"Basans Corner","id":"sal-2026-20188","from":null,"to":null,"src":"vicnames:10114"}
+{"alias":"Basso","id":"sal-2026-50078","from":null,"to":null,"src":"wikidata:Q2887395"}
+{"alias":"Bathurst CBD","id":"sal-2026-10231","from":null,"to":null,"src":"wikidata:Q63175465"}
+{"alias":"Bathurst city centre","id":"sal-2026-10231","from":null,"to":null,"src":"wikidata:Q63175465"}
+{"alias":"Bathurst Island","id":"sal-2026-70295","from":null,"to":null,"src":"wikidata:Q18034"}
+{"alias":"Bathurst Island","id":"ucl-2021-715009","from":null,"to":null,"src":"wikidata:Q18034"}
+{"alias":"Bauche Island","id":"sal-2026-50530","from":null,"to":null,"src":"wikidata:Q3095431"}
+{"alias":"Baxter's Flat","id":"sal-2026-20170","from":null,"to":null,"src":"wikidata:Q4873824"}
+{"alias":"Bay View","id":"sal-2026-10237","from":null,"to":null,"src":"wikidata:Q4874997"}
+{"alias":"Beagle Bay Mission","id":"ucl-2021-522005","from":null,"to":null,"src":"wikidata:Q4876087"}
+{"alias":"Beardmores","id":"sal-2026-22509","from":null,"to":null,"src":"vicnames:10242"}
+{"alias":"Beenup","id":"sal-2026-50231","from":null,"to":null,"src":"wikidata:Q5004080"}
+{"alias":"Bellawangarah","id":"sal-2026-10267","from":null,"to":null,"src":"wikidata:Q30827575"}
+{"alias":"Belyuen Community","id":"sal-2026-70028","from":null,"to":null,"src":"wikidata:Q31203244"}
+{"alias":"Bendigo CBD","id":"sal-2026-20209","from":null,"to":null,"src":"wikidata:Q31447285"}
+{"alias":"Bendigo city centre","id":"sal-2026-20209","from":null,"to":null,"src":"wikidata:Q31447285"}
+{"alias":"Bendigo East","id":"sal-2026-20830","from":null,"to":null,"src":"wikidata:Q31606844"}
+{"alias":"Bendock North","id":"sal-2026-20210","from":null,"to":null,"src":"vicnames:10484"}
+{"alias":"Bendock Upper","id":"sal-2026-20210","from":null,"to":null,"src":"vicnames:10489"}
+{"alias":"Benelaking","id":"sal-2026-51349","from":null,"to":null,"src":"wikidata:Q7502603"}
+{"alias":"Bennie","id":"sal-2026-22646","from":null,"to":null,"src":"vicnames:10505"}
+{"alias":"Berala Bay known to locals","id":"sal-2026-10300","from":null,"to":null,"src":"wikidata:Q2896858"}
+{"alias":"Berburrum North","id":"ucl-2021-322012","from":null,"to":null,"src":"wikidata:Q30525613"}
+{"alias":"Beswick","id":"sal-2026-70293","from":null,"to":null,"src":"wikidata:Q31202438"}
+{"alias":"Beswick","id":"ucl-2021-721015","from":null,"to":null,"src":"wikidata:Q31202438"}
+{"alias":"Bethanien","id":"sal-2026-40098","from":null,"to":null,"src":"wikidata:Q831197"}
+{"alias":"Bethanien","id":"sal-2026-40098","from":null,"to":1918,"src":"wikidata:Q831197"}
+{"alias":"Beverly Park","id":"sal-2026-10330","from":null,"to":null,"src":"wikidata:Q545586"}
+{"alias":"Bickerton Island","id":"sal-2026-70187","from":null,"to":null,"src":"wikidata:Q31206597"}
+{"alias":"Bidyadanga Community","id":"ucl-2021-521004","from":null,"to":null,"src":"wikidata:Q4904297"}
+{"alias":"Billiluna","id":"ucl-2021-522045","from":null,"to":null,"src":"wikidata:Q14935866"}
+{"alias":"Bindoon Training Area","id":"sal-2026-50127","from":null,"to":null,"src":"wikidata:Q38166548"}
+{"alias":"Bingeebeebra","id":"sal-2026-10367","from":null,"to":null,"src":"wikidata:Q50809646"}
+{"alias":"Bismarck","id":"sal-2026-31733","from":null,"to":1916,"src":"wikidata:Q18351295"}
+{"alias":"Bismarck","id":"sal-2026-31733","from":null,"to":null,"src":"wikidata:Q18351295"}
+{"alias":"Bismarck","id":"sal-2026-60122","from":null,"to":null,"src":"wikidata:Q1109824"}
+{"alias":"Bismarck","id":"ucl-2021-622004","from":null,"to":null,"src":"wikidata:Q1109824"}
+{"alias":"Blanche Town","id":"sal-2026-40123","from":null,"to":null,"src":"wikidata:Q2906057"}
+{"alias":"Blanche Town","id":"ucl-2021-422007","from":null,"to":null,"src":"wikidata:Q2906057"}
+{"alias":"Blue Mountains","id":"sal-2026-10703","from":null,"to":null,"src":"wikidata:Q885558"}
+{"alias":"Blue Mountains N.P.","id":"sal-2026-10703","from":null,"to":null,"src":"wikidata:Q885558"}
+{"alias":"Blue Mountains NP","id":"sal-2026-10703","from":null,"to":null,"src":"wikidata:Q885558"}
+{"alias":"Blumberg","id":"sal-2026-40108","from":null,"to":1918,"src":"wikidata:Q865122"}
+{"alias":"Blumberg","id":"ucl-2021-421003","from":null,"to":1918,"src":"wikidata:Q865122"}
+{"alias":"Boat Harbour","id":"sal-2026-10227","from":null,"to":null,"src":"wikidata:Q2891123"}
+{"alias":"Boggy Creek","id":"sal-2026-20697","from":null,"to":null,"src":"wikidata:Q33220748"}
+{"alias":"Bonny Brae","id":"sal-2026-20942","from":null,"to":null,"src":"vicnames:11192"}
+{"alias":"Bonny Hills - West","id":"ucl-2021-122021","from":null,"to":null,"src":"wikidata:Q31202582"}
+{"alias":"Booleroo","id":"sal-2026-40137","from":null,"to":null,"src":"wikidata:Q4943362"}
+{"alias":"Booleroo","id":"ucl-2021-422009","from":null,"to":null,"src":"wikidata:Q4943362"}
+{"alias":"Boon-ga-ree","id":"sal-2026-10322","from":null,"to":null,"src":"wikidata:Q4894752"}
+{"alias":"Boon-ga-ree","id":"ucl-2021-115017","from":null,"to":null,"src":"wikidata:Q4894752"}
+{"alias":"Boorangie","id":"sal-2026-22024","from":null,"to":null,"src":"vicnames:905"}
+{"alias":"Boorangie North","id":"sal-2026-22024","from":null,"to":null,"src":"vicnames:908"}
+{"alias":"Boorloo","id":"ucl-2021-501001","from":null,"to":null,"src":"wikidata:Q3183"}
+{"alias":"Boul'ung-deera","id":"sal-2026-20712","from":null,"to":null,"src":"wikidata:Q1871093"}
+{"alias":"Bowman Gap","id":"sal-2026-21840","from":null,"to":null,"src":"vicnames:27215"}
+{"alias":"Brisbane CBD","id":"sal-2026-30380","from":null,"to":null,"src":"wikidata:Q978583"}
+{"alias":"Brisbane central business district","id":"sal-2026-30380","from":null,"to":null,"src":"wikidata:Q978583"}
+{"alias":"Brisbane city centre","id":"sal-2026-30380","from":null,"to":null,"src":"wikidata:Q978583"}
+{"alias":"Brooksbys","id":"sal-2026-20783","from":null,"to":null,"src":"vicnames:1123"}
+{"alias":"Broomehill Village","id":"sal-2026-50192","from":null,"to":null,"src":"wikidata:Q990632"}
+{"alias":"Broomehill Village","id":"ucl-2021-522008","from":null,"to":null,"src":"wikidata:Q990632"}
+{"alias":"Brother's Home","id":"sal-2026-60150","from":null,"to":null,"src":"wikidata:Q5261403"}
+{"alias":"Broughton Creek","id":"sal-2026-10322","from":null,"to":null,"src":"wikidata:Q4894752"}
+{"alias":"Broughton Creek","id":"ucl-2021-115017","from":null,"to":null,"src":"wikidata:Q4894752"}
+{"alias":"Brunswick","id":"sal-2026-50197","from":null,"to":null,"src":"wikidata:Q994166"}
+{"alias":"Brunswick","id":"ucl-2021-521010","from":null,"to":null,"src":"wikidata:Q994166"}
+{"alias":"Bryant’s Crossing","id":"sal-2026-20139","from":null,"to":null,"src":"wikidata:Q30663301"}
+{"alias":"Bucheen","id":"sal-2026-22433","from":null,"to":null,"src":"vicnames:11740"}
+{"alias":"Buchsfelde","id":"sal-2026-40175","from":null,"to":1918,"src":"wikidata:Q19600608"}
+{"alias":"Buckinbah","id":"sal-2026-14537","from":null,"to":null,"src":"wikidata:Q8052489"}
+{"alias":"Buckinbah","id":"ucl-2021-122158","from":null,"to":null,"src":"wikidata:Q8052489"}
+{"alias":"Buckland Hill","id":"sal-2026-51000","from":1930,"to":1937,"src":"wikidata:Q3866124"}
+{"alias":"Buckland Hill","id":"sal-2026-51000","from":1889,"to":1909,"src":"wikidata:Q3866124"}
+{"alias":"Budja Budja","id":"sal-2026-21129","from":null,"to":null,"src":"wikidata:Q844442"}
+{"alias":"Budja Budja","id":"ucl-2021-222032","from":null,"to":null,"src":"wikidata:Q844442"}
+{"alias":"Bulgaback Creek","id":"sal-2026-20712","from":null,"to":null,"src":"vicnames:12572"}
+{"alias":"Bullhead","id":"sal-2026-22432","from":null,"to":null,"src":"vicnames:11907"}
+{"alias":"Bulls Swamp","id":"sal-2026-22703","from":null,"to":null,"src":"vicnames:11861"}
+{"alias":"Bullsbrook - West","id":"ucl-2021-522009","from":null,"to":null,"src":"wikidata:Q31202580"}
+{"alias":"Bulltown","id":"sal-2026-22831","from":null,"to":null,"src":"vicnames:22154"}
+{"alias":"Buloke","id":"sal-2026-20771","from":null,"to":null,"src":"vicnames:4351","aboriginal_origin":true}
+{"alias":"Bunbidee","id":"sal-2026-70210","from":null,"to":null,"src":"wikidata:Q30694967"}
+{"alias":"Bunjum","id":"sal-2026-10740","from":null,"to":null,"src":"wikidata:Q104862307"}
+{"alias":"Burnie city centre","id":"sal-2026-60084","from":null,"to":null,"src":"wikidata:Q30345898"}
+{"alias":"Burra-Burra","id":"sal-2026-40192","from":null,"to":null,"src":"wikidata:Q1000133"}
+{"alias":"Burra-Burra","id":"ucl-2021-421004","from":null,"to":null,"src":"wikidata:Q1000133"}
+{"alias":"Burrum Heads - East","id":"ucl-2021-321025","from":null,"to":null,"src":"wikidata:Q31202579"}
+{"alias":"Busselton CBD","id":"sal-2026-50229","from":null,"to":null,"src":"wikidata:Q67872936"}
+{"alias":"Cabbage Trees","id":"sal-2026-51043","from":null,"to":null,"src":"wikidata:Q55498956"}
+{"alias":"Caddens Flat","id":"sal-2026-22626","from":null,"to":null,"src":"vicnames:1355"}
+{"alias":"Camira","id":"sal-2026-10780","from":null,"to":null,"src":"wikidata:Q5026796"}
+{"alias":"CANBERRA","id":"sal-2026-80031","from":null,"to":null,"src":"wikidata:Q14300"}
+{"alias":"Canberra","id":"sal-2026-80038","from":null,"to":null,"src":"wikidata:Q4421073"}
+{"alias":"Canberra City","id":"sal-2026-80038","from":null,"to":null,"src":"wikidata:Q4421073"}
+{"alias":"Canberra International Airport","id":"sal-2026-80031","from":null,"to":null,"src":"wikidata:Q14300"}
+{"alias":"Cannonbar","id":"sal-2026-10798","from":null,"to":null,"src":"wikidata:Q51217693"}
+{"alias":"Canonbar","id":"sal-2026-10798","from":null,"to":null,"src":"wikidata:Q51217693"}
+{"alias":"Canteen Creek","id":"sal-2026-70049","from":null,"to":null,"src":"wikidata:Q30514180"}
+{"alias":"Canteen Creek","id":"ucl-2021-722013","from":null,"to":null,"src":"wikidata:Q30514180"}
+{"alias":"Cape Arid","id":"sal-2026-50248","from":null,"to":null,"src":"wikidata:Q442279"}
+{"alias":"Cape Arid N.P.","id":"sal-2026-50248","from":null,"to":null,"src":"wikidata:Q442279"}
+{"alias":"Cape Arid Park Western Australia","id":"sal-2026-50248","from":null,"to":null,"src":"wikidata:Q442279"}
+{"alias":"Cape Bridgewater Lower","id":"sal-2026-20470","from":null,"to":null,"src":"vicnames:4742"}
+{"alias":"Cape Le Grand","id":"sal-2026-50250","from":null,"to":null,"src":"wikidata:Q1034253"}
+{"alias":"Cape Le Grand N.P.","id":"sal-2026-50250","from":null,"to":null,"src":"wikidata:Q1034253"}
+{"alias":"Cape Tribulation QLD","id":"sal-2026-30530","from":null,"to":null,"src":"wikidata:Q176118"}
+{"alias":"Cape Wilson","id":"sal-2026-22804","from":null,"to":null,"src":"wikidata:Q1936166"}
+{"alias":"Carran-carramulk","id":"sal-2026-20002","from":null,"to":null,"src":"wikidata:Q306710"}
+{"alias":"Catalina Heights","id":"sal-2026-10857","from":null,"to":null,"src":"wikidata:Q30885192"}
+{"alias":"Cavvanbah","id":"sal-2026-10735","from":null,"to":null,"src":"wikidata:Q1018597"}
+{"alias":"Cavvanbah","id":"ucl-2021-113004","from":null,"to":null,"src":"wikidata:Q1018597"}
+{"alias":"CBR","id":"sal-2026-80031","from":null,"to":null,"src":"wikidata:Q14300"}
+{"alias":"Central Tilba","id":"sal-2026-10881","from":null,"to":null,"src":"wikidata:Q3528414"}
+{"alias":"Central Wagga","id":"sal-2026-14112","from":null,"to":null,"src":"wikidata:Q107307590"}
+{"alias":"Chicago","id":"sal-2026-40689","from":null,"to":null,"src":"wikidata:Q6406612"}
+{"alias":"Chidlow's Flat","id":"sal-2026-50291","from":null,"to":null,"src":"wikidata:Q5096621"}
+{"alias":"Chidlow's Flat","id":"ucl-2021-521013","from":null,"to":null,"src":"wikidata:Q5096621"}
+{"alias":"Chidlow's Springs","id":"sal-2026-50291","from":null,"to":null,"src":"wikidata:Q5096621"}
+{"alias":"Chidlow's Springs","id":"ucl-2021-521013","from":null,"to":null,"src":"wikidata:Q5096621"}
+{"alias":"Chidlow's Well","id":"sal-2026-50291","from":null,"to":null,"src":"wikidata:Q5096621"}
+{"alias":"Chidlow's Well","id":"ucl-2021-521013","from":null,"to":null,"src":"wikidata:Q5096621"}
+{"alias":"Chirrup","id":"sal-2026-20558","from":null,"to":null,"src":"vicnames:1752"}
+{"alias":"City Centre","id":"sal-2026-80038","from":null,"to":null,"src":"wikidata:Q4421073"}
+{"alias":"Civic","id":"sal-2026-80038","from":null,"to":null,"src":"wikidata:Q4421073"}
+{"alias":"Civic Centre","id":"sal-2026-80038","from":null,"to":null,"src":"wikidata:Q4421073"}
+{"alias":"Clayton","id":"sal-2026-40264","from":null,"to":null,"src":"wikidata:Q5130155"}
+{"alias":"Clayton","id":"ucl-2021-422015","from":null,"to":null,"src":"wikidata:Q5130155"}
+{"alias":"Coffs","id":"sal-2026-10964","from":null,"to":null,"src":"wikidata:Q604283"}
+{"alias":"Coffs","id":"ucl-2021-111002","from":null,"to":null,"src":"wikidata:Q604283"}
+{"alias":"College Town","id":"sal-2026-40280","from":null,"to":null,"src":"wikidata:Q5146491"}
+{"alias":"Colridge","id":"sal-2026-10655","from":null,"to":null,"src":"wikidata:Q4996660"}
+{"alias":"Cooloon","id":"sal-2026-14013","from":null,"to":null,"src":"wikidata:Q606344"}
+{"alias":"Cooloon","id":"ucl-2021-102003","from":null,"to":null,"src":"wikidata:Q606344"}
+{"alias":"Coongulmerang Upper","id":"sal-2026-22670","from":null,"to":null,"src":"vicnames:13444"}
+{"alias":"Coonimuir","id":"sal-2026-21905","from":null,"to":null,"src":"vicnames:1954"}
+{"alias":"Coot-tha","id":"sal-2026-31954","from":null,"to":null,"src":"wikidata:Q5952779"}
+{"alias":"Cooya Pooya Station","id":"sal-2026-50337","from":null,"to":null,"src":"wikidata:Q16890666"}
+{"alias":"Cooyapooya","id":"sal-2026-50337","from":null,"to":null,"src":"wikidata:Q16890666"}
+{"alias":"Copley","id":"sal-2026-40753","from":null,"to":null,"src":"wikidata:Q6519567"}
+{"alias":"Copley","id":"ucl-2021-422027","from":null,"to":null,"src":"wikidata:Q6519567"}
+{"alias":"Corindi","id":"sal-2026-11078","from":null,"to":null,"src":"wikidata:Q5170549"}
+{"alias":"Corindi","id":"ucl-2021-115046","from":null,"to":null,"src":"wikidata:Q5170549"}
+{"alias":"Cornwallis Island","id":"sal-2026-30815","from":null,"to":null,"src":"wikidata:Q1172763"}
+{"alias":"Cornwallis Island","id":"ucl-2021-322033","from":null,"to":null,"src":"wikidata:Q1172763"}
+{"alias":"Cosmo Newberry","id":"sal-2026-50342","from":null,"to":null,"src":"wikidata:Q5174266"}
+{"alias":"Cottesloe Beach","id":"sal-2026-51000","from":1909,"to":1930,"src":"wikidata:Q3866124"}
+{"alias":"Cow town","id":"sal-2026-50348","from":null,"to":null,"src":"wikidata:Q1955879"}
+{"alias":"Cow town","id":"ucl-2021-515007","from":null,"to":null,"src":"wikidata:Q1955879"}
+{"alias":"Cowaramup Bay","id":"sal-2026-50348","from":null,"to":null,"src":"wikidata:Q1955879"}
+{"alias":"Cowaramup Bay","id":"ucl-2021-515007","from":null,"to":null,"src":"wikidata:Q1955879"}
+{"alias":"Cranages","id":"sal-2026-22949","from":null,"to":null,"src":"vicnames:2055"}
+{"alias":"Cravenville","id":"sal-2026-22433","from":null,"to":null,"src":"vicnames:13658"}
+{"alias":"Crawfords Crossing","id":"sal-2026-21888","from":null,"to":null,"src":"vicnames:13665"}
+{"alias":"Crown Village","id":"sal-2026-14013","from":null,"to":null,"src":"wikidata:Q606344"}
+{"alias":"Crown Village","id":"ucl-2021-102003","from":null,"to":null,"src":"wikidata:Q606344"}
+{"alias":"Croydon Eight Hours Village Settlement","id":"sal-2026-22829","from":null,"to":null,"src":"wikidata:Q8032045"}
+{"alias":"Croydon Eight Hours Village Settlement","id":"ucl-2021-215091","from":null,"to":null,"src":"wikidata:Q8032045"}
+{"alias":"Curdie Vale","id":"sal-2026-20697","from":null,"to":null,"src":"wikidata:Q33220748"}
+{"alias":"cx","id":"sal-2026-90001","from":null,"to":null,"src":"wikidata:Q31063"}
+{"alias":"Daguragu Community","id":"sal-2026-70068","from":null,"to":null,"src":"wikidata:Q5208683"}
+{"alias":"Dalkeith","id":"sal-2026-10848","from":null,"to":null,"src":"wikidata:Q21915679"}
+{"alias":"Darwin City","id":"sal-2026-70072","from":null,"to":null,"src":"wikidata:Q5225948"}
+{"alias":"Darwin city centre","id":"sal-2026-70072","from":null,"to":null,"src":"wikidata:Q5225948"}
+{"alias":"Davies","id":"sal-2026-40560","from":null,"to":null,"src":"wikidata:Q19462165"}
+{"alias":"Dean Marsh","id":"sal-2026-20724","from":null,"to":null,"src":"vicnames:100926"}
+{"alias":"Deepdene","id":"sal-2026-20729","from":null,"to":null,"src":"vicnames:30638"}
+{"alias":"Delamere Station","id":"sal-2026-70076","from":null,"to":null,"src":"wikidata:Q52868912"}
+{"alias":"Delegate River","id":"sal-2026-20735","from":null,"to":null,"src":"vicnames:14165"}
+{"alias":"Delissaville","id":"sal-2026-70028","from":null,"to":null,"src":"wikidata:Q31203244"}
+{"alias":"Dirty Flat","id":"sal-2026-14529","from":null,"to":null,"src":"wikidata:Q8051519"}
+{"alias":"Djembere","id":"sal-2026-70136","from":null,"to":null,"src":"wikidata:Q30400626"}
+{"alias":"Djembere","id":"ucl-2021-722017","from":null,"to":null,"src":"wikidata:Q30400626"}
+{"alias":"Djilkminggan","id":"sal-2026-70136","from":null,"to":null,"src":"wikidata:Q30400626"}
+{"alias":"Djilkminggan","id":"ucl-2021-722017","from":null,"to":null,"src":"wikidata:Q30400626"}
+{"alias":"Docker River","id":"sal-2026-70141","from":null,"to":null,"src":"wikidata:Q17976"}
+{"alias":"Docker River","id":"ucl-2021-722018","from":null,"to":null,"src":"wikidata:Q17976"}
+{"alias":"Dopewarra","id":"sal-2026-22064","from":null,"to":null,"src":"vicnames:2443"}
+{"alias":"Downeys","id":"sal-2026-20168","from":null,"to":null,"src":"vicnames:14595"}
+{"alias":"Downfall Creek","id":"sal-2026-30594","from":null,"to":null,"src":"wikidata:Q1088574"}
+{"alias":"Drimmie Head","id":"sal-2026-70117","from":null,"to":null,"src":"wikidata:Q15056452"}
+{"alias":"Drimmie Head","id":"ucl-2021-722015","from":null,"to":null,"src":"wikidata:Q15056452"}
+{"alias":"Drung South","id":"sal-2026-20801","from":null,"to":null,"src":"vicnames:2478"}
+{"alias":"Duck Creek","id":"sal-2026-70136","from":null,"to":null,"src":"wikidata:Q30400626"}
+{"alias":"Duck Creek","id":"ucl-2021-722017","from":null,"to":null,"src":"wikidata:Q30400626"}
+{"alias":"Duddo Wells","id":"sal-2026-21849","from":null,"to":null,"src":"vicnames:2494"}
+{"alias":"Dundee Beach","id":"sal-2026-70080","from":null,"to":null,"src":"wikidata:Q5314787"}
+{"alias":"Dunnolly","id":"sal-2026-20815","from":null,"to":null,"src":"wikidata:Q739912"}
+{"alias":"Dunnolly","id":"ucl-2021-221023","from":null,"to":null,"src":"wikidata:Q739912"}
+{"alias":"Dunns Creek","id":"sal-2026-11334","from":null,"to":null,"src":"wikidata:Q5315661"}
+{"alias":"Durras","id":"sal-2026-13605","from":null,"to":null,"src":"wikidata:Q7567089"}
+{"alias":"Durras","id":"ucl-2021-122119","from":null,"to":null,"src":"wikidata:Q7567089"}
+{"alias":"East Bonville","id":"ucl-2021-122022","from":null,"to":null,"src":"wikidata:Q31202527"}
+{"alias":"East Boort","id":"sal-2026-20301","from":null,"to":null,"src":"vicnames:919"}
+{"alias":"East Brunswick","id":"sal-2026-20363","from":null,"to":null,"src":"wikidata:Q118974"}
+{"alias":"East Bullengarook","id":"sal-2026-20388","from":null,"to":null,"src":"vicnames:11897"}
+{"alias":"East Burwood","id":"sal-2026-20428","from":null,"to":null,"src":"wikidata:Q5001058"}
+{"alias":"East Doncaster","id":"sal-2026-20773","from":null,"to":null,"src":"wikidata:Q5295495"}
+{"alias":"East Shelbourne","id":"sal-2026-22275","from":null,"to":null,"src":"vicnames:25594"}
+{"alias":"East St Kilda","id":"sal-2026-22348","from":null,"to":null,"src":"wikidata:Q7593906"}
+{"alias":"East Trentham","id":"sal-2026-22582","from":null,"to":null,"src":"wikidata:Q35045972"}
+{"alias":"East Warrandyte","id":"sal-2026-22829","from":null,"to":null,"src":"wikidata:Q8032045"}
+{"alias":"East Warrandyte","id":"ucl-2021-215091","from":null,"to":null,"src":"wikidata:Q8032045"}
+{"alias":"Eastern Hill","id":"sal-2026-20832","from":null,"to":null,"src":"wikidata:Q5328965"}
+{"alias":"Eastside","id":"sal-2026-70087","from":null,"to":null,"src":"wikidata:Q29191133"}
+{"alias":"Edward River Aboriginal Mission","id":"sal-2026-32351","from":null,"to":null,"src":"wikidata:Q7230188"}
+{"alias":"Edward River Aboriginal Mission","id":"ucl-2021-321086","from":null,"to":null,"src":"wikidata:Q7230188"}
+{"alias":"Elcho Island","id":"sal-2026-70105","from":null,"to":null,"src":"wikidata:Q30400333"}
+{"alias":"Elcho Island","id":"ucl-2021-715001","from":null,"to":null,"src":"wikidata:Q30400333"}
+{"alias":"Eltham NSW","id":"sal-2026-11417","from":null,"to":null,"src":"wikidata:Q21912982"}
+{"alias":"Emerald City","id":"ucl-2021-101001","from":null,"to":null,"src":"wikidata:Q3130"}
+{"alias":"Emerald Hill","id":"sal-2026-22314","from":null,"to":null,"src":"wikidata:Q3965520"}
+{"alias":"Enoch Point","id":"sal-2026-20876","from":null,"to":null,"src":"vicnames:15184"}
+{"alias":"Enochs Point","id":"sal-2026-20876","from":null,"to":null,"src":"vicnames:15184"}
+{"alias":"Eora","id":"ucl-2021-101001","from":null,"to":null,"src":"wikidata:Q3130"}
+{"alias":"Epenarra","id":"sal-2026-70296","from":null,"to":null,"src":"wikidata:Q30432517"}
+{"alias":"Epenarra","id":"ucl-2021-722038","from":null,"to":null,"src":"wikidata:Q30432517"}
+{"alias":"Ernaballa","id":"sal-2026-41220","from":null,"to":null,"src":"wikidata:Q18070"}
+{"alias":"Ernaballa","id":"ucl-2021-421033","from":null,"to":null,"src":"wikidata:Q18070"}
+{"alias":"Ernabella","id":"sal-2026-41220","from":null,"to":null,"src":"wikidata:Q18070"}
+{"alias":"Ernabella","id":"ucl-2021-421033","from":null,"to":null,"src":"wikidata:Q18070"}
+{"alias":"Everard Park","id":"sal-2026-40878","from":null,"to":null,"src":"wikidata:Q18062"}
+{"alias":"Everard Park","id":"ucl-2021-422029","from":null,"to":null,"src":"wikidata:Q18062"}
+{"alias":"Fahley","id":"sal-2026-31528","from":null,"to":null,"src":"wikidata:Q48809926"}
+{"alias":"Fairbridge Farm School","id":"sal-2026-50500","from":null,"to":null,"src":"wikidata:Q5430041"}
+{"alias":"Fairbridge Village","id":"sal-2026-50500","from":null,"to":null,"src":"wikidata:Q5430041"}
+{"alias":"Fairfield","id":"sal-2026-11297","from":null,"to":null,"src":"wikidata:Q5305578"}
+{"alias":"Fairfield NSW","id":"sal-2026-11484","from":null,"to":null,"src":"wikidata:Q5430219"}
+{"alias":"Fairneyview","id":"sal-2026-31016","from":null,"to":null,"src":"wikidata:Q5430675"}
+{"alias":"Fifteen Mile","id":"sal-2026-20453","from":null,"to":null,"src":"vicnames:21342"}
+{"alias":"Finke","id":"sal-2026-70098","from":null,"to":null,"src":"wikidata:Q17908"}
+{"alias":"Finke","id":"ucl-2021-722006","from":null,"to":null,"src":"wikidata:Q17908"}
+{"alias":"Fishermens Bend","id":"sal-2026-22111","from":null,"to":null,"src":"vicnames:15591"}
+{"alias":"Five Islands","id":"sal-2026-10219","from":null,"to":null,"src":"wikidata:Q4863945"}
+{"alias":"Flinders Naval Depot","id":"sal-2026-21197","from":null,"to":null,"src":"wikidata:Q3124910"}
+{"alias":"Flynn Upper","id":"sal-2026-20936","from":null,"to":null,"src":"vicnames:15727"}
+{"alias":"Formby","id":"ucl-2021-612002","from":null,"to":null,"src":"wikidata:Q705705"}
+{"alias":"Franklin ACT","id":"sal-2026-80058","from":null,"to":null,"src":"wikidata:Q5491137"}
+{"alias":"Fraser Island","id":"sal-2026-31465","from":null,"to":null,"src":"wikidata:Q108887232"}
+{"alias":"Fraser Island","id":"ucl-2021-322047","from":null,"to":null,"src":"wikidata:Q108887232"}
+{"alias":"Fregon","id":"sal-2026-40652","from":null,"to":null,"src":"wikidata:Q18056"}
+{"alias":"Fregon","id":"ucl-2021-422024","from":null,"to":null,"src":"wikidata:Q18056"}
+{"alias":"Freo","id":"sal-2026-50523","from":null,"to":null,"src":"wikidata:Q5501469"}
+{"alias":"Furzes","id":"sal-2026-22938","from":null,"to":null,"src":"vicnames:16007"}
+{"alias":"Gadi","id":"ucl-2021-101001","from":null,"to":null,"src":"wikidata:Q3130"}
+{"alias":"Gadigal","id":"ucl-2021-101001","from":null,"to":null,"src":"wikidata:Q3130"}
+{"alias":"Gaffney Creek","id":"sal-2026-20963","from":null,"to":null,"src":"vicnames:16021"}
+{"alias":"Gaffneys Creek","id":"sal-2026-20963","from":null,"to":null,"src":"vicnames:16021"}
+{"alias":"Galiwinku Community","id":"sal-2026-70105","from":null,"to":null,"src":"wikidata:Q30400333"}
+{"alias":"Galiwinku Community","id":"ucl-2021-715001","from":null,"to":null,"src":"wikidata:Q30400333"}
+{"alias":"Gap Ridge Village","id":"sal-2026-50529","from":null,"to":null,"src":"wikidata:Q31440458"}
+{"alias":"Garden Point","id":"sal-2026-70225","from":null,"to":null,"src":"wikidata:Q21891035"}
+{"alias":"Garden Point","id":"ucl-2021-722029","from":null,"to":null,"src":"wikidata:Q21891035"}
+{"alias":"Garramilla","id":"ucl-2021-703001","from":null,"to":null,"src":"wikidata:Q11568"}
+{"alias":"Gaza","id":"sal-2026-40700","from":null,"to":null,"src":"wikidata:Q1442959"}
+{"alias":"Gaza","id":"sal-2026-40700","from":1918,"to":1935,"src":"wikidata:Q1442959"}
+{"alias":"Geelong CBD","id":"sal-2026-20975","from":null,"to":null,"src":"wikidata:Q5529870"}
+{"alias":"Geelong city centre","id":"sal-2026-20975","from":null,"to":null,"src":"wikidata:Q5529870"}
+{"alias":"Gellibrand Upper","id":"sal-2026-20154","from":null,"to":null,"src":"vicnames:8101"}
+{"alias":"Geraldton","id":"sal-2026-31399","from":null,"to":null,"src":"wikidata:Q690795"}
+{"alias":"Geraldton","id":"ucl-2021-314013","from":null,"to":null,"src":"wikidata:Q690795"}
+{"alias":"Geraldton city centre","id":"sal-2026-50537","from":null,"to":null,"src":"wikidata:Q29162121"}
+{"alias":"German Station","id":"sal-2026-32199","from":null,"to":null,"src":"wikidata:Q7069789"}
+{"alias":"Germanton","id":"sal-2026-11931","from":null,"to":null,"src":"wikidata:Q14218357"}
+{"alias":"Germanton","id":"sal-2026-11931","from":null,"to":1915,"src":"wikidata:Q14218357"}
+{"alias":"Germanton","id":"ucl-2021-115082","from":null,"to":null,"src":"wikidata:Q14218357"}
+{"alias":"Germanton","id":"ucl-2021-115082","from":null,"to":1915,"src":"wikidata:Q14218357"}
+{"alias":"Gilbert Town","id":"sal-2026-40489","from":null,"to":null,"src":"wikidata:Q3764261"}
+{"alias":"Glen Falloch","id":"sal-2026-21025","from":null,"to":null,"src":"vicnames:101249"}
+{"alias":"Glendonnell","id":"sal-2026-21024","from":null,"to":null,"src":"vicnames:101266"}
+{"alias":"Glenelg","id":"sal-2026-40502","from":null,"to":null,"src":"wikidata:Q3108740"}
+{"alias":"Glenoak","id":"sal-2026-11660","from":null,"to":null,"src":"wikidata:Q14934807"}
+{"alias":"Glenrouth","id":"sal-2026-14084","from":null,"to":null,"src":"wikidata:Q7899758"}
+{"alias":"Glenrouth","id":"ucl-2021-121112","from":null,"to":null,"src":"wikidata:Q7899758"}
+{"alias":"Gobba","id":"sal-2026-11697","from":null,"to":null,"src":"wikidata:Q5575417"}
+{"alias":"Goomburrup","id":"ucl-2021-511001","from":null,"to":null,"src":"wikidata:Q256711"}
+{"alias":"Gooningerry","id":"sal-2026-11722","from":null,"to":null,"src":"wikidata:Q110420255"}
+{"alias":"Gormie","id":"sal-2026-60240","from":null,"to":null,"src":"wikidata:Q14935613"}
+{"alias":"Gottliebs Well","id":"sal-2026-41439","from":null,"to":null,"src":"wikidata:Q2249626"}
+{"alias":"Goulburn Island","id":"sal-2026-70280","from":null,"to":null,"src":"wikidata:Q24034329"}
+{"alias":"Goulburn Island","id":"ucl-2021-722036","from":null,"to":null,"src":"wikidata:Q24034329"}
+{"alias":"Gove","id":"sal-2026-70207","from":null,"to":null,"src":"wikidata:Q17996"}
+{"alias":"Gove","id":"ucl-2021-715006","from":null,"to":null,"src":"wikidata:Q17996"}
+{"alias":"Great Swanport","id":"sal-2026-60660","from":null,"to":null,"src":"wikidata:Q986654"}
+{"alias":"Great Swanport","id":"ucl-2021-621030","from":null,"to":null,"src":"wikidata:Q986654"}
+{"alias":"Greater Ballarat","id":"ucl-2021-203001","from":null,"to":null,"src":"wikidata:Q17856"}
+{"alias":"Greater Hobart","id":"ucl-2021-603001","from":null,"to":null,"src":"wikidata:Q40191"}
+{"alias":"Greater Melbourne","id":"ucl-2021-201001","from":null,"to":null,"src":"wikidata:Q3141"}
+{"alias":"Greater Palm group","id":"sal-2026-32262","from":null,"to":null,"src":"wikidata:Q7128045"}
+{"alias":"Greater Sydney","id":"ucl-2021-101001","from":null,"to":null,"src":"wikidata:Q3130"}
+{"alias":"Greater Whyalla","id":"ucl-2021-412004","from":null,"to":null,"src":"wikidata:Q706029"}
+{"alias":"Green Hill","id":"sal-2026-11773","from":null,"to":null,"src":"wikidata:Q21912162"}
+{"alias":"Green Hill","id":"sal-2026-20041","from":null,"to":null,"src":"vicnames:3293"}
+{"alias":"Green Ponds","id":"sal-2026-60301","from":null,"to":null,"src":"wikidata:Q3194996"}
+{"alias":"Green Ponds","id":"ucl-2021-622014","from":null,"to":null,"src":"wikidata:Q3194996"}
+{"alias":"Gregory Downs","id":"sal-2026-31250","from":null,"to":null,"src":"wikidata:Q5606888"}
+{"alias":"Grunthal","id":"sal-2026-41504","from":null,"to":null,"src":"wikidata:Q2514637"}
+{"alias":"Gurambilbarra","id":"ucl-2021-303003","from":null,"to":null,"src":"wikidata:Q190021"}
+{"alias":"Guwandhaang","id":"sal-2026-22137","from":null,"to":null,"src":"wikidata:Q31030244"}
+{"alias":"Hallidays Point - West","id":"ucl-2021-121048","from":null,"to":null,"src":"wikidata:Q31202576"}
+{"alias":"Harbord","id":"sal-2026-11576","from":null,"to":null,"src":"wikidata:Q5503096"}
+{"alias":"Harbour City","id":"ucl-2021-101001","from":null,"to":null,"src":"wikidata:Q3130"}
+{"alias":"Hart Range","id":"sal-2026-70020","from":null,"to":null,"src":"wikidata:Q40995360"}
+{"alias":"Hart Range","id":"ucl-2021-722008","from":null,"to":null,"src":"wikidata:Q40995360"}
+{"alias":"Harts Range","id":"sal-2026-70020","from":null,"to":null,"src":"wikidata:Q40995360"}
+{"alias":"Harts Range","id":"ucl-2021-722008","from":null,"to":null,"src":"wikidata:Q40995360"}
+{"alias":"Haymans Corner","id":"sal-2026-21529","from":null,"to":null,"src":"vicnames:17242"}
+{"alias":"Hazel Glen","id":"sal-2026-20780","from":null,"to":null,"src":"wikidata:Q5297649"}
+{"alias":"Hazeldene","id":"ucl-2021-222034","from":null,"to":null,"src":"vicnames:101425"}
+{"alias":"Hazelglen","id":"sal-2026-20780","from":null,"to":null,"src":"wikidata:Q5297649"}
+{"alias":"Heart of the Hinterland","id":"sal-2026-30706","from":null,"to":null,"src":"wikidata:Q2221520"}
+{"alias":"Heart of the Hinterland","id":"ucl-2021-315026","from":null,"to":null,"src":"wikidata:Q2221520"}
+{"alias":"Helmsdale","id":"sal-2026-40503","from":null,"to":null,"src":"wikidata:Q5568468"}
+{"alias":"Hergott Springs","id":"sal-2026-40835","from":null,"to":null,"src":"wikidata:Q856085"}
+{"alias":"Hillton Park","id":"sal-2026-50642","from":null,"to":null,"src":"wikidata:Q14935811"}
+{"alias":"Hilton Park","id":"sal-2026-50642","from":null,"to":null,"src":"wikidata:Q14935811"}
+{"alias":"Hobart CBD","id":"sal-2026-60276","from":null,"to":null,"src":"wikidata:Q5874777"}
+{"alias":"Hobart city centre","id":"sal-2026-60276","from":null,"to":null,"src":"wikidata:Q5874777"}
+{"alias":"Hobart Town","id":"ucl-2021-603001","from":1804,"to":1875,"src":"wikidata:Q40191"}
+{"alias":"Hobart Town","id":"ucl-2021-603001","from":null,"to":null,"src":"wikidata:Q40191"}
+{"alias":"Hobarton","id":"ucl-2021-603001","from":null,"to":null,"src":"wikidata:Q40191"}
+{"alias":"Hodgson Crossing","id":"sal-2026-21888","from":null,"to":null,"src":"vicnames:17548"}
+{"alias":"Hooker Creek","id":"sal-2026-70151","from":null,"to":null,"src":"wikidata:Q17984"}
+{"alias":"Hooker Creek","id":"ucl-2021-721010","from":null,"to":null,"src":"wikidata:Q17984"}
+{"alias":"Hope Creek Valley","id":"sal-2026-20329","from":null,"to":null,"src":"vicnames:3615"}
+{"alias":"Hope Vale Aboriginal Shire","id":"ucl-2021-321052","from":null,"to":null,"src":"wikidata:Q14320095"}
+{"alias":"Hope Vale Shire","id":"ucl-2021-321052","from":null,"to":null,"src":"wikidata:Q14320095"}
+{"alias":"Hopevale","id":"sal-2026-31358","from":null,"to":null,"src":"wikidata:Q13365007"}
+{"alias":"Houtman Rocks","id":"sal-2026-50657","from":null,"to":null,"src":"wikidata:Q640228"}
+{"alias":"Howitville","id":"sal-2026-20677","from":null,"to":null,"src":"vicnames:17754"}
+{"alias":"howling dingo","id":"sal-2026-70302","from":null,"to":null,"src":"wikidata:Q18042"}
+{"alias":"howling dingo","id":"ucl-2021-721018","from":null,"to":null,"src":"wikidata:Q18042"}
+{"alias":"Iama","id":"sal-2026-31380","from":null,"to":null,"src":"wikidata:Q1311571"}
+{"alias":"Iama","id":"ucl-2021-322059","from":null,"to":null,"src":"wikidata:Q1311571"}
+{"alias":"Iama Island","id":"sal-2026-31380","from":null,"to":null,"src":"wikidata:Q1311571"}
+{"alias":"Iama Island","id":"ucl-2021-322059","from":null,"to":null,"src":"wikidata:Q1311571"}
+{"alias":"Ikuntji","id":"sal-2026-70119","from":null,"to":null,"src":"wikidata:Q17942"}
+{"alias":"Ilperrelhelam","id":"sal-2026-70006","from":null,"to":null,"src":"wikidata:Q17904"}
+{"alias":"Ilperrelhelam","id":"ucl-2021-722003","from":null,"to":null,"src":"wikidata:Q17904"}
+{"alias":"Imengkwerne","id":"sal-2026-70008","from":null,"to":null,"src":"wikidata:Q30038498"}
+{"alias":"Imengkwerne","id":"ucl-2021-722004","from":null,"to":null,"src":"wikidata:Q30038498"}
+{"alias":"Irish Town","id":"sal-2026-21525","from":null,"to":null,"src":"wikidata:Q35897961"}
+{"alias":"Irishtown","id":"sal-2026-50420","from":null,"to":null,"src":"wikidata:Q2081683"}
+{"alias":"Irishtown","id":"ucl-2021-515011","from":null,"to":null,"src":"wikidata:Q2081683"}
+{"alias":"Irrunytju Community","id":"sal-2026-50674","from":null,"to":null,"src":"wikidata:Q7579134"}
+{"alias":"Iwantja","id":"ucl-2021-422022","from":null,"to":null,"src":"wikidata:Q18049"}
+{"alias":"J.B.T.","id":"sal-2026-90003","from":null,"to":null,"src":"wikidata:Q15577"}
+{"alias":"JBT","id":"sal-2026-90003","from":null,"to":null,"src":"wikidata:Q15577"}
+{"alias":"Jigalong Community","id":"sal-2026-50695","from":null,"to":null,"src":"wikidata:Q1688947"}
+{"alias":"Jigalong Community","id":"ucl-2021-522031","from":null,"to":null,"src":"wikidata:Q1688947"}
+{"alias":"Jiguary","id":"sal-2026-12041","from":null,"to":null,"src":"wikidata:Q31407562"}
+{"alias":"Jila","id":"sal-2026-70054","from":null,"to":null,"src":"wikidata:Q31207111"}
+{"alias":"Jilkminggal","id":"sal-2026-70136","from":null,"to":null,"src":"wikidata:Q30400626"}
+{"alias":"Jilkminggal","id":"ucl-2021-722017","from":null,"to":null,"src":"wikidata:Q30400626"}
+{"alias":"Juna","id":"sal-2026-50705","from":null,"to":null,"src":"wikidata:Q24185596"}
+{"alias":"Juna Downs Station","id":"sal-2026-50705","from":null,"to":null,"src":"wikidata:Q24185596"}
+{"alias":"Kalgoorlie-Boulder","id":"sal-2026-50159","from":null,"to":null,"src":"wikidata:Q4949529"}
+{"alias":"Kalktukatjara","id":"sal-2026-70141","from":null,"to":null,"src":"wikidata:Q17976"}
+{"alias":"Kalktukatjara","id":"ucl-2021-722018","from":null,"to":null,"src":"wikidata:Q17976"}
+{"alias":"Kallara","id":"sal-2026-20130","from":null,"to":null,"src":"vicnames:18381"}
+{"alias":"Karalundi Community","id":"sal-2026-50724","from":null,"to":null,"src":"wikidata:Q6368227"}
+{"alias":"Karilywara","id":"sal-2026-51212","from":null,"to":null,"src":"wikidata:Q7145067"}
+{"alias":"Karratha","id":"sal-2026-50738","from":null,"to":null,"src":"wikidata:Q56456870"}
+{"alias":"Karu Kali","id":"sal-2026-70141","from":null,"to":null,"src":"wikidata:Q17976"}
+{"alias":"Karu Kali","id":"ucl-2021-722018","from":null,"to":null,"src":"wikidata:Q17976"}
+{"alias":"Kearns Retreat","id":"sal-2026-14507","from":null,"to":null,"src":"wikidata:Q8049535"}
+{"alias":"Kearns Retreat","id":"ucl-2021-122157","from":null,"to":null,"src":"wikidata:Q8049535"}
+{"alias":"Kel Junction","id":"sal-2026-20453","from":null,"to":null,"src":"vicnames:27638"}
+{"alias":"Kelfeera","id":"sal-2026-20205","from":null,"to":null,"src":"vicnames:18742"}
+{"alias":"Kew Primary School","id":"sal-2026-21340","from":null,"to":null,"src":"wikidata:Q72216"}
+{"alias":"Kilkivan Junction","id":"sal-2026-32807","from":null,"to":null,"src":"wikidata:Q7777722"}
+{"alias":"Killilli","id":"sal-2026-50531","from":null,"to":null,"src":"wikidata:Q3758606"}
+{"alias":"Kings Park Botanic Gardens","id":"sal-2026-50762","from":null,"to":null,"src":"wikidata:Q3495894"}
+{"alias":"Kingston O.M.","id":"sal-2026-40696","from":null,"to":null,"src":"wikidata:Q1609730"}
+{"alias":"Kingston South East","id":"sal-2026-40698","from":null,"to":null,"src":"wikidata:Q1028160"}
+{"alias":"Kingston South East","id":"ucl-2021-415018","from":null,"to":null,"src":"wikidata:Q1028160"}
+{"alias":"Kingsville South","id":"sal-2026-22313","from":null,"to":null,"src":"wikidata:Q7567622"}
+{"alias":"Kirchubels","id":"sal-2026-20168","from":null,"to":null,"src":"vicnames:18870"}
+{"alias":"Kirupp","id":"sal-2026-50768","from":null,"to":null,"src":"wikidata:Q3197432"}
+{"alias":"Knockwood","id":"sal-2026-21376","from":null,"to":null,"src":"vicnames:18905"}
+{"alias":"Kokeby","id":"sal-2026-50772","from":null,"to":null,"src":"wikidata:Q6921698"}
+{"alias":"Konongwootong North","id":"sal-2026-21383","from":null,"to":null,"src":"vicnames:4180"}
+{"alias":"Konorigan","id":"sal-2026-12205","from":null,"to":null,"src":"wikidata:Q21910523"}
+{"alias":"Kunbarllanjnja","id":"sal-2026-70114","from":null,"to":null,"src":"wikidata:Q18002"}
+{"alias":"Kunbarllanjnja","id":"ucl-2021-715002","from":null,"to":null,"src":"wikidata:Q18002"}
+{"alias":"Kuringgai Chase","id":"sal-2026-12222","from":null,"to":null,"src":"wikidata:Q111907557"}
+{"alias":"Kurrajong Hill","id":"sal-2026-80032","from":null,"to":null,"src":"wikidata:Q994840"}
+{"alias":"Kurri Kurri - Weston","id":"sal-2026-12238","from":null,"to":null,"src":"wikidata:Q1793195"}
+{"alias":"Kurri Kurri - Weston","id":"ucl-2021-112011","from":null,"to":null,"src":"wikidata:Q1793195"}
+{"alias":"Kurtuk-kurhrtuk","id":"sal-2026-20323","from":null,"to":null,"src":"wikidata:Q4957725"}
+{"alias":"Kwinana","id":"sal-2026-50805","from":null,"to":null,"src":"wikidata:Q3817639"}
+{"alias":"Ky Valley","id":"sal-2026-21420","from":null,"to":null,"src":"wikidata:Q28650475"}
+{"alias":"Lagoons","id":"sal-2026-60107","from":null,"to":null,"src":"wikidata:Q46995379"}
+{"alias":"Lake Evella","id":"sal-2026-70106","from":null,"to":null,"src":"wikidata:Q5521801"}
+{"alias":"Lake Evella","id":"ucl-2021-721005","from":null,"to":null,"src":"wikidata:Q5521801"}
+{"alias":"Lake Nash","id":"sal-2026-70006","from":null,"to":null,"src":"wikidata:Q17904"}
+{"alias":"Lake Nash","id":"ucl-2021-722003","from":null,"to":null,"src":"wikidata:Q17904"}
+{"alias":"Lake Tabourie","id":"sal-2026-12272","from":null,"to":null,"src":"wikidata:Q7673561"}
+{"alias":"Lake Tabourie","id":"ucl-2021-121064","from":null,"to":null,"src":"wikidata:Q7673561"}
+{"alias":"Lakeland Downs","id":"sal-2026-31625","from":null,"to":null,"src":"wikidata:Q6478754"}
+{"alias":"Lallat North","id":"sal-2026-22218","from":null,"to":null,"src":"vicnames:4402"}
+{"alias":"Lallatt Plains","id":"sal-2026-22218","from":null,"to":null,"src":"vicnames:4405"}
+{"alias":"Lamington Heights","id":"sal-2026-50829","from":null,"to":null,"src":"wikidata:Q28942235"}
+{"alias":"Lanena","id":"sal-2026-60053","from":null,"to":null,"src":"wikidata:Q880951"}
+{"alias":"Laramba","id":"sal-2026-70156","from":null,"to":null,"src":"wikidata:Q30525498"}
+{"alias":"Laramba","id":"ucl-2021-722019","from":null,"to":null,"src":"wikidata:Q30525498"}
+{"alias":"Larngiparramul","id":"sal-2026-20948","from":null,"to":null,"src":"wikidata:Q1445305"}
+{"alias":"Launceston City Centre","id":"sal-2026-60322","from":null,"to":null,"src":"wikidata:Q24033501"}
+{"alias":"Leigh's Creek","id":"sal-2026-40753","from":null,"to":null,"src":"wikidata:Q6519567"}
+{"alias":"Leigh's Creek","id":"ucl-2021-422027","from":null,"to":null,"src":"wikidata:Q6519567"}
+{"alias":"Lennox Head - West","id":"ucl-2021-122078","from":null,"to":null,"src":"wikidata:Q31202577"}
+{"alias":"Leywhollot","id":"sal-2026-22114","from":null,"to":null,"src":"wikidata:Q1663450"}
+{"alias":"Leywhollot","id":"ucl-2021-213012","from":null,"to":null,"src":"wikidata:Q1663450"}
+{"alias":"Little Colac","id":"sal-2026-21546","from":null,"to":null,"src":"vicnames:4721"}
+{"alias":"Little Sandy Desert bioregion","id":"sal-2026-50855","from":null,"to":null,"src":"wikidata:Q4076"}
+{"alias":"Little Swan Bay","id":"sal-2026-13729","from":null,"to":null,"src":"wikidata:Q30839128"}
+{"alias":"Lonnie","id":"ucl-2021-611001","from":null,"to":null,"src":"wikidata:Q339527"}
+{"alias":"Loos","id":"sal-2026-40175","from":1918,"to":1990,"src":"wikidata:Q19600608"}
+{"alias":"Lord Howe's Island","id":"sal-2026-12405","from":null,"to":null,"src":"wikidata:Q104784"}
+{"alias":"Ludlow Forestry Mill and Settlement","id":"sal-2026-50867","from":null,"to":null,"src":"wikidata:Q21889347"}
+{"alias":"Lurt-bit","id":"sal-2026-20019","from":null,"to":null,"src":"wikidata:Q4712260"}
+{"alias":"Lyndhurst South","id":"sal-2026-22295","from":null,"to":null,"src":"wikidata:Q14935287"}
+{"alias":"Mackay central business district","id":"sal-2026-31727","from":null,"to":null,"src":"wikidata:Q104867143"}
+{"alias":"Mackay city centre","id":"sal-2026-31727","from":null,"to":null,"src":"wikidata:Q104867143"}
+{"alias":"Macquarie Plains","id":"sal-2026-60252","from":null,"to":null,"src":"wikidata:Q19873997"}
+{"alias":"Magandjin","id":"ucl-2021-301001","from":null,"to":null,"src":"wikidata:Q34932"}
+{"alias":"Maganjin","id":"ucl-2021-301001","from":null,"to":null,"src":"wikidata:Q34932"}
+{"alias":"Maiden Town","id":"sal-2026-21525","from":null,"to":null,"src":"wikidata:Q35897961"}
+{"alias":"Maidentown","id":"sal-2026-21525","from":null,"to":null,"src":"wikidata:Q35897961"}
+{"alias":"Maidstone","id":"sal-2026-40681","from":null,"to":null,"src":"wikidata:Q6394714"}
+{"alias":"Maidstone","id":"ucl-2021-422026","from":null,"to":null,"src":"wikidata:Q6394714"}
+{"alias":"Malanganee","id":"sal-2026-22378","from":null,"to":null,"src":"vicnames:6502"}
+{"alias":"Mallum Creek","id":"sal-2026-21757","from":null,"to":null,"src":"vicnames:20300","aboriginal_origin":true}
+{"alias":"Managwhawz","id":"sal-2026-20013","from":null,"to":null,"src":"wikidata:Q120813"}
+{"alias":"Manayingkarírra","id":"sal-2026-70171","from":null,"to":null,"src":"wikidata:Q17988"}
+{"alias":"Manayingkarírra","id":"ucl-2021-715003","from":null,"to":null,"src":"wikidata:Q17988"}
+{"alias":"Manburlu","id":"sal-2026-70169","from":null,"to":null,"src":"wikidata:Q52868806"}
+{"alias":"Mandurah city centre","id":"sal-2026-50890","from":null,"to":null,"src":"wikidata:Q110625281"}
+{"alias":"Mareeba - South","id":"ucl-2021-321071","from":null,"to":null,"src":"wikidata:Q31202578"}
+{"alias":"Marlinja","id":"sal-2026-70204","from":null,"to":null,"src":"wikidata:Q17994"}
+{"alias":"Marma Gully","id":"sal-2026-21854","from":null,"to":null,"src":"wikidata:Q3328241"}
+{"alias":"Marma Gully","id":"ucl-2021-221051","from":null,"to":null,"src":"wikidata:Q3328241"}
+{"alias":"Marngarr","id":"sal-2026-70117","from":null,"to":null,"src":"wikidata:Q15056452"}
+{"alias":"Marngarr","id":"ucl-2021-722015","from":null,"to":null,"src":"wikidata:Q15056452"}
+{"alias":"Maryvale","id":"sal-2026-70259","from":null,"to":null,"src":"wikidata:Q18023"}
+{"alias":"Maryvale","id":"ucl-2021-722032","from":null,"to":null,"src":"wikidata:Q18023"}
+{"alias":"Masig","id":"ucl-2021-322139","from":null,"to":null,"src":"wikidata:Q1243706"}
+{"alias":"Mast Gully","id":"sal-2026-22624","from":null,"to":null,"src":"wikidata:Q7899493"}
+{"alias":"May Reef","id":"sal-2026-20091","from":null,"to":null,"src":"vicnames:20552"}
+{"alias":"Mcnamaras Crossing","id":"sal-2026-21888","from":null,"to":null,"src":"vicnames:20712"}
+{"alias":"Meaanjin","id":"ucl-2021-301001","from":null,"to":null,"src":"wikidata:Q34932"}
+{"alias":"Meanjin","id":"ucl-2021-301001","from":null,"to":null,"src":"wikidata:Q34932"}
+{"alias":"Medindee","id":"sal-2026-40851","from":null,"to":null,"src":"wikidata:Q6806947"}
+{"alias":"Melbourne","id":"sal-2026-21644","from":null,"to":null,"src":"wikidata:Q6811747"}
+{"alias":"Melbourne CBD","id":"sal-2026-21644","from":null,"to":null,"src":"wikidata:Q6811747"}
+{"alias":"Melbourne city centre","id":"sal-2026-21644","from":null,"to":null,"src":"wikidata:Q6811747"}
+{"alias":"Melbourne Docklands","id":"sal-2026-20767","from":null,"to":null,"src":"wikidata:Q5287226"}
+{"alias":"Melbourne/Inner south","id":"sal-2026-22314","from":null,"to":null,"src":"wikidata:Q3965520"}
+{"alias":"Melbs","id":"ucl-2021-201001","from":null,"to":null,"src":"wikidata:Q3141"}
+{"alias":"Merlyston","id":"sal-2026-20598","from":null,"to":null,"src":"vicnames:30689"}
+{"alias":"Merrendee","id":"sal-2026-14500","from":null,"to":null,"src":"wikidata:Q42308755"}
+{"alias":"Merriang South","id":"sal-2026-21665","from":null,"to":null,"src":"vicnames:102011","aboriginal_origin":true}
+{"alias":"Midland Junction","id":"sal-2026-50947","from":null,"to":null,"src":"wikidata:Q3857059"}
+{"alias":"Millecent","id":"sal-2026-40875","from":null,"to":null,"src":"wikidata:Q2083195"}
+{"alias":"Millecent","id":"ucl-2021-415029","from":null,"to":null,"src":"wikidata:Q2083195"}
+{"alias":"Milyakburra","id":"sal-2026-70187","from":null,"to":null,"src":"wikidata:Q31206597"}
+{"alias":"Milyirrtjarra","id":"sal-2026-51530","from":null,"to":null,"src":"wikidata:Q2549019"}
+{"alias":"Milyirrtjarra","id":"ucl-2021-521049","from":null,"to":null,"src":"wikidata:Q2549019"}
+{"alias":"Mindibungu","id":"ucl-2021-522045","from":null,"to":null,"src":"wikidata:Q14935866"}
+{"alias":"Minjerribah","id":"sal-2026-32600","from":null,"to":null,"src":"wikidata:Q1345291"}
+{"alias":"Minninup","id":"sal-2026-50420","from":null,"to":null,"src":"wikidata:Q2081683"}
+{"alias":"Minninup","id":"ucl-2021-515011","from":null,"to":null,"src":"wikidata:Q2081683"}
+{"alias":"Miriwinni","id":"sal-2026-31864","from":null,"to":null,"src":"wikidata:Q1938518"}
+{"alias":"Miriwinni","id":"ucl-2021-322083","from":null,"to":null,"src":"wikidata:Q1938518"}
+{"alias":"Mirlirrtjarra","id":"sal-2026-51530","from":null,"to":null,"src":"wikidata:Q2549019"}
+{"alias":"Mirlirrtjarra","id":"ucl-2021-521049","from":null,"to":null,"src":"wikidata:Q2549019"}
+{"alias":"Mitchell ACT","id":"sal-2026-80096","from":null,"to":null,"src":"wikidata:Q371361"}
+{"alias":"Moama - West","id":"sal-2026-12674","from":null,"to":null,"src":"wikidata:Q2236933"}
+{"alias":"Moama - West","id":"ucl-2021-112007","from":null,"to":null,"src":"wikidata:Q2236933"}
+{"alias":"Molly Springs","id":"sal-2026-51603","from":null,"to":null,"src":"wikidata:Q14935934"}
+{"alias":"Monggongbin","id":"sal-2026-10740","from":null,"to":null,"src":"wikidata:Q104862307"}
+{"alias":"Montys","id":"sal-2026-20453","from":null,"to":null,"src":"vicnames:21342"}
+{"alias":"Moore","id":"sal-2026-12730","from":null,"to":null,"src":"wikidata:Q21906284"}
+{"alias":"Moorookyte","id":"sal-2026-22297","from":null,"to":null,"src":"vicnames:5353"}
+{"alias":"Morchup","id":"sal-2026-20541","from":null,"to":null,"src":"vicnames:5384"}
+{"alias":"Moree","id":"sal-2026-20691","from":null,"to":null,"src":"vicnames:5346"}
+{"alias":"Mornington Mills","id":"sal-2026-50999","from":null,"to":null,"src":"wikidata:Q48797190"}
+{"alias":"Mortjup","id":"sal-2026-20541","from":null,"to":null,"src":"vicnames:5384"}
+{"alias":"Mosquito Flat","id":"sal-2026-20879","from":null,"to":null,"src":"vicnames:21635"}
+{"alias":"Mount Allan","id":"sal-2026-70300","from":null,"to":null,"src":"wikidata:Q30394813"}
+{"alias":"Mount Allan","id":"ucl-2021-722040","from":null,"to":null,"src":"wikidata:Q30394813"}
+{"alias":"Mount Davies","id":"sal-2026-41162","from":null,"to":null,"src":"wikidata:Q18067"}
+{"alias":"Mount Gilead","id":"sal-2026-11625","from":null,"to":null,"src":"wikidata:Q5561574"}
+{"alias":"Mount Isa city centre","id":"sal-2026-31978","from":null,"to":null,"src":"wikidata:Q30851282"}
+{"alias":"Mount Liebig","id":"sal-2026-70195","from":null,"to":null,"src":"wikidata:Q31206523"}
+{"alias":"Mparntwe","id":"ucl-2021-712001","from":null,"to":null,"src":"wikidata:Q17872"}
+{"alias":"Mt Magnet","id":"sal-2026-51024","from":null,"to":null,"src":"wikidata:Q986063"}
+{"alias":"Mt Magnet","id":"ucl-2021-521033","from":null,"to":null,"src":"wikidata:Q986063"}
+{"alias":"Mt Rumney","id":"sal-2026-60432","from":null,"to":null,"src":"wikidata:Q6923352"}
+{"alias":"Mt Stuart","id":"sal-2026-60434","from":null,"to":null,"src":"wikidata:Q14935633"}
+{"alias":"Munda station","id":"sal-2026-51054","from":null,"to":null,"src":"wikidata:Q6935714"}
+{"alias":"Mungerannie","id":"sal-2026-40975","from":null,"to":null,"src":"wikidata:Q1952779"}
+{"alias":"Mungoorbada","id":"sal-2026-70232","from":null,"to":null,"src":"wikidata:Q30893538"}
+{"alias":"Mungoorbada","id":"ucl-2021-722030","from":null,"to":null,"src":"wikidata:Q30473521"}
+{"alias":"Munno Para Downs","id":"sal-2026-40978","from":null,"to":null,"src":"wikidata:Q6936804"}
+{"alias":"Murchison Settlement","id":"sal-2026-51063","from":null,"to":null,"src":"wikidata:Q55448922"}
+{"alias":"Murraduc","id":"sal-2026-20803","from":null,"to":null,"src":"vicnames:22009"}
+{"alias":"Murray Island","id":"sal-2026-31809","from":null,"to":null,"src":"wikidata:Q82593833"}
+{"alias":"Murrimba","id":"sal-2026-13139","from":null,"to":null,"src":"wikidata:Q7123664"}
+{"alias":"Murrudoc","id":"sal-2026-20803","from":null,"to":null,"src":"vicnames:22009"}
+{"alias":"Musgrave Park Native Settlement","id":"sal-2026-40017","from":null,"to":null,"src":"wikidata:Q18045"}
+{"alias":"Musgrave Park Native Settlement","id":"ucl-2021-422002","from":null,"to":null,"src":"wikidata:Q18045"}
+{"alias":"Naarm","id":"ucl-2021-201001","from":null,"to":null,"src":"wikidata:Q3141"}
+{"alias":"Namiyu","id":"sal-2026-70202","from":null,"to":null,"src":"wikidata:Q31206426"}
+{"alias":"Nantawarrina","id":"sal-2026-41016","from":null,"to":null,"src":"wikidata:Q1977675"}
+{"alias":"Nantawarrina Indigenous Protected Area","id":"sal-2026-41016","from":null,"to":null,"src":"wikidata:Q1977675"}
+{"alias":"Nantawarrina IPA","id":"sal-2026-41016","from":null,"to":null,"src":"wikidata:Q1977675"}
+{"alias":"Nariel Upper","id":"sal-2026-21888","from":null,"to":null,"src":"vicnames:22219"}
+{"alias":"Naringal South","id":"sal-2026-20223","from":null,"to":null,"src":"vicnames:5698"}
+{"alias":"Narmnup","id":"sal-2026-20225","from":null,"to":null,"src":"wikidata:Q829245"}
+{"alias":"Narracan South","id":"sal-2026-21893","from":null,"to":null,"src":"vicnames:22243","aboriginal_origin":true}
+{"alias":"Narrm","id":"ucl-2021-201001","from":null,"to":null,"src":"wikidata:Q3141"}
+{"alias":"Nauiyu Community","id":"sal-2026-70202","from":null,"to":null,"src":"wikidata:Q31206426"}
+{"alias":"Nauiyu Nambiyi","id":"sal-2026-70202","from":null,"to":null,"src":"wikidata:Q31206426"}
+{"alias":"Nauiyu Nambiyu","id":"sal-2026-70070","from":null,"to":null,"src":"wikidata:Q17932"}
+{"alias":"Nauiyu Nambiyu","id":"sal-2026-70202","from":null,"to":null,"src":"wikidata:Q31206426"}
+{"alias":"Nauiyu Nambiyu","id":"ucl-2021-722024","from":null,"to":null,"src":"wikidata:Q17932"}
+{"alias":"Nauiyu Nambiyu Community","id":"sal-2026-70202","from":null,"to":null,"src":"wikidata:Q31206426"}
+{"alias":"Ndolya","id":"sal-2026-70267","from":null,"to":null,"src":"wikidata:Q29273241"}
+{"alias":"Nelson Bay - Corlette","id":"ucl-2021-113012","from":null,"to":null,"src":"wikidata:Q30318656"}
+{"alias":"Nepabunna Community Council","id":"sal-2026-41016","from":null,"to":null,"src":"wikidata:Q1977675"}
+{"alias":"Neu Mecklenburg","id":"sal-2026-40515","from":null,"to":null,"src":"wikidata:Q23808809"}
+{"alias":"New Mecklenburg","id":"sal-2026-40515","from":null,"to":null,"src":"wikidata:Q23808809"}
+{"alias":"New Norcia community","id":"sal-2026-51107","from":null,"to":null,"src":"wikidata:Q2301737"}
+{"alias":"New Norcia locality","id":"sal-2026-51107","from":null,"to":null,"src":"wikidata:Q2301737"}
+{"alias":"New Norcia monastery","id":"sal-2026-51107","from":null,"to":null,"src":"wikidata:Q2301737"}
+{"alias":"Newcomb  [Spelling]","id":"sal-2026-21929","from":null,"to":null,"src":"vicnames:51404"}
+{"alias":"Newtown","id":"sal-2026-14112","from":null,"to":null,"src":"wikidata:Q107307590"}
+{"alias":"Ngambigunha","id":"sal-2026-51626","from":null,"to":null,"src":"wikidata:Q3569521"}
+{"alias":"Ngaragon","id":"sal-2026-20005","from":null,"to":null,"src":"wikidata:Q2256228"}
+{"alias":"Ngaram-ngaram","id":"sal-2026-21574","from":null,"to":null,"src":"wikidata:Q24090092"}
+{"alias":"Nguiu","id":"sal-2026-70295","from":null,"to":null,"src":"wikidata:Q18034"}
+{"alias":"Nguiu","id":"ucl-2021-715009","from":null,"to":null,"src":"wikidata:Q18034"}
+{"alias":"Ni Ni","id":"sal-2026-21943","from":null,"to":null,"src":"vicnames:8853"}
+{"alias":"Ni Ni Well","id":"sal-2026-21943","from":null,"to":null,"src":"vicnames:8853"}
+{"alias":"Nockatunga","id":"sal-2026-32159","from":null,"to":null,"src":"wikidata:Q14935531"}
+{"alias":"Nooroo railway station","id":"sal-2026-12991","from":null,"to":null,"src":"wikidata:Q7049910"}
+{"alias":"North Beerburrum","id":"ucl-2021-322012","from":null,"to":null,"src":"wikidata:Q30525613"}
+{"alias":"North Carlton","id":"sal-2026-20497","from":null,"to":null,"src":"wikidata:Q5043042"}
+{"alias":"North Coburg","id":"sal-2026-20598","from":null,"to":null,"src":"wikidata:Q1104802"}
+{"alias":"North Codrington","id":"sal-2026-13474","from":null,"to":null,"src":"wikidata:Q38081684"}
+{"alias":"North Cudgewa","id":"sal-2026-20689","from":null,"to":null,"src":"vicnames:13778"}
+{"alias":"North Fitzroy","id":"sal-2026-20927","from":null,"to":null,"src":"wikidata:Q5455716"}
+{"alias":"North Freo","id":"sal-2026-51138","from":null,"to":null,"src":"wikidata:Q7055450"}
+{"alias":"North Jindivick","id":"sal-2026-21272","from":null,"to":null,"src":"vicnames:18181","aboriginal_origin":true}
+{"alias":"North Lorne","id":"sal-2026-21546","from":null,"to":null,"src":"vicnames:4721"}
+{"alias":"North Muckleford","id":"sal-2026-21828","from":null,"to":null,"src":"vicnames:21889"}
+{"alias":"North Prentice","id":"sal-2026-20498","from":null,"to":null,"src":"vicnames:23853"}
+{"alias":"North Wonwondah","id":"sal-2026-22834","from":null,"to":null,"src":"vicnames:8803"}
+{"alias":"Ntaria","id":"sal-2026-70123","from":null,"to":null,"src":"wikidata:Q17964"}
+{"alias":"Ntaria","id":"ucl-2021-721006","from":null,"to":null,"src":"wikidata:Q17964"}
+{"alias":"Nturiya","id":"sal-2026-70255","from":null,"to":null,"src":"wikidata:Q18019"}
+{"alias":"Numbahging","id":"sal-2026-10740","from":null,"to":null,"src":"wikidata:Q104862307"}
+{"alias":"Oakey Park","id":"sal-2026-13075","from":null,"to":null,"src":"wikidata:Q31399544"}
+{"alias":"Oenpelli","id":"sal-2026-70114","from":null,"to":null,"src":"wikidata:Q18002"}
+{"alias":"Oenpelli","id":"ucl-2021-715002","from":null,"to":null,"src":"wikidata:Q18002"}
+{"alias":"Olangalah","id":"sal-2026-20186","from":null,"to":null,"src":"vicnames:22909"}
+{"alias":"Old Bar Beach","id":"sal-2026-13093","from":null,"to":null,"src":"wikidata:Q7083431"}
+{"alias":"Old Bar Beach","id":"ucl-2021-115116","from":null,"to":null,"src":"wikidata:Q7083431"}
+{"alias":"One Arm Point","id":"ucl-2021-522003","from":null,"to":null,"src":"wikidata:Q4788335"}
+{"alias":"Osborne","id":"sal-2026-12075","from":null,"to":null,"src":"wikidata:Q2124504"}
+{"alias":"Osborne","id":"ucl-2021-122069","from":null,"to":null,"src":"wikidata:Q2124504"}
+{"alias":"Palm Islands","id":"sal-2026-32262","from":null,"to":null,"src":"wikidata:Q7128045"}
+{"alias":"Palm Isles","id":"sal-2026-32262","from":null,"to":null,"src":"wikidata:Q7128045"}
+{"alias":"Palumpa","id":"sal-2026-70205","from":null,"to":null,"src":"wikidata:Q18166074"}
+{"alias":"Palumpa","id":"ucl-2021-722025","from":null,"to":null,"src":"wikidata:Q18166074"}
+{"alias":"Papulankutja Community","id":"sal-2026-51200","from":null,"to":null,"src":"wikidata:Q7133222"}
+{"alias":"Papulankutja Community","id":"ucl-2021-522053","from":null,"to":null,"src":"wikidata:Q7133222"}
+{"alias":"Paramatta","id":"sal-2026-13176","from":null,"to":null,"src":"wikidata:Q21319"}
+{"alias":"Parc national de Purnululu","id":"sal-2026-51267","from":null,"to":null,"src":"wikidata:Q679568"}
+{"alias":"Parker Corner","id":"sal-2026-20883","from":null,"to":null,"src":"vicnames:23211"}
+{"alias":"Parkins Reef","id":"sal-2026-21587","from":null,"to":null,"src":"vicnames:23393"}
+{"alias":"Passchendaele","id":"sal-2026-22044","from":null,"to":null,"src":"wikidata:Q32904685"}
+{"alias":"Peelhurst","id":"sal-2026-50567","from":null,"to":null,"src":"wikidata:Q5579184"}
+{"alias":"Pentridge","id":"sal-2026-20597","from":null,"to":null,"src":"wikidata:Q647356"}
+{"alias":"Peppi","id":"sal-2026-70221","from":null,"to":null,"src":"wikidata:Q18006"}
+{"alias":"Percy Isles","id":"sal-2026-32803","from":null,"to":null,"src":"wikidata:Q30776334"}
+{"alias":"Perlubie Landing","id":"sal-2026-41139","from":null,"to":null,"src":"wikidata:Q2649218"}
+{"alias":"Perth CBD","id":"sal-2026-51230","from":null,"to":null,"src":"wikidata:Q14229145"}
+{"alias":"Philptown","id":"sal-2026-40239","from":null,"to":null,"src":"wikidata:Q5067897"}
+{"alias":"Pigeon Hole","id":"sal-2026-70210","from":null,"to":null,"src":"wikidata:Q30694967"}
+{"alias":"Pines Forest Estate","id":"sal-2026-20950","from":null,"to":null,"src":"wikidata:Q5492269"}
+{"alias":"Pinjarrah","id":"sal-2026-51247","from":null,"to":null,"src":"wikidata:Q1004830"}
+{"alias":"Pinjarrah","id":"ucl-2021-515030","from":null,"to":null,"src":"wikidata:Q1004830"}
+{"alias":"Playford","id":"sal-2026-70223","from":null,"to":null,"src":"wikidata:Q18007"}
+{"alias":"Playford","id":"ucl-2021-722028","from":null,"to":null,"src":"wikidata:Q18007"}
+{"alias":"PMQ","id":"sal-2026-13267","from":null,"to":null,"src":"wikidata:Q606153"}
+{"alias":"PMQ","id":"ucl-2021-112017","from":null,"to":null,"src":"wikidata:Q606153"}
+{"alias":"Polson","id":"sal-2026-32309","from":null,"to":null,"src":"wikidata:Q7190033"}
+{"alias":"Port","id":"sal-2026-13267","from":null,"to":null,"src":"wikidata:Q606153"}
+{"alias":"Port","id":"ucl-2021-112017","from":null,"to":null,"src":"wikidata:Q606153"}
+{"alias":"Port Clinton","id":"sal-2026-40269","from":null,"to":null,"src":"wikidata:Q7230552"}
+{"alias":"Port Jackson","id":"ucl-2021-101001","from":null,"to":null,"src":"wikidata:Q3130"}
+{"alias":"Powlett","id":"sal-2026-21974","from":null,"to":null,"src":"vicnames:23827"}
+{"alias":"Pularumpi","id":"sal-2026-70225","from":null,"to":null,"src":"wikidata:Q21891035"}
+{"alias":"Pularumpi","id":"ucl-2021-722029","from":null,"to":null,"src":"wikidata:Q21891035"}
+{"alias":"Purnululu","id":"sal-2026-51267","from":null,"to":null,"src":"wikidata:Q679568"}
+{"alias":"Purnululu N.P.","id":"sal-2026-51267","from":null,"to":null,"src":"wikidata:Q679568"}
+{"alias":"Purroitchihoorrong","id":"sal-2026-22108","from":null,"to":null,"src":"wikidata:Q987250"}
+{"alias":"Purroitchihoorrong","id":"ucl-2021-222073","from":null,"to":null,"src":"wikidata:Q987250"}
+{"alias":"Purrumbete South","id":"sal-2026-22316","from":null,"to":null,"src":"wikidata:Q23893357"}
+{"alias":"Purtles","id":"sal-2026-21620","from":null,"to":null,"src":"vicnames:23956"}
+{"alias":"Putalina","id":"sal-2026-60485","from":null,"to":null,"src":"wikidata:Q18166271"}
+{"alias":"Queen's Own Town","id":"sal-2026-40434","from":null,"to":null,"src":"wikidata:Q19873380"}
+{"alias":"Queenstown","id":"sal-2026-22336","from":null,"to":null,"src":"vicnames:24970"}
+{"alias":"Ratuati Irara","id":"sal-2026-70262","from":null,"to":null,"src":"wikidata:Q1323908"}
+{"alias":"Red Cap","id":"sal-2026-22715","from":null,"to":null,"src":"vicnames:6608"}
+{"alias":"Red Cap Creek","id":"sal-2026-22715","from":null,"to":null,"src":"vicnames:6817"}
+{"alias":"Reedy Creek","id":"sal-2026-22161","from":null,"to":null,"src":"vicnames:102587"}
+{"alias":"Richmond Hill","id":"sal-2026-60298","from":null,"to":null,"src":"wikidata:Q21922453"}
+{"alias":"Robertson","id":"sal-2026-22148","from":null,"to":null,"src":"wikidata:Q7297054"}
+{"alias":"Robertson","id":"sal-2026-22478","from":null,"to":null,"src":"vicnames:30756"}
+{"alias":"Robertson","id":"ucl-2021-222078","from":null,"to":null,"src":"wikidata:Q7297054"}
+{"alias":"Robinson River","id":"ucl-2021-722030","from":null,"to":null,"src":"wikidata:Q30473521"}
+{"alias":"Robinvale","id":"sal-2026-22187","from":null,"to":null,"src":"vicnames:102618"}
+{"alias":"Robinvale","id":"ucl-2021-215072","from":null,"to":null,"src":"vicnames:102618"}
+{"alias":"Robinvale Irrigation District Section B","id":"sal-2026-22187","from":null,"to":null,"src":"vicnames:102619"}
+{"alias":"Robinvale Irrigation District Section C","id":"sal-2026-22187","from":null,"to":null,"src":"vicnames:102620"}
+{"alias":"Robinvale Irrigation District Section D","id":"sal-2026-22187","from":null,"to":null,"src":"vicnames:102621"}
+{"alias":"Robinvale Irrigation District Section E","id":"sal-2026-22187","from":null,"to":null,"src":"vicnames:102622"}
+{"alias":"Rockhampton city centre","id":"sal-2026-32450","from":null,"to":null,"src":"wikidata:Q7355276"}
+{"alias":"Roper River","id":"sal-2026-70206","from":null,"to":null,"src":"wikidata:Q21074864"}
+{"alias":"Roper River","id":"ucl-2021-715005","from":null,"to":null,"src":"wikidata:Q21074864"}
+{"alias":"Rose River","id":"sal-2026-70213","from":null,"to":null,"src":"wikidata:Q17997"}
+{"alias":"Rose River Mission","id":"sal-2026-70213","from":null,"to":null,"src":"wikidata:Q17997"}
+{"alias":"Rosebud West","id":"sal-2026-20477","from":null,"to":null,"src":"vicnames:102638"}
+{"alias":"Roseneath","id":"sal-2026-22715","from":null,"to":null,"src":"vicnames:6608"}
+{"alias":"Rosyth","id":"sal-2026-20041","from":null,"to":null,"src":"vicnames:3293"}
+{"alias":"Rottnest Island / Wadjemup","id":"sal-2026-51314","from":null,"to":null,"src":"wikidata:Q585317"}
+{"alias":"Rottnest Island / Wadjemup","id":"ucl-2021-522057","from":null,"to":null,"src":"wikidata:Q585317"}
+{"alias":"Rotto","id":"sal-2026-51314","from":null,"to":null,"src":"wikidata:Q585317"}
+{"alias":"Rotto","id":"ucl-2021-522057","from":null,"to":null,"src":"wikidata:Q585317"}
+{"alias":"Round Hill","id":"sal-2026-32542","from":null,"to":null,"src":"wikidata:Q199635"}
+{"alias":"Round Hill","id":"ucl-2021-322107","from":null,"to":null,"src":"wikidata:Q199635"}
+{"alias":"Royal","id":"sal-2026-14206","from":null,"to":null,"src":"wikidata:Q113523"}
+{"alias":"Royal N.P.","id":"sal-2026-14206","from":null,"to":null,"src":"wikidata:Q113523"}
+{"alias":"Rubibi","id":"ucl-2021-513001","from":null,"to":null,"src":"wikidata:Q606294"}
+{"alias":"Saint Albans","id":"sal-2026-22334","from":null,"to":null,"src":"vicnames:24957"}
+{"alias":"Saint Albans East","id":"sal-2026-22334","from":null,"to":null,"src":"vicnames:24959"}
+{"alias":"Saint Albans South","id":"sal-2026-22334","from":null,"to":null,"src":"vicnames:24968"}
+{"alias":"Saint Andrews","id":"sal-2026-22336","from":null,"to":null,"src":"vicnames:24970"}
+{"alias":"Saint Andrews","id":"ucl-2021-222086","from":null,"to":null,"src":"wikidata:Q7592430"}
+{"alias":"Saint Andrews Beach","id":"sal-2026-22337","from":null,"to":null,"src":"vicnames:24973"}
+{"alias":"Saint Andrews North","id":"sal-2026-22336","from":null,"to":null,"src":"vicnames:24974"}
+{"alias":"Saint Arnaud East","id":"sal-2026-22339","from":null,"to":null,"src":"vicnames:6907"}
+{"alias":"Saint Clair","id":"sal-2026-21268","from":null,"to":null,"src":"vicnames:24980"}
+{"alias":"Saint Georges Basin","id":"sal-2026-13660","from":null,"to":null,"src":"wikidata:Q7593244"}
+{"alias":"Saint Germains","id":"sal-2026-22342","from":null,"to":null,"src":"vicnames:24986"}
+{"alias":"Saint Helena","id":"sal-2026-22343","from":null,"to":null,"src":"vicnames:102668"}
+{"alias":"Saint Helens","id":"sal-2026-22344","from":null,"to":null,"src":"vicnames:6919"}
+{"alias":"Saint Helens","id":"sal-2026-22345","from":null,"to":null,"src":"vicnames:6922"}
+{"alias":"Saint Helens Plains","id":"sal-2026-22345","from":null,"to":null,"src":"vicnames:6922"}
+{"alias":"Saint Helier","id":"sal-2026-22843","from":null,"to":null,"src":"vicnames:24993"}
+{"alias":"Saint Hellier","id":"sal-2026-22843","from":null,"to":null,"src":"vicnames:24993"}
+{"alias":"Saint James","id":"sal-2026-22346","from":null,"to":null,"src":"vicnames:102669"}
+{"alias":"Saint Kilda","id":"sal-2026-22347","from":null,"to":null,"src":"vicnames:25006"}
+{"alias":"Saint Kilda East","id":"sal-2026-22348","from":null,"to":null,"src":"vicnames:25012"}
+{"alias":"Saint Kilda West","id":"sal-2026-22349","from":null,"to":null,"src":"wikidata:Q7593916"}
+{"alias":"Saint Leonards","id":"sal-2026-22350","from":null,"to":null,"src":"vicnames:25025"}
+{"alias":"Santa Teresa","id":"sal-2026-70238","from":null,"to":null,"src":"wikidata:Q31205084"}
+{"alias":"Sawpit Gully","id":"sal-2026-20865","from":null,"to":null,"src":"wikidata:Q5367284"}
+{"alias":"Saxtons","id":"sal-2026-22447","from":null,"to":null,"src":"vicnames:25260"}
+{"alias":"Scantling's Plains","id":"sal-2026-60773","from":null,"to":null,"src":"wikidata:Q31118868"}
+{"alias":"Schouten's Isle","id":"sal-2026-60589","from":null,"to":null,"src":"wikidata:Q739074"}
+{"alias":"Scrubby Creek","id":"sal-2026-21217","from":null,"to":null,"src":"wikidata:Q5940728"}
+{"alias":"Seymour","id":"sal-2026-13092","from":null,"to":null,"src":"wikidata:Q53715416"}
+{"alias":"Shanahans","id":"sal-2026-22751","from":null,"to":null,"src":"vicnames:25519"}
+{"alias":"Shebbear","id":"sal-2026-41439","from":null,"to":null,"src":"wikidata:Q2249626"}
+{"alias":"Sheperdsons","id":"sal-2026-20677","from":null,"to":null,"src":"vicnames:25634"}
+{"alias":"Simsons","id":"sal-2026-21622","from":null,"to":null,"src":"wikidata:Q1014561"}
+{"alias":"Simsons","id":"ucl-2021-214016","from":null,"to":null,"src":"wikidata:Q1014561"}
+{"alias":"Sixth Creek","id":"sal-2026-40231","from":null,"to":null,"src":"wikidata:Q5049591"}
+{"alias":"Ski Beach","id":"sal-2026-70117","from":null,"to":null,"src":"wikidata:Q15056452"}
+{"alias":"Ski Beach","id":"ucl-2021-722015","from":null,"to":null,"src":"wikidata:Q15056452"}
+{"alias":"Sloping Hummock","id":"ucl-2021-321094","from":null,"to":null,"src":"wikidata:Q4997488"}
+{"alias":"Snowy Creek","id":"sal-2026-21715","from":null,"to":null,"src":"vicnames:16701"}
+{"alias":"Sokel","id":"sal-2026-22750","from":null,"to":null,"src":"vicnames:25957"}
+{"alias":"South Canary Island","id":"sal-2026-20463","from":null,"to":null,"src":"vicnames:1429"}
+{"alias":"South Coree","id":"sal-2026-12392","from":null,"to":null,"src":"wikidata:Q30881507"}
+{"alias":"South Hoxton Park","id":"sal-2026-12627","from":null,"to":null,"src":"wikidata:Q6842008"}
+{"alias":"South Kerang","id":"sal-2026-22572","from":null,"to":null,"src":"vicnames:4068"}
+{"alias":"South Wagga","id":"sal-2026-14112","from":null,"to":null,"src":"wikidata:Q107307590"}
+{"alias":"South Wandin","id":"sal-2026-22285","from":null,"to":null,"src":"wikidata:Q7515664"}
+{"alias":"South Wonga Park","id":"ucl-2021-222103","from":null,"to":null,"src":"wikidata:Q31202575"}
+{"alias":"Speedkills","id":"sal-2026-22322","from":null,"to":null,"src":"vicnames:103718"}
+{"alias":"Spring Creek","id":"sal-2026-21096","from":null,"to":null,"src":"wikidata:Q28942258"}
+{"alias":"Spring Hill","id":"sal-2026-41093","from":null,"to":null,"src":"wikidata:Q7131485"}
+{"alias":"St James","id":"sal-2026-51402","from":null,"to":null,"src":"wikidata:Q7593480"}
+{"alias":"Stephens Island","id":"sal-2026-32894","from":null,"to":null,"src":"wikidata:Q85811753"}
+{"alias":"Strachan","id":"sal-2026-21087","from":null,"to":null,"src":"vicnames:7448"}
+{"alias":"Stuart","id":"ucl-2021-712001","from":null,"to":null,"src":"wikidata:Q17872"}
+{"alias":"Suburb & Rural Area Names & Boundaries - City Of Ballarat","id":"sal-2026-20113","from":null,"to":null,"src":"vicnames:51419"}
+{"alias":"Suburb & Rural Area Names & Boundaries - City Of Casey","id":"sal-2026-20583","from":null,"to":null,"src":"vicnames:51423"}
+{"alias":"Sue Island","id":"ucl-2021-322133","from":null,"to":null,"src":"wikidata:Q2363385"}
+{"alias":"Sunny Cliffs","id":"sal-2026-22151","from":null,"to":null,"src":"vicnames:7506"}
+{"alias":"Talla-wo-la-dah","id":"sal-2026-13867","from":null,"to":null,"src":"wikidata:Q14210737"}
+{"alias":"Tamarama Beach","id":"sal-2026-13767","from":null,"to":null,"src":"wikidata:Q2916328"}
+{"alias":"Tarrango","id":"sal-2026-22757","from":null,"to":null,"src":"vicnames:11551"}
+{"alias":"Tea Tree","id":"sal-2026-70255","from":null,"to":null,"src":"wikidata:Q18019"}
+{"alias":"Tein Tsin","id":"sal-2026-50343","from":null,"to":null,"src":"wikidata:Q3695229"}
+{"alias":"Ten Mile Creek","id":"sal-2026-11931","from":null,"to":null,"src":"wikidata:Q14218357"}
+{"alias":"Ten Mile Creek","id":"ucl-2021-115082","from":null,"to":null,"src":"wikidata:Q14218357"}
+{"alias":"Territory of Christmas Island","id":"sal-2026-90001","from":null,"to":null,"src":"wikidata:Q31063"}
+{"alias":"Territory of Norfolk Island","id":"sal-2026-90004","from":null,"to":null,"src":"wikidata:Q31057"}
+{"alias":"Thangkaali","id":"sal-2026-40345","from":null,"to":null,"src":"wikidata:Q24090097"}
+{"alias":"The Alice","id":"ucl-2021-712001","from":null,"to":null,"src":"wikidata:Q17872"}
+{"alias":"The Bourne","id":"sal-2026-60048","from":null,"to":null,"src":"wikidata:Q4918077"}
+{"alias":"The Corners","id":"sal-2026-60123","from":null,"to":null,"src":"wikidata:Q14935610"}
+{"alias":"The Don","id":"sal-2026-60162","from":null,"to":null,"src":"wikidata:Q5292120"}
+{"alias":"The Finger Boards","id":"sal-2026-20915","from":null,"to":null,"src":"vicnames:27441"}
+{"alias":"The Germans","id":"sal-2026-11931","from":null,"to":null,"src":"wikidata:Q14218357"}
+{"alias":"The Germans","id":"ucl-2021-115082","from":null,"to":null,"src":"wikidata:Q14218357"}
+{"alias":"The Pines","id":"sal-2026-20950","from":null,"to":null,"src":"wikidata:Q5492269"}
+{"alias":"The Town That Saved Queensland","id":"sal-2026-31281","from":null,"to":null,"src":"wikidata:Q1558442"}
+{"alias":"The Town That Saved Queensland","id":"ucl-2021-313006","from":null,"to":null,"src":"wikidata:Q1558442"}
+{"alias":"Thougla","id":"sal-2026-22517","from":null,"to":null,"src":"vicnames:27736"}
+{"alias":"Thredbo Alpine Village","id":"sal-2026-13879","from":null,"to":null,"src":"wikidata:Q1013176"}
+{"alias":"Thredbo Alpine Village","id":"ucl-2021-122131","from":null,"to":null,"src":"wikidata:Q1013176"}
+{"alias":"Thredbo village","id":"sal-2026-13879","from":null,"to":null,"src":"wikidata:Q1013176"}
+{"alias":"Thredbo village","id":"ucl-2021-122131","from":null,"to":null,"src":"wikidata:Q1013176"}
+{"alias":"Thurk","id":"sal-2026-40696","from":null,"to":null,"src":"wikidata:Q1609730"}
+{"alias":"Tilba Tilba","id":"sal-2026-10881","from":null,"to":null,"src":"wikidata:Q3528414"}
+{"alias":"Tipperary","id":"sal-2026-70258","from":null,"to":null,"src":"wikidata:Q7808913"}
+{"alias":"Titybong","id":"sal-2026-22528","from":null,"to":null,"src":"wikidata:Q14935300"}
+{"alias":"Tiwi Island","id":"sal-2026-70262","from":null,"to":null,"src":"wikidata:Q1323908"}
+{"alias":"Tjilla","id":"sal-2026-70054","from":null,"to":null,"src":"wikidata:Q31207111"}
+{"alias":"Tongala South","id":"sal-2026-21420","from":null,"to":null,"src":"wikidata:Q28650475"}
+{"alias":"Tonimbuc","id":"sal-2026-22535","from":null,"to":null,"src":"wikidata:Q914281"}
+{"alias":"Torington","id":"sal-2026-13948","from":null,"to":null,"src":"wikidata:Q7827135"}
+{"alias":"Torquay","id":"ucl-2021-612002","from":null,"to":null,"src":"wikidata:Q705705"}
+{"alias":"Town of Barry","id":"sal-2026-10219","from":null,"to":null,"src":"wikidata:Q4863945"}
+{"alias":"Town of Batchelor","id":"sal-2026-70024","from":null,"to":null,"src":"wikidata:Q17918"}
+{"alias":"Town of Batchelor","id":"ucl-2021-722010","from":null,"to":null,"src":"wikidata:Q17918"}
+{"alias":"Town of Borroloola","id":"sal-2026-70036","from":null,"to":null,"src":"wikidata:Q17925"}
+{"alias":"Town of Borroloola","id":"ucl-2021-721003","from":null,"to":null,"src":"wikidata:Q17925"}
+{"alias":"Town of Daly","id":"sal-2026-70070","from":null,"to":null,"src":"wikidata:Q17932"}
+{"alias":"Town of Daly","id":"ucl-2021-722024","from":null,"to":null,"src":"wikidata:Q17932"}
+{"alias":"Town of South Wagga Wagga","id":"sal-2026-14112","from":null,"to":null,"src":"wikidata:Q107307590"}
+{"alias":"Town of Wagga Wagga","id":"sal-2026-14112","from":null,"to":null,"src":"wikidata:Q107307590"}
+{"alias":"Trawallo","id":"sal-2026-22116","from":null,"to":null,"src":"vicnames:7976"}
+{"alias":"Trayning .W.A.","id":"sal-2026-51466","from":null,"to":null,"src":"wikidata:Q3998047"}
+{"alias":"Trewala","id":"sal-2026-22116","from":null,"to":null,"src":"vicnames:7976"}
+{"alias":"Truwana / Cape Barren Island","id":"sal-2026-60095","from":null,"to":null,"src":"wikidata:Q1034271"}
+{"alias":"Tubberrubberbil","id":"sal-2026-20073","from":null,"to":null,"src":"wikidata:Q14935059"}
+{"alias":"Tubberrubberbil","id":"ucl-2021-222002","from":null,"to":null,"src":"wikidata:Q14935059"}
+{"alias":"Turkey Creek","id":"sal-2026-51533","from":null,"to":null,"src":"wikidata:Q7969653"}
+{"alias":"Turkey Creek","id":"ucl-2021-522064","from":null,"to":null,"src":"wikidata:Q7969653"}
+{"alias":"Turtle-backed Island","id":"sal-2026-31380","from":null,"to":null,"src":"wikidata:Q1311571"}
+{"alias":"Turtle-backed Island","id":"ucl-2021-322059","from":null,"to":null,"src":"wikidata:Q1311571"}
+{"alias":"Tyuretye","id":"ucl-2021-712001","from":null,"to":null,"src":"wikidata:Q17872"}
+{"alias":"Ulana","id":"sal-2026-70278","from":null,"to":null,"src":"wikidata:Q29600833"}
+{"alias":"Umbulgara","id":"sal-2026-51182","from":null,"to":null,"src":"wikidata:Q7095336"}
+{"alias":"Umdidu","id":"sal-2026-70131","from":null,"to":null,"src":"wikidata:Q17966"}
+{"alias":"Umdidu","id":"ucl-2021-721008","from":null,"to":null,"src":"wikidata:Q17966"}
+{"alias":"Umdudu","id":"sal-2026-70131","from":null,"to":null,"src":"wikidata:Q17966"}
+{"alias":"Umdudu","id":"ucl-2021-721008","from":null,"to":null,"src":"wikidata:Q17966"}
+{"alias":"Umina","id":"sal-2026-14036","from":null,"to":null,"src":"wikidata:Q7881577"}
+{"alias":"Umpity Doo","id":"sal-2026-70131","from":null,"to":null,"src":"wikidata:Q17966"}
+{"alias":"Umpity Doo","id":"ucl-2021-721008","from":null,"to":null,"src":"wikidata:Q17966"}
+{"alias":"Unrungkoolpum","id":"sal-2026-70235","from":null,"to":null,"src":"wikidata:Q2175585"}
+{"alias":"Uper Capel","id":"sal-2026-50768","from":null,"to":null,"src":"wikidata:Q3197432"}
+{"alias":"Upper Buckland","id":"sal-2026-20369","from":null,"to":null,"src":"vicnames:11755"}
+{"alias":"Upper Buckland Junction","id":"sal-2026-20369","from":null,"to":null,"src":"vicnames:11755"}
+{"alias":"Upper Flinns Creek","id":"sal-2026-20936","from":null,"to":null,"src":"vicnames:15727"}
+{"alias":"Upper Sandy Creek","id":"sal-2026-22239","from":null,"to":null,"src":"vicnames:25181"}
+{"alias":"Upper Thougla","id":"sal-2026-22517","from":null,"to":null,"src":"vicnames:27742"}
+{"alias":"Upper Thougla Creek","id":"sal-2026-22517","from":null,"to":null,"src":"vicnames:27742"}
+{"alias":"Upper Thowgla","id":"sal-2026-22517","from":null,"to":null,"src":"vicnames:27742"}
+{"alias":"Upper Towong","id":"sal-2026-22568","from":null,"to":null,"src":"wikidata:Q33381496"}
+{"alias":"Upper Yannathan","id":"sal-2026-20518","from":null,"to":null,"src":"vicnames:30111","aboriginal_origin":true}
+{"alias":"Uranda","id":"sal-2026-70278","from":null,"to":null,"src":"wikidata:Q29600833"}
+{"alias":"Utju","id":"sal-2026-70017","from":null,"to":null,"src":"wikidata:Q7625203"}
+{"alias":"Utju","id":"ucl-2021-722007","from":null,"to":null,"src":"wikidata:Q7625203"}
+{"alias":"Van Diemen's Land","id":"ucl-2021-703001","from":null,"to":null,"src":"wikidata:Q11568"}
+{"alias":"View Bank","id":"sal-2026-22637","from":null,"to":null,"src":"vicnames:103149"}
+{"alias":"Village of Brocklehurst","id":"sal-2026-10582","from":null,"to":null,"src":"wikidata:Q21914680"}
+{"alias":"Wadjemup","id":"sal-2026-51314","from":null,"to":null,"src":"wikidata:Q585317"}
+{"alias":"Wadjemup","id":"ucl-2021-522057","from":null,"to":null,"src":"wikidata:Q585317"}
+{"alias":"Wagga","id":"ucl-2021-112019","from":null,"to":null,"src":"wikidata:Q459600"}
+{"alias":"Wagon Flat","id":"sal-2026-20235","from":null,"to":null,"src":"vicnames:8182"}
+{"alias":"Waigeerup","id":"sal-2026-51499","from":null,"to":null,"src":"wikidata:Q7959521"}
+{"alias":"Waigerup","id":"sal-2026-51499","from":null,"to":null,"src":"wikidata:Q7959521"}
+{"alias":"Walangkura","id":"sal-2026-70147","from":null,"to":null,"src":"wikidata:Q17981"}
+{"alias":"Walangkura","id":"ucl-2021-722035","from":null,"to":null,"src":"wikidata:Q17981"}
+{"alias":"Walangura","id":"sal-2026-70147","from":null,"to":null,"src":"wikidata:Q17981"}
+{"alias":"Walangura","id":"ucl-2021-722035","from":null,"to":null,"src":"wikidata:Q17981"}
+{"alias":"Walkerville North","id":"sal-2026-22658","from":null,"to":null,"src":"vicnames:28681"}
+{"alias":"Wallace Rock Hole","id":"sal-2026-70278","from":null,"to":null,"src":"wikidata:Q29600833"}
+{"alias":"Wallan Wallan","id":"sal-2026-22665","from":null,"to":null,"src":"wikidata:Q2400081"}
+{"alias":"Wallan Wallan","id":"ucl-2021-213015","from":null,"to":null,"src":"wikidata:Q2400081"}
+{"alias":"Wallan Wallan East","id":"sal-2026-22665","from":null,"to":null,"src":"vicnames:28728","aboriginal_origin":true}
+{"alias":"Wallanippie","id":"sal-2026-41347","from":null,"to":null,"src":"wikidata:Q922230"}
+{"alias":"Wallanippie","id":"ucl-2021-422047","from":null,"to":null,"src":"wikidata:Q922230"}
+{"alias":"Walungurru","id":"sal-2026-70147","from":null,"to":null,"src":"wikidata:Q17981"}
+{"alias":"Walungurru","id":"ucl-2021-722035","from":null,"to":null,"src":"wikidata:Q17981"}
+{"alias":"Wanarn","id":"sal-2026-51516","from":null,"to":null,"src":"wikidata:Q7967065"}
+{"alias":"Wannan","id":"sal-2026-51516","from":null,"to":null,"src":"wikidata:Q7967065"}
+{"alias":"Warakurna Community","id":"sal-2026-51528","from":null,"to":null,"src":"wikidata:Q7968786"}
+{"alias":"Warakurna Community","id":"ucl-2021-522063","from":null,"to":null,"src":"wikidata:Q7968786"}
+{"alias":"Waralk-warrabin","id":"sal-2026-21562","from":null,"to":null,"src":"wikidata:Q6710291"}
+{"alias":"Warambeen","id":"sal-2026-22276","from":null,"to":null,"src":"vicnames:8347"}
+{"alias":"Waratah","id":"sal-2026-32078","from":null,"to":null,"src":"wikidata:Q47036860"}
+{"alias":"Wardell East","id":"sal-2026-11373","from":null,"to":null,"src":"wikidata:Q3566275"}
+{"alias":"Warmun","id":"sal-2026-51533","from":null,"to":null,"src":"wikidata:Q7969653"}
+{"alias":"Warmun","id":"ucl-2021-522064","from":null,"to":null,"src":"wikidata:Q7969653"}
+{"alias":"Warraber","id":"ucl-2021-322133","from":null,"to":null,"src":"wikidata:Q2363385"}
+{"alias":"Warrabri","id":"sal-2026-70004","from":null,"to":null,"src":"wikidata:Q68321125"}
+{"alias":"Warrabri","id":"ucl-2021-722002","from":null,"to":null,"src":"wikidata:Q68321125"}
+{"alias":"Warrane","id":"ucl-2021-101001","from":null,"to":null,"src":"wikidata:Q3130"}
+{"alias":"Warraquil","id":"sal-2026-21923","from":null,"to":null,"src":"wikidata:Q6999019"}
+{"alias":"Wart Alparayetye","id":"sal-2026-70006","from":null,"to":null,"src":"wikidata:Q17904"}
+{"alias":"Wart Alparayetye","id":"ucl-2021-722003","from":null,"to":null,"src":"wikidata:Q17904"}
+{"alias":"Warumpi","id":"sal-2026-70218","from":null,"to":null,"src":"wikidata:Q18003"}
+{"alias":"Warumpi","id":"ucl-2021-722027","from":null,"to":null,"src":"wikidata:Q18003"}
+{"alias":"Wattleglen","id":"sal-2026-22731","from":null,"to":null,"src":"wikidata:Q7974976"}
+{"alias":"Wave Hill","id":"sal-2026-70140","from":null,"to":null,"src":"wikidata:Q17974"}
+{"alias":"Wedge Island","id":"sal-2026-51553","from":null,"to":null,"src":"wikidata:Q122871566"}
+{"alias":"Wee War","id":"sal-2026-14240","from":null,"to":null,"src":"wikidata:Q990497"}
+{"alias":"Wee War","id":"ucl-2021-115154","from":null,"to":null,"src":"wikidata:Q990497"}
+{"alias":"Weetangara","id":"sal-2026-80133","from":null,"to":null,"src":"wikidata:Q940551"}
+{"alias":"Weetangerra","id":"sal-2026-80133","from":null,"to":null,"src":"wikidata:Q940551"}
+{"alias":"West Brunswick","id":"sal-2026-20364","from":null,"to":null,"src":"wikidata:Q24533"}
+{"alias":"West Dale","id":"sal-2026-51587","from":null,"to":null,"src":"wikidata:Q7984922"}
+{"alias":"West Guildford","id":"sal-2026-50078","from":null,"to":null,"src":"wikidata:Q2887395"}
+{"alias":"West Jimboomba","id":"ucl-2021-314009","from":null,"to":null,"src":"wikidata:Q30514227"}
+{"alias":"West Jindivick","id":"sal-2026-21272","from":null,"to":null,"src":"vicnames:18185","aboriginal_origin":true}
+{"alias":"West Keeling Island","id":"sal-2026-90005","from":null,"to":null,"src":"wikidata:Q48675"}
+{"alias":"West Pennant","id":"sal-2026-14278","from":null,"to":null,"src":"wikidata:Q7986189"}
+{"alias":"Wetenngerr","id":"sal-2026-70296","from":null,"to":null,"src":"wikidata:Q30432517"}
+{"alias":"Wetenngerr","id":"ucl-2021-722038","from":null,"to":null,"src":"wikidata:Q30432517"}
+{"alias":"Whiskey Creek","id":"sal-2026-20794","from":null,"to":null,"src":"vicnames:24522"}
+{"alias":"White Cliffs","id":"sal-2026-21657","from":null,"to":null,"src":"wikidata:Q6817975"}
+{"alias":"White Cliffs","id":"ucl-2021-215054","from":null,"to":null,"src":"wikidata:Q6817975"}
+{"alias":"Whyalla CBD","id":"sal-2026-41587","from":null,"to":null,"src":"wikidata:Q60452283"}
+{"alias":"Whyalla central business district","id":"sal-2026-41587","from":null,"to":null,"src":"wikidata:Q60452283"}
+{"alias":"Wilkes Creek","id":"sal-2026-21624","from":null,"to":null,"src":"vicnames:29475"}
+{"alias":"Willowra Station","id":"sal-2026-70286","from":null,"to":null,"src":"wikidata:Q28219730"}
+{"alias":"Willowra Station","id":"ucl-2021-722037","from":null,"to":null,"src":"wikidata:Q28219730"}
+{"alias":"Wilson's Prom","id":"sal-2026-22804","from":null,"to":null,"src":"wikidata:Q1936166"}
+{"alias":"Wilsons Promonotory","id":"sal-2026-22804","from":null,"to":null,"src":"wikidata:Q1936166"}
+{"alias":"Wingellina","id":"sal-2026-50674","from":null,"to":null,"src":"wikidata:Q7579134"}
+{"alias":"Wirliyatjarrayi","id":"sal-2026-70286","from":null,"to":null,"src":"wikidata:Q28219730"}
+{"alias":"Wirliyatjarrayi","id":"ucl-2021-722037","from":null,"to":null,"src":"wikidata:Q28219730"}
+{"alias":"Wirrimanu","id":"ucl-2021-522001","from":null,"to":null,"src":"wikidata:Q804942"}
+{"alias":"Wirruwana","id":"sal-2026-50414","from":null,"to":null,"src":"wikidata:Q1227891"}
+{"alias":"Wobbomerijee","id":"sal-2026-30022","from":null,"to":null,"src":"wikidata:Q4712258"}
+{"alias":"Wolwolling","id":"sal-2026-50635","from":null,"to":null,"src":"wikidata:Q21890049"}
+{"alias":"Wombah","id":"sal-2026-14444","from":null,"to":null,"src":"wikidata:Q8034003"}
+{"alias":"Wombah","id":"ucl-2021-121125","from":null,"to":null,"src":"wikidata:Q8034003"}
+{"alias":"Wombee","id":"sal-2026-10299","from":null,"to":null,"src":"wikidata:Q30845308"}
+{"alias":"Wonga","id":"sal-2026-20073","from":null,"to":null,"src":"wikidata:Q14935059"}
+{"alias":"Wonga","id":"sal-2026-33124","from":null,"to":null,"src":"wikidata:Q8032044"}
+{"alias":"Wonga","id":"ucl-2021-222002","from":null,"to":null,"src":"wikidata:Q14935059"}
+{"alias":"Wonga","id":"ucl-2021-321111","from":null,"to":null,"src":"wikidata:Q8032044"}
+{"alias":"Wonga Lower","id":"sal-2026-31699","from":null,"to":null,"src":"wikidata:Q30622494"}
+{"alias":"Wongong","id":"sal-2026-51652","from":null,"to":null,"src":"wikidata:Q8039256"}
+{"alias":"Woodburn Creek","id":"sal-2026-21660","from":null,"to":null,"src":"vicnames:8810"}
+{"alias":"Woodgate Beach","id":"sal-2026-33135","from":null,"to":null,"src":"wikidata:Q8032680"}
+{"alias":"Woodgate Beach","id":"ucl-2021-315105","from":null,"to":null,"src":"wikidata:Q8032680"}
+{"alias":"Woodlupine","id":"sal-2026-51271","from":null,"to":1911,"src":"wikidata:Q7270795"}
+{"alias":"Woodlupine","id":"sal-2026-51271","from":null,"to":null,"src":"wikidata:Q7270795"}
+{"alias":"Woohlpooel","id":"sal-2026-21033","from":null,"to":null,"src":"vicnames:8824"}
+{"alias":"Woollahra NSW","id":"sal-2026-14434","from":null,"to":null,"src":"wikidata:Q2918297"}
+{"alias":"Woomera","id":"sal-2026-41656","from":null,"to":null,"src":"wikidata:Q11068811"}
+{"alias":"Woomera","id":"ucl-2021-422061","from":null,"to":null,"src":"wikidata:Q11068811"}
+{"alias":"Woorack","id":"sal-2026-21943","from":null,"to":null,"src":"vicnames:8853"}
+{"alias":"Woorack West","id":"sal-2026-21943","from":null,"to":null,"src":"vicnames:8856"}
+{"alias":"Wooreen","id":"sal-2026-21130","from":null,"to":null,"src":"vicnames:29895"}
+{"alias":"Woroonden","id":"sal-2026-33162","from":null,"to":null,"src":"wikidata:Q42308581"}
+{"alias":"Wugularr","id":"sal-2026-70293","from":null,"to":null,"src":"wikidata:Q31202438"}
+{"alias":"Wugularr","id":"ucl-2021-721015","from":null,"to":null,"src":"wikidata:Q31202438"}
+{"alias":"Wurkekgera","id":"sal-2026-20572","from":null,"to":null,"src":"wikidata:Q42898333"}
+{"alias":"Wurrurmuayer","id":"sal-2026-20028","from":null,"to":null,"src":"wikidata:Q2648090"}
+{"alias":"Wurrurmuayer","id":"ucl-2021-221001","from":null,"to":null,"src":"wikidata:Q2648090"}
+{"alias":"Wuttunugurr","id":"sal-2026-70296","from":null,"to":null,"src":"wikidata:Q30432517"}
+{"alias":"Wuttunugurr","id":"ucl-2021-722038","from":null,"to":null,"src":"wikidata:Q30432517"}
+{"alias":"Wutunurrgura","id":"sal-2026-70296","from":null,"to":null,"src":"wikidata:Q30432517"}
+{"alias":"Wutunurrgura","id":"ucl-2021-722038","from":null,"to":null,"src":"wikidata:Q30432517"}
+{"alias":"Wuukuurn","id":"sal-2026-20715","from":null,"to":null,"src":"wikidata:Q5223967"}
+{"alias":"Wyyung","id":"sal-2026-22881","from":null,"to":null,"src":"wikidata:Q31440511"}
+{"alias":"Yama","id":"sal-2026-31380","from":null,"to":null,"src":"wikidata:Q1311571"}
+{"alias":"Yama","id":"ucl-2021-322059","from":null,"to":null,"src":"wikidata:Q1311571"}
+{"alias":"Yanera","id":"sal-2026-41307","from":null,"to":null,"src":"wikidata:Q7430678"}
+{"alias":"Yarrowalla South","id":"sal-2026-22923","from":null,"to":null,"src":"vicnames:30208"}
+{"alias":"Yatala","id":"sal-2026-41275","from":null,"to":null,"src":"wikidata:Q7368751"}
+{"alias":"Yengo","id":"sal-2026-14535","from":null,"to":null,"src":"wikidata:Q2535657"}
+{"alias":"Yengo N.P.","id":"sal-2026-14535","from":null,"to":null,"src":"wikidata:Q2535657"}
+{"alias":"Yilka","id":"sal-2026-50342","from":null,"to":null,"src":"wikidata:Q5174266"}
+{"alias":"Yin Borun","id":"sal-2026-20205","from":null,"to":null,"src":"vicnames:30291","aboriginal_origin":true}
+{"alias":"Young Wallsend","id":"sal-2026-11389","from":null,"to":null,"src":"wikidata:Q5337932"}
+{"alias":"Youngs","id":"sal-2026-51696","from":null,"to":null,"src":"wikidata:Q21881419"}
+{"alias":"YSCB","id":"sal-2026-80031","from":null,"to":null,"src":"wikidata:Q14300"}
+{"alias":"Yuruga","id":"sal-2026-50049","from":null,"to":null,"src":"wikidata:Q4840978"}

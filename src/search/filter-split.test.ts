@@ -267,3 +267,27 @@ describe("parsePublicationIds — the API trust boundary (#398 P2)", () => {
     expect(parsePublicationIds(Array.from({ length: 20 }, (_, i) => String(i + 1)))).toEqual({ ids: expect.any(Array) });
   });
 });
+
+// --- entity-hubs P2b: the picked-place params (#991, Scope 2) ----------------
+
+describe("includeUnplaced with a picked place (entity-hubs P2b; the place params' own checks: place-tier.test.ts)", () => {
+  it("includeUnplaced keeps its own rule with place set: it still needs state", () => {
+    expect(qualifierError({ includeUnplaced: true, place: { ids: new Set(["x"]), includeUnlinked: true, passes: () => true } }))
+      .toMatch(/includeUnplaced.*state/);
+  });
+});
+
+describe("passesPostFilter — the place filter (entity-hubs P2b)", () => {
+  const place = (ids: string[], includeUnlinked = false): NonNullable<SearchFilters["place"]> => {
+    const links: Record<string, string[]> = { "in-ring": ["sal-1"], "out-ring": ["sal-9"], unlinked: [] };
+    return { ids: new Set(ids), includeUnlinked, passes: (id) => (links[id]!.length ? links[id]!.some((p) => ids.includes(p)) : includeUnlinked) };
+  };
+  it.each([
+    ["in-ring", false, true], ["out-ring", false, false], ["unlinked", false, false],
+    ["in-ring", true, true], ["out-ring", true, false], ["unlinked", true, true],
+  ] as const)("%s × includeUnlinked=%s → %s", (id, unlinked, want) => {
+    const f: SearchFilters = { place: place(["sal-1"], unlinked) };
+    expect(passesPostFilter(rec({ id }), f)).toBe(want);
+    expect(firstFailingFilter(rec({ id }), f)).toBe(want ? null : "place");
+  });
+});

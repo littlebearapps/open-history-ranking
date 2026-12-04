@@ -1,0 +1,11 @@
+SELECT ?item ?label ?asgs ?vic ?alias ?official ?start ?end WHERE {
+  ?item wdt:P10112 ?asgs .
+  FILTER(STRSTARTS(?asgs, "SAL") || STRSTARTS(?asgs, "UCL"))
+  OPTIONAL { ?item rdfs:label ?label FILTER(LANG(?label) = "en") }
+  OPTIONAL { ?item wdt:P3472 ?vic }
+  { ?item skos:altLabel ?alias FILTER(LANG(?alias) = "en" && !CONTAINS(?alias, ",")) }
+  UNION
+  { ?item p:P1448 ?st . ?st ps:P1448 ?official . OPTIONAL { ?st pq:P580 ?start } OPTIONAL { ?st pq:P582 ?end } }
+  UNION
+  { ?item wdt:P3472 ?vicOnly }
+}

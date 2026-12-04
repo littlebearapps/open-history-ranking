@@ -117,6 +117,7 @@ export function firstFailingFilter(record: PostFilterRecord, hard: SearchFilters
   // source-provenance P9 — in one of the agency's series (no DB read), else named by the agency itself.
   const pa = hard.provAgency;
   if (pa && !(record.prov_series && pa.series.has(record.prov_series)) && !pa.direct(record.id)) return "provAgency";
+  if (hard.place && !hard.place.passes(record.id)) return "place"; // entity-hubs P2b — the record's about links
 
   return null;
 }
