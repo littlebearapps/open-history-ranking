@@ -119,6 +119,7 @@ export function buildPaginationInfo(
   return {
     cursor: hasNext ? encodeCursor({ offset: offset + pageSize, queryHash, seed, list }) : undefined,
     prevCursor: hasPrev ? encodeCursor({ offset: Math.max(0, offset - pageSize), queryHash, seed, list }) : undefined,
+    pageCursor: encodeCursor({ offset, queryHash, seed, list }),
     page,
     pageSize,
     totalResults,

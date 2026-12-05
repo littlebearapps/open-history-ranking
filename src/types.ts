@@ -99,6 +99,8 @@ export interface ThinRecord {
    *  the km past the place's edge. */
   placeTier?: "in" | "mostly" | "nearby" | "wider" | null;
   distanceKm?: number;
+  /** entity-hubs D44 — on a picked-place search: at or above the relevance floor the tier sort applies. */
+  placeOnTopic?: boolean;
 }
 
 /** source-provenance P5 item 4 — one PROV agency on a record; `records_url` is null when the VA has no registry row. */

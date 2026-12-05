@@ -266,6 +266,8 @@ export interface SearchExecution {
 
 export interface HybridSearchResult {
   records: ThinRecord[];
+  /** entity-hubs D44 — on a picked-place search only: the post-filtered pool's tier counts (the log's `placeTiers`). */
+  placeTiers?: Record<"in" | "mostly" | "nearby" | "wider" | "none", number>;
   /**
    * Kept for compatibility (pagination + MCP consumers). It has ALWAYS been the size of the
    * post-filtered candidate pool (or the entity-group count when `group=true`) — see #260.
@@ -368,6 +370,8 @@ export interface FacetBucket {
 export interface PaginationInfo {
   cursor?: string;
   prevCursor?: string;
+  /** #1495 — this page's own cursor, so a client that shows fewer cards (MCP's size cap) can re-mint offset + kept. */
+  pageCursor?: string;
   page: number;
   pageSize: number;
   totalResults: number;

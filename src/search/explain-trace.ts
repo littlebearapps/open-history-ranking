@@ -13,7 +13,7 @@
 import type { BoostDetail, FusedResult, RankedList } from "./types.js";
 
 /** place-tier.ts's `TierInfo`, structurally (this file is in the public export; place-tier.ts joins it in slice C). */
-type TierInfo = { tier: "in" | "mostly" | "nearby" | "wider" | null; distanceKm?: number };
+type TierInfo = { tier: "in" | "mostly" | "nearby" | "wider" | null; distanceKm?: number; onTopic?: boolean };
 
 export const MAX_EXPLAIN_IDS = 5;
 
@@ -46,6 +46,8 @@ export interface ExplainTraceEntry {
   /** entity-hubs P2b — on a picked-place search only: the record's tier (null = none) and, for `nearby`, km past the edge. */
   placeTier?: TierInfo["tier"];
   distanceKm?: number;
+  /** entity-hubs D44 — at or above the picked-place relevance floor (absent for an id outside the pool). */
+  placeOnTopic?: boolean;
   lostAt: ExplainLossStage;
 }
 
@@ -127,6 +129,7 @@ export function buildExplainTrace(i: ExplainTraceInput): Record<string, ExplainT
     if (tier) {
       entry.placeTier = tier.tier;
       if (tier.distanceKm !== undefined) entry.distanceKm = Math.round(tier.distanceKm * 10) / 10;
+      if (tier.onTopic !== undefined) entry.placeOnTopic = tier.onTopic;
     }
     if (fusedEntry === undefined) {
       const cos = i.cosineOf?.(id);
