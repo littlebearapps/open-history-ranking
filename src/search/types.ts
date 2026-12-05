@@ -27,6 +27,8 @@ export interface SearchFilters {
   institution?: string[];
   /** #398 P2 — Trove newspaper title ids (`publication_id`, D1); exact, and a row with no title id fails it (D3). */
   publication?: string[];
+  /** #1499 — `true` keeps only Trove articles flagged illustrated (`search_records.illustrated = 1`); false = no filter. */
+  illustrated?: boolean;
   /**
    * source-provenance P10 — one creator (`record_creators.name_norm`), explicit only. `ids` is its member set, resolved
    * once by `executeSearch`: the post-filter's twin of the FTS WHERE's `record_creators` subquery.

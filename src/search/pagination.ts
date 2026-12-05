@@ -65,6 +65,8 @@ export function computeQueryHash(params: {
   /** Funnel Phase 2 — pass `true` or undefined (never false) so an unqualified search keeps its hash. */
   includeUnplaced?: boolean;
   includeUndated?: boolean;
+  /** #1499 — `true` or absent ⇒ today's hash. */
+  illustrated?: boolean;
   /** entity-hubs P2b (Codex C4) — set only with `place`: the pick, its qualifiers and every generation that can reorder
    *  the list (backbone, link build, title file, ranking). Absent ⇒ today's hash. */
   place?: string;

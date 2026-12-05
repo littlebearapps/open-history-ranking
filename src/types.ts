@@ -75,6 +75,8 @@ export interface ThinRecord {
   last_verified_at: number | null;
   /** #398 — a Trove article's newspaper title id (migration 053); NULL on every other row. */
   trove_publication_id?: string | null;
+  /** #1499 — a Trove article's illustrated flag, 1/0 (migration 096); NULL when unknown and on every other row. */
+  illustrated?: number | null;
   /** #380 — a PROV item's/image's series ("VPRS24", migration 048); NULL on every other row. */
   prov_series?: string | null;
   /** Soft-delete (migration 028): set by a reaper / scope removal; search drops the row (#546). */
@@ -273,6 +275,8 @@ export interface SourceStatus {
   runs_failed_window: string | null;
   cb_state: "closed" | "open" | "half-open";
   cb_cooldown_until: string | null;
+  // Migration 095 (#1507). Soft-deleted rows, written daily by the progress snapshot; NULL = not yet measured.
+  deleted_count?: number | null;
   cb_cooldown_hours: number | null;
   // Migration 056 (scheduled-work efficiency P1). Start of the last COMPLETED modified-since cycle
   // (trove only); NULL until a stamped cycle completes, and again after a full-scan completion.

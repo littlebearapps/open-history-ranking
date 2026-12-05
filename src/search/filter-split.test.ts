@@ -180,6 +180,14 @@ describe("passesPostFilter — explicit format/years enforced with no mode gate 
     expect(passesPostFilter(rec({ trove_publication_id: null }), {})).toBe(true);
   });
 
+  it("illustrated (#1499): true keeps only illustrated=1 rows (NULL and 0 fail); false/absent filters nothing", () => {
+    expect(passesPostFilter(rec({ illustrated: 1 }), { illustrated: true })).toBe(true);
+    expect(firstFailingFilter(rec({ illustrated: 0 }), { illustrated: true })).toBe("illustrated");
+    expect(firstFailingFilter(rec({ illustrated: null }), { illustrated: true })).toBe("illustrated");
+    expect(firstFailingFilter(rec(), { illustrated: true })).toBe("illustrated"); // column absent (non-Trove row)
+    expect(passesPostFilter(rec({ illustrated: 0 }), { illustrated: false })).toBe(true);
+  });
+
   it("no hard filters → every record passes", () => {
     expect(passesPostFilter(rec({ year: null, unified_format: null, lat: null, lon: null }), {})).toBe(true);
   });
