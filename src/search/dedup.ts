@@ -69,8 +69,13 @@ interface GroupBucket {
  * have compatible years (within ±5 or null), and come from
  * different sources. Within each group, the highest-ranked record
  * (earliest in input) becomes the primary.
+ *
+ * trove-prov-twins P2 (#1524, D1/D2, Codex C3): `twins` are `same_item_as` links (record id, twin id). A link whose
+ * two records are both in `records` merges their buckets whatever the titles; the group keeps its best-ranked
+ * member's position, and its primary is its best-ranked member with an image. A link with an end outside `records`
+ * is ignored, and no links means today's grouping exactly.
  */
-export function groupByEntity(records: ThinRecord[]): GroupedResult[] {
+export function groupByEntity(records: ThinRecord[], twins?: ReadonlyArray<readonly [string, string]>): GroupedResult[] {
   const groupMap = new Map<string, GroupBucket[]>();
 
   for (let i = 0; i < records.length; i++) {
@@ -108,14 +113,18 @@ export function groupByEntity(records: ThinRecord[]): GroupedResult[] {
     }
   }
 
+  const twinned = twins?.length ? foldTwins(groupMap, twins) : undefined;
+
   // Convert buckets to GroupedResult[], preserving rank order
   const results: Array<{ group: GroupedResult; minIndex: number }> = [];
 
   for (const buckets of groupMap.values()) {
     for (const bucket of buckets) {
+      if (bucket.records.length === 0) continue; // merged into a twin's bucket
       const sorted = bucket.records.sort((a, b) => a.originalIndex - b.originalIndex);
-      const primary = sorted[0].record;
-      const variants: RecordVariant[] = sorted.slice(1).map((entry) => ({
+      const lead = twinned?.has(bucket) ? Math.max(0, sorted.findIndex((e) => e.record.has_image === 1)) : 0;
+      const primary = sorted[lead].record;
+      const variants: RecordVariant[] = sorted.filter((_, k) => k !== lead).map((entry) => ({
         id: entry.record.id,
         source: entry.record.source,
         url: entry.record.url,
@@ -135,4 +144,24 @@ export function groupByEntity(records: ThinRecord[]): GroupedResult[] {
   results.sort((a, b) => a.minIndex - b.minIndex);
 
   return results.map((r) => r.group);
+}
+
+/** Merge the buckets each in-pool twin link joins (members kept); returns the buckets holding a twin pair. */
+function foldTwins(groupMap: Map<string, GroupBucket[]>, twins: ReadonlyArray<readonly [string, string]>): Set<GroupBucket> {
+  const bucketOf = new Map<string, GroupBucket>();
+  for (const buckets of groupMap.values()) for (const b of buckets) for (const e of b.records) bucketOf.set(e.record.id, b);
+  const twinned = new Set<GroupBucket>();
+  for (const [a, b] of twins) {
+    const into = bucketOf.get(a);
+    const from = bucketOf.get(b);
+    if (!into || !from) continue;
+    if (into !== from) {
+      into.records.push(...from.records);
+      for (const e of from.records) bucketOf.set(e.record.id, into);
+      from.records = [];
+      twinned.delete(from);
+    }
+    twinned.add(into);
+  }
+  return twinned;
 }
