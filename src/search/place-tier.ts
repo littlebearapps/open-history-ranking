@@ -75,7 +75,7 @@ export function parsePlaceRequest(get: (name: string) => unknown): { values: Pla
 }
 
 /** Bump when the rule's code changes how a picked-place list orders (Codex C4: the ranking generation in the cursor hash). */
-export const PLACE_RULE_VERSION = 1;
+export const PLACE_RULE_VERSION = 2; // 2: includeUnlinked fuses the linked-only FTS pool (#1513)
 /** The place ranking generation (Codex C4): the rule version and every number, so changing either refuses old cursors. */
 export const placeRankingGeneration = (params: PlaceParams = PROVISIONAL_PLACE_PARAMS): string =>
   `v${PLACE_RULE_VERSION}:${Object.values(params).join(",")}`;
